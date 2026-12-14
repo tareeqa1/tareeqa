@@ -134,22 +134,3 @@ if("IntersectionObserver" in window){var ro=new IntersectionObserver(function(es
   $$(".reveal").forEach(function(el,i){el.style.transitionDelay=(i%3)*60+"ms";ro.observe(el)})}else{$$(".reveal").forEach(function(el){el.classList.add("in")})}
 onScroll();
 })();
-/* hero light rays (original canvas animation) */
-(function(){var c=document.getElementById('rays');if(!c||!c.getContext)return;
-var x=c.getContext('2d'),W,H,D=Math.min(window.devicePixelRatio||1,2),N=70,R=[],run=true,t0=performance.now();
-var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-var cols=[[31,181,122],[94,227,166],[80,140,255],[126,226,180],[170,120,255]];
-function sz(){var r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}
-for(var i=0;i<N;i++)R.push({a:-Math.PI*0.95+Math.random()*Math.PI*0.9,w:0.004+Math.random()*0.018,s:(Math.random()-.5)*0.00012,p:Math.random()*6.28,v:0.4+Math.random()*1.2,c:cols[i%cols.length],l:0.55+Math.random()*0.6});
-function draw(now){var t=now-t0;x.clearRect(0,0,W,H);var ox=W*0.72,oy=H*1.02,L=Math.hypot(W,H);
-x.globalCompositeOperation='lighter';
-for(var i=0;i<N;i++){var r=R[i],a=r.a+Math.sin(t*0.00025*r.v+r.p)*0.06+t*r.s,al=0.10+0.12*(0.5+0.5*Math.sin(t*0.0011*r.v+r.p)),len=L*r.l;
-var g=x.createLinearGradient(ox,oy,ox+Math.cos(a)*len,oy+Math.sin(a)*len);
-g.addColorStop(0,'rgba('+r.c+','+(al*1.6)+')');g.addColorStop(.5,'rgba('+r.c+','+al+')');g.addColorStop(1,'rgba('+r.c+',0)');
-x.fillStyle=g;x.beginPath();x.moveTo(ox,oy);x.lineTo(ox+Math.cos(a-r.w)*len,oy+Math.sin(a-r.w)*len);x.lineTo(ox+Math.cos(a+r.w)*len,oy+Math.sin(a+r.w)*len);x.closePath();x.fill()}
-var cg=x.createRadialGradient(ox,oy,0,ox,oy,H*0.6);cg.addColorStop(0,'rgba(180,255,220,.35)');cg.addColorStop(1,'rgba(31,181,122,0)');x.fillStyle=cg;x.fillRect(0,0,W,H);
-x.globalCompositeOperation='source-over';if(run&&!rm)requestAnimationFrame(draw)}
-sz();addEventListener('resize',sz);
-if('IntersectionObserver'in window)new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!run){run=true;requestAnimationFrame(draw)}run=v}).observe(c);
-document.addEventListener('visibilitychange',function(){if(!document.hidden&&!run){run=true;requestAnimationFrame(draw)}else if(document.hidden)run=false});
-requestAnimationFrame(draw)})();

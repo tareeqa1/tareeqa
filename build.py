@@ -334,7 +334,7 @@ side_html = "".join(f"""<a class="mini reveal" href="articles/{a['slug']}.html">
 <span class="cmeta"><span class="pill c-{a['cat']}">{esc(CAT_SHORT[a['cat']])}</span><time datetime="{a['updated']}">{sdate(a['updated'])}</time></span>
 <strong>{esc(a['title'])}</strong><span class="more">Read more {I['arrow']}</span></span></a>""" for a in NEWEST[1:4])
 home_body = f"""
-<section class="hero"><canvas id="rays" aria-hidden="true"></canvas><div class="hpat" aria-hidden="true"></div><div class="hglow" aria-hidden="true"></div><div class="wrap heroin">
+<section class="hero"><div class="hpat" aria-hidden="true"></div><div class="hglow" aria-hidden="true"></div><div class="wrap heroin">
 <div class="htext">
 <span class="eyebrow">{I['check']} Fees last checked {hdate(UPDATED)}</span>
 <h1>Pakistan Ke Sarkari Kaam, <span class="hl">Ab Aur Bhi Aasaan</span></h1>
