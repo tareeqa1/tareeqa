@@ -2,6 +2,8 @@
 backend:
   name: github
   repo: tareeqa1/tareeqa
+  base_url: https://tareeqa.netlify.app
+  auth_endpoint: api/auth
   branch: main
   commit_messages:
     create: 'Naya article: {{slug}}'
