@@ -1,6 +1,6 @@
 ---
 title: How to Become a Filer in Pakistan 2026 (and What Non-Filers Lose)
-description: 'Become a tax filer in Pakistan step by step: register on FBR IRIS, file your return, get on the Active Taxpayer List. Deadlines, ATL surcharge and non-filer penalties.'
+description: 'Become a tax filer in Pakistan: register on FBR IRIS, file your return and get on the Active Taxpayer List. Deadlines, ATL surcharge and non-filer penalties.'
 category: tax
 order: 21
 summary: Register free on iris.fbr.gov.pk with your CNIC, file your income tax return (the normal deadline is 30 September), and you appear on FBR's Active Taxpayer List. Late filers pay an ATL surcharge of Rs 1,000. Non-filers pay much higher tax on property, vehicles and bank profits.

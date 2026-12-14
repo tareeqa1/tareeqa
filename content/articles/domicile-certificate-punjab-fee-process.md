@@ -1,6 +1,6 @@
 ---
 title: 'Domicile Certificate Punjab 2026: New Rs 550 Fee and How to Apply'
-description: 'Punjab domicile fee is now Rs 550 (Rs 200 fee, Rs 300 e-stamp, Rs 50 service charge), paid only through ePay Punjab. Documents, process and home delivery explained.'
+description: 'Punjab domicile fee is now Rs 550 (fee, e-stamp and service charge), paid only via ePay Punjab. Documents, process and home delivery explained.'
 category: services
 updated: 2026-12-10
 order: 34

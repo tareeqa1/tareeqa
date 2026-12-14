@@ -1,6 +1,6 @@
 ---
 title: 'How to Send Money to Pakistan for Free in 2026: Bank, Wallet and Cash Pickup'
-description: The safest and cheapest legal ways for overseas Pakistanis to send money home in 2026, free home remittances, what happened to Sohni Dharti points, and why to avoid hundi.
+description: 'Cheapest legal ways to send money to Pakistan free in 2026: bank, wallet and cash pickup, what happened to Sohni Dharti points, and why to avoid hundi.'
 category: overseas
 order: 28
 summary: Home remittances to Pakistan through banks and licensed money transfer companies remain free for eligible transfers, according to the State Bank of Pakistan. Your family can receive the money in a bank account, a Roshan Digital Account, a JazzCash or Easypaisa wallet, or as cash pickup. The Sohni Dharti reward programme ended on 1 July 2026.

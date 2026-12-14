@@ -1,6 +1,6 @@
 ---
 title: 'Police Character Certificate in Punjab: Fee, Documents and Process'
-description: How to get a police character certificate in Punjab from a Police Khidmat Markaz. Fee, documents, applying from abroad through a relative, and delivery in about 3 working days.
+description: 'Police character certificate in Punjab from a Police Khidmat Markaz: fee, documents, applying from abroad through a relative, delivery in about 3 working days.'
 category: services
 updated: 2026-12-10
 order: 32

@@ -1,6 +1,6 @@
 ---
 title: 'SNGPL Duplicate Bill 2026: Check Sui Northern Gas Bill Online'
-description: Check and download your SNGPL (Sui Northern Gas) duplicate bill online with the consumer number. For Lahore, Islamabad, Rawalpindi, Faisalabad, Peshawar and all of Punjab and KP.
+description: 'Download your SNGPL (Sui Northern Gas) duplicate bill online with the consumer number, for Lahore, Islamabad, Rawalpindi, Faisalabad and Peshawar.'
 category: bills
 order: 18
 summary: 'Take the consumer number from an old SNGPL bill, open sngpl.com.pk, choose the duplicate or web bill option and enter the number. Print or save the bill and pay through any banking app, JazzCash or Easypaisa. Emergencies: 1199.'

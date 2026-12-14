@@ -1,21 +1,21 @@
 ---
 title: 'LESCO Bill Check Online 2026: Duplicate Bill by Reference Number'
-description: Check, download and print your LESCO (Lahore Electric Supply Company) duplicate electricity bill online with the 14-digit reference number. Areas, helpline 118, payment methods and FAQs.
+description: Check your LESCO bill online for Lahore, Kasur, Okara, Sheikhupura or Nankana Sahib with the 14-digit reference number. Print the duplicate bill and pay it.
 category: bills
 order: 10
-summary: Open bill.pitc.com.pk, choose LESCO, enter the 14-digit reference number from an old bill and press search. You can view, download or print the duplicate LESCO bill and pay it through any banking app, JazzCash or Easypaisa.
-urdu: LESCO ka bill check karne ke liye bill.pitc.com.pk kholein, LESCO chunein, purane bill se 14 hindson ka reference number dalein aur search dabayein. Shikayat ke liye 118 par call karein.
+summary: Go to bill.pitc.com.pk, pick LESCO, type the 14-digit reference number and press search. The duplicate bill opens for Lahore, Kasur, Okara, Sheikhupura and Nankana Sahib, and you can pay it in any banking app.
+urdu: Lahore, Kasur, Okara, Sheikhupura ya Nankana mein bijli LESCO deta hai. Bill dekhne ke liye bill.pitc.com.pk par LESCO chunein aur 14 hindson ka reference number likhein.
 faqs:
+- q: Is Sheikhupura or Kasur under LESCO?
+  a: Yes. LESCO serves Lahore, Kasur, Okara, Sheikhupura and Nankana Sahib, so choose LESCO for these districts.
+- q: Is Gujranwala electricity LESCO or GEPCO?
+  a: Gujranwala is GEPCO, not LESCO. Choose GEPCO on bill.pitc.com.pk if your bill comes from Gujranwala.
 - q: Where is the reference number on a LESCO bill?
-  a: It is the 14-digit number near the top left of the LESCO bill, labelled Reference No.
-- q: Can I check my LESCO bill by CNIC or name?
-  a: No. The official PITC site only searches by reference number. Use an old bill, a bank payment receipt or call 118 to get it.
-- q: Why is my LESCO bill not showing online?
-  a: New bills appear a few days after the meter reading. Also check that you selected the right company and typed only digits.
-- q: What is the LESCO helpline number?
-  a: Call 118 from any phone for LESCO complaints, or visit your local sub-division office.
-- q: Is a printed online LESCO bill accepted by banks?
-  a: Yes. The duplicate bill printed from the official PITC site is accepted for payment.
+  a: It is the 14-digit number near the top left of the bill, labelled Reference No.
+- q: Can I check a LESCO bill by CNIC?
+  a: No. The official site only searches by reference number. Use an old bill, a bank receipt or call 118.
+- q: What is the LESCO complaint number?
+  a: Dial 118 from any phone, or visit your local LESCO sub-division office with a copy of the bill.
 sources:
 - title: PITC official electricity bill portal
   url: https://bill.pitc.com.pk
@@ -23,49 +23,53 @@ sources:
   url: https://www.lesco.gov.pk/
 - title: Ministry of Energy (Power Division), electricity billing
   url: https://power.gov.pk/Detail/YThmNWQ5OGQtZGY5NC00NDk0LTgzN2MtZThhZTEzMTY5NTg2
+updated: '2026-12-14'
 ---
 
 ## Which areas does LESCO serve?
 
-Lahore Electric Supply Company (LESCO) supplies electricity in **Lahore, Kasur, Okara, Sheikhupura and Nankana Sahib**. Its head office is in Lahore.
+LESCO supplies power to five districts in central Punjab. The head office is in Lahore.
 
-LESCO is one of the largest companies by number of customers, so the PITC site can be slow near due dates. Try early in the morning or late at night.
+| District | Main towns |
+| --- | --- |
+| Lahore | Lahore city, Raiwind, Model Town, Shalimar, Cantt |
+| Kasur | Kasur, Pattoki, Chunian, Kot Radha Kishan |
+| Okara | Okara, Depalpur, Renala Khurd |
+| Sheikhupura | Sheikhupura, Muridke, Ferozewala, Safdarabad |
+| Nankana Sahib | Nankana Sahib, Shahkot, Sangla Hill |
+
+## Is your bill from LESCO?
+
+Living near the edge of the LESCO area? **Gujranwala and Hafizabad are GEPCO**, **Faisalabad is FESCO**, and **Sahiwal and Pakpattan are MEPCO**, even though they are close to Lahore. The company name is printed at the top of your bill.
 
 ## What you need
 
-- Your **14-digit reference number**. It is printed near the top left of every LESCO bill, labelled "Reference No".
-- A phone or computer with internet. No login or account is needed.
+- The **14-digit reference number** from any old LESCO bill, labelled "Reference No".
+- A phone or computer with internet. No account or login is needed.
 
 ## How to check the LESCO bill online
 
-1. **Open the official bill site** bill.pitc.com.pk. PITC is the government IT company that prints bills for all WAPDA companies.
-2. **Choose LESCO** from the list of companies.
-3. **Enter the reference number** with digits only, no spaces.
-4. **Press search.** Your latest bill opens with units, amount, due date and the amount after the due date.
-5. **Print or save** the bill as PDF. Banks accept this printed copy.
+1. **Open bill.pitc.com.pk**, the official bill site run by PITC for all government power companies.
+2. **Select LESCO** from the company list.
+3. **Type the 14-digit reference number** (digits only, no spaces or dashes).
+4. **Press search.** The bill shows units, amount, due date and the late-payment amount.
+5. **Save it as PDF or print it.** Banks and post offices accept this printed copy.
 
-## How to read your LESCO bill
+## Tips for Lahore households
 
-| Part of the bill | What it means |
-| --- | --- |
-| Reference No | Your 14-digit account number with LESCO. Use it to check and pay the bill. |
-| Bill month and due date | The month billed and the last day to pay without a late surcharge. |
-| Previous and present reading | Meter readings. The difference is the units you used this month. |
-| Cost of electricity | Units multiplied by the tariff rate for your slab. |
-| FPA / fuel price adjustment | A monthly adjustment set by NEPRA, can be added or reduced. |
-| Taxes | Electricity duty, GST, TV fee and, for some users, extra or further tax. |
-| Payable after due date | The higher amount you pay if you miss the due date. |
+- **Flats and plazas**: in many Lahore apartment buildings each flat has its own meter and reference number. Ask the building office for your flat's number, not the main building connection.
+- **Tenants**: the bill stays in the owner's name. You only need the reference number to view and pay it.
+- **Near due date**: PITC is busiest in the last two days before the due date because LESCO has a very large customer base. Check the bill a few days early.
+- **Housing societies**: some private societies (for example parts of DHA and Bahria Town) bill electricity themselves. If your bill is not printed by LESCO, pay it through your society.
 
 ## How to pay the LESCO bill
 
-- **Banking app**: go to Bill Payment, choose Electricity, then LESCO, and enter the reference number.
-- **JazzCash or Easypaisa**: Bill Payment, Electricity, LESCO.
-- **Bank branch or post office**: take the printed duplicate bill before the due date.
+Pay through any banking app (Bill Payment, Electricity, LESCO), JazzCash, Easypaisa, or at a bank branch or post office with the printed bill. Pay before the due date to avoid the late surcharge.
+
+To understand units, FPA and taxes on the bill, see [how to read your electricity bill](check-electricity-bill-online.html).
 
 ## LESCO complaints and helpline
 
-For power failure, wrong bills or meter problems, call **118** from any phone. You can also visit your local LESCO sub-division office with the bill, or use the complaint section on the official website **lesco.gov.pk**.
+Call **118** from any phone for power failure, wrong reading or meter complaints. Sub-division (SDO) offices are spread across Lahore and the other four districts. You can also visit **lesco.gov.pk**.
 
 > Never share your CNIC or bank details on unofficial "bill checker" sites. You only need the reference number to see a bill.
-
-Not a LESCO customer? See the [guide for all electricity companies](check-electricity-bill-online.html).

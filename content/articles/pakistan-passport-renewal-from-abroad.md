@@ -1,6 +1,6 @@
 ---
 title: 'Pakistani Passport Renewal from Abroad 2026: Online Steps, e-Passport and Fees'
-description: How overseas Pakistanis in the USA, UK, Gulf and Europe can renew a Pakistani passport online in 2026, the switch to e-passports, documents, fees and delivery time.
+description: 'Renew a Pakistani passport online from the USA, UK, Gulf or Europe in 2026: the switch to e-passports, documents, fees and delivery time.'
 category: overseas
 order: 24
 summary: If your details match your old passport and NADRA record, you can renew from abroad online at onlinemrp.dgip.gov.pk and pay by card. Since 23 October 2026 all passport offices and missions issue only e-passports. Missions set fees in local currency, so check your embassy or consulate page before paying.

@@ -1,6 +1,6 @@
 ---
 title: 'How to Pay Vehicle Token Tax Online in Punjab (ePay Punjab 2026)'
-description: Pay your car or motorcycle token tax online in Punjab with the ePay Punjab app. Check the amount by registration number, generate a PSID and pay by app, ATM or bank.
+description: 'Pay car or motorcycle token tax online in Punjab with ePay Punjab: check the amount by registration number, generate a PSID and pay by app, ATM or bank.'
 category: services
 updated: 2026-12-10
 order: 31

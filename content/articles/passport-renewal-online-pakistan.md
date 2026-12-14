@@ -1,6 +1,6 @@
 ---
 title: 'Passport Renewal Online in Pakistan 2026: Step-by-Step on DGIP Portal'
-description: Renew your Pakistani passport online from home in 2026 on the official DGIP portal. Fees, who can apply, Pak ID fingerprint verification, card payment and courier delivery.
+description: 'Renew your Pakistani passport online from home in 2026 on the DGIP portal: fees, who can apply, Pak ID fingerprint check, card payment and courier delivery.'
 category: passport
 order: 35
 updated: 2026-12-13
