@@ -128,6 +128,9 @@ def page(path, title, desc, body, schema=None, depth=0, og_type="website", extra
         ("check-electricity-bill-online", "Electricity bill check"), ("check-fbr-active-taxpayer-status", "FBR filer (ATL) status"),
         ("nicop-fee-2026", "NICOP fee"), ("bisp-8171-check-online-cnic", "BISP 8171 check")])
     robots = "noindex,follow" if noindex else "index,follow,max-image-preview:large"
+    sfx = f" | {NAME}"
+    if title.endswith(sfx) and len(title) > 60:
+        title = title[:-len(sfx)]  # keep <title> near Google's ~60 char display limit
     return f"""<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
@@ -449,9 +452,12 @@ for a in ARTICLES:
     src_html = "".join(f'<li><a href="{esc(u)}" rel="nofollow noopener" target="_blank">{I["ext"]}<span>{esc(t)}<small>{esc(_host(u))}</small></span></a></li>' for t, u in a["sources"])
     ur = URDU.get(a["slug"])
     ur_html = f'<div class="urdu" lang="ur-Latn"><strong>Roman Urdu mein</strong><p>{esc(ur)}</p></div>' if ur else ""
-    same = [o for o in NEWEST if o is not a and o["cat"] == k]
-    other = [o for o in NEWEST if o is not a and o["cat"] != k]
-    rel_html = "".join(card(o, "../") for o in (same + other)[:3])
+    # Rotate links around each article so every guide gets internal links (not only the newest ones)
+    _cat = [o for o in ARTICLES if o["cat"] == k]; _ci = _cat.index(a)
+    same = [_cat[(_ci + j) % len(_cat)] for j in range(1, len(_cat))]
+    _oth = [o for o in ARTICLES if o["cat"] != k]; _ai = ARTICLES.index(a)
+    other = [_oth[(_ai * 3 + j) % len(_oth)] for j in range(len(_oth))]
+    rel_html = "".join(card(o, "../") for o in (same[-1:] + other[:2]))
     more_list = "".join(f'<li><a href="{o["slug"]}.html">{esc(o["title"])}</a></li>' for o in same[:5])
     qu, qt = quote(url, safe=""), quote(a["title"], safe="")
     share = (f'<div class="share"><span>Share this guide</span>'
@@ -507,7 +513,7 @@ for a in ARTICLES:
     schema = [
         {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["desc"],
          "datePublished": a["updated"], "dateModified": a["updated"], "author": ORG, "publisher": ORG,
-         "image": SITE + "/og-image.png", "inLanguage": "en-PK", "articleSection": cname,
+         "image": ([f"{SITE}/{IMG[a['slug']]['featured'][0]}"] if IMG.get(a["slug"], {}).get("featured") else []) + [SITE + "/og-image.png"], "inLanguage": "en-PK", "articleSection": cname,
          "mainEntityOfPage": {"@type": "WebPage", "@id": url}},
         crumb_schema([("Home", SITE + "/"), (cname, f"{SITE}/category/{k}.html"), (a["title"], url)]),
     ]
@@ -621,8 +627,11 @@ write("search-index.json", json.dumps(idx, ensure_ascii=False, separators=(",", 
 urls = [("", UPDATED), ("blog.html", UPDATED), ("about.html", UPDATED), ("contact.html", UPDATED), ("privacy-policy.html", UPDATED), ("disclaimer.html", UPDATED)] + \
        [(f"category/{k}.html", max(a["updated"] for a in ARTICLES if a["cat"] == k)) for k in CATS] + \
        [(f"articles/{a['slug']}.html", a["updated"]) for a in ARTICLES]
-sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
-     "".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
+def _smimg(u):
+    m = re.match(r"articles/(.+)\.html$", u); im = IMG.get(m.group(1), {}).get("featured") if m else None
+    return f"<image:image><image:loc>{SITE}/{im[0]}</image:loc></image:image>" if im else ""
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + \
+     "".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod>{_smimg(u)}</url>\n" for u, d in urls) + "</urlset>\n"
 write("sitemap.xml", sm)
 write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {SITE}/sitemap.xml\n")
 write("favicon.svg", FAVICON)
