@@ -1,0 +1,71 @@
+# Tareeqa admin panel (Decap CMS)
+backend:
+  name: github
+  repo: tareeqa1/tareeqa
+  branch: main
+  commit_messages:
+    create: 'Naya article: {{slug}}'
+    update: 'Article update: {{slug}}'
+    delete: 'Article delete: {{slug}}'
+
+site_url: https://tareeqa.netlify.app
+display_url: https://tareeqa.netlify.app
+locale: en
+media_folder: static/uploads
+public_folder: /uploads
+
+collections:
+  - name: articles
+    label: Articles (Blog)
+    label_singular: Article
+    folder: content/articles
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: '{{slug}}'
+    summary: '{{title}}  ({{category}})'
+    sortable_fields: [order, title, category]
+    view_groups:
+      - { label: Category, field: category }
+    fields:
+      - { label: 'SEO Title (Google mein dikhne wala title)', name: title, widget: string,
+          hint: 'Behtar hai 60 characters se kam ho. Isi se naye article ka URL banta hai.' }
+      - { label: 'Meta Description (Google mein title ke neeche)', name: description, widget: text,
+          hint: '140-160 characters behtar hain.' }
+      - label: Category
+        name: category
+        widget: select
+        options:
+          - { label: 'NADRA / CNIC', value: nadra }
+          - { label: 'Passport', value: passport }
+          - { label: 'Bills (bijli, gas)', value: bills }
+          - { label: 'Tax / FBR', value: tax }
+          - { label: 'Overseas Pakistanis', value: overseas }
+          - { label: 'Government Services (licence, domicile, BISP)', value: services }
+      - { label: 'Order (blog mein tarteeb, bara number = naya)', name: order, widget: number, value_type: int, default: 100 }
+      - { label: 'Short answer (page ke upar wala box)', name: summary, widget: text }
+      - { label: 'Featured image (optional, khali chhodein to Tareeqa khud topic ke hisaab se image bana dega)', name: image, widget: image, required: false }
+      - { label: 'Image alt text (optional)', name: image_alt, widget: string, required: false }
+      - { label: 'Roman Urdu summary', name: urdu, widget: text, required: false }
+      - label: 'Article (headings, list, table sab yahan)'
+        name: body
+        widget: markdown
+        hint: 'Heading 2 (H2) se sections banayein. 3 ya zyada H2 hon to "In this guide" list khud ban jati hai.'
+      - label: FAQs
+        name: faqs
+        widget: list
+        required: false
+        summary: '{{fields.q}}'
+        fields:
+          - { label: Sawal, name: q, widget: string }
+          - { label: Jawab, name: a, widget: text }
+      - label: Sources
+        name: sources
+        widget: list
+        required: false
+        summary: '{{fields.title}}'
+        fields:
+          - { label: Naam, name: title, widget: string }
+          - { label: Link, name: url, widget: string }
+      - { label: 'Draft (chupa hua, live nahi hoga)', name: draft, widget: boolean, default: false, required: false }
