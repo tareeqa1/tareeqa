@@ -1,6 +1,6 @@
 ---
 title: 'PTA Phone Registration for Overseas Pakistanis 2026: Free 120 Days and Tax'
-description: Bringing a phone from abroad to Pakistan? How overseas Pakistanis register a mobile with PTA DIRBS, the free 120-day temporary registration, permanent registration tax on passport vs CNIC.
+description: 'Register a phone from abroad with PTA DIRBS: the free 120-day temporary registration and the permanent registration tax on passport vs CNIC.'
 category: overseas
 order: 26
 summary: Overseas Pakistanis visiting Pakistan can register one personal phone free for up to 120 days from their arrival date through PTA's DIRBS portal. To use the phone permanently you must pay the PTA (FBR) tax, and the tax is lower when you register on your passport than on your CNIC.

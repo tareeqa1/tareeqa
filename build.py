@@ -51,7 +51,7 @@ for _f in glob.glob(os.path.join(_HERE, "content", "articles", "*.md")):
     ARTICLES.append(dict(slug=_slug, cat=_fm.get("category", "nadra"), title=str(_fm["title"]),
         desc=str(_fm.get("description", "")), summary=str(_fm.get("summary", "")),
         body=_render(_m.group(2)), order=float(_fm.get("order", 9999)),
-        updated=str(_fm.get("updated") or DEFAULT_UPDATED), faqs=_faqs,
+        updated=str(_fm.get("updated") or DEFAULT_UPDATED), published=str(_fm.get("published") or _fm.get("updated") or DEFAULT_UPDATED), faqs=_faqs,
         sources=[(str(x["title"]), str(x["url"])) for x in (_fm.get("sources") or []) if x.get("url")],
         image=str(_fm.get("image") or ""), image_alt=str(_fm.get("image_alt") or "")))
     if _fm.get("urdu"):
@@ -114,6 +114,21 @@ SMS_SRC = {"9966": ("https://www.fbr.gov.pk/", "FBR (fbr.gov.pk)"), "668": ("htt
 def count(k): return sum(1 for a in ARTICLES if a["cat"] == k)
 def guides(n): return f"{n} guide" + ("" if n == 1 else "s")
 def chips_html(): return "".join(f'<button type="button" class="chip" data-q="{esc(q)}">{esc(t)}</button>' for t, q in POPULAR)
+
+CAT_INTRO = {
+    "nadra": ("Most NADRA work starts with your CNIC: renewing it before it expires, getting a duplicate after a loss, or registering children with a B-Form (CRC). Overseas Pakistanis use the NICOP instead of a CNIC.",
+              "Each guide lists the current NADRA fee for normal, urgent and executive service, the documents to bring, and whether you can apply online through Pak ID or must visit a NADRA centre."),
+    "passport": ("Pakistani passports are issued by the Directorate General of Immigration and Passports (DGI&P). Fees depend on the number of pages, validity and normal or urgent processing.",
+                 "These guides cover the passport fee table, renewal online and from abroad, child passports, a lost passport and tracking your application by SMS 9988 or online."),
+    "bills": ("Every government power company (LESCO, MEPCO, IESCO, FESCO, GEPCO, PESCO, HESCO) prints its bills through PITC, so the duplicate bill is found with the 14-digit reference number. Karachi uses K-Electric, and gas bills come from SNGPL or SSGC.",
+              "Pick your company below to see which districts it serves, how to download the duplicate bill, how to pay it online and who to call for complaints."),
+    "tax": ("FBR guides in simple words: how to get an NTN on IRIS, how to become a filer, and how to check if you are on the Active Taxpayer List (ATL) by SMS 9966 or online.",
+            "Being a filer lowers the withholding tax you pay on property, vehicles, bank withdrawals and more, so it is worth doing even on a small income."),
+    "overseas": ("Guides for Pakistanis living abroad: renewing a passport from outside Pakistan, the Pakistan Origin Card (POC) and NICOP, registering a phone with PTA, opening a Roshan Digital Account, sending money home and paying family bills.",
+                 "Each guide says what you can do online from abroad and what needs a visit to an embassy, a consulate or an office in Pakistan."),
+    "services": ("Provincial and local services that people search for most: driving licence renewal, vehicle token tax, police character certificate, domicile certificate and the BISP 8171 programme.",
+                 "Rules differ by province. These guides mostly cover Punjab, with official links so you can check the current fee before you go."),
+}
 
 # ---------------------------------------------------------------- layout
 def page(path, title, desc, body, schema=None, depth=0, og_type="website", extra_head="", noindex=False, bodycls=""):
@@ -512,7 +527,7 @@ for a in ARTICLES:
 """
     schema = [
         {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["desc"],
-         "datePublished": a["updated"], "dateModified": a["updated"], "author": ORG, "publisher": ORG,
+         "datePublished": min(a["published"], a["updated"]), "dateModified": a["updated"], "author": ORG, "publisher": ORG,
          "image": ([f"{SITE}/{IMG[a['slug']]['featured'][0]}"] if IMG.get(a["slug"], {}).get("featured") else []) + [SITE + "/og-image.png"], "inLanguage": "en-PK", "articleSection": cname,
          "mainEntityOfPage": {"@type": "WebPage", "@id": url}},
         crumb_schema([("Home", SITE + "/"), (cname, f"{SITE}/category/{k}.html"), (a["title"], url)]),
@@ -539,6 +554,7 @@ for k, (cname_long, cdesc) in CATS.items():
 <div class="cbanner"><img src="../{cb[0].replace('articles/category-', 'articles/category-')}" width="1280" height="720" alt="{esc(cname)} guides on Tareeqa: illustration" fetchpriority="high"></div>
 <div class="bfilter"><label class="bsearch"><span class="sr">Filter guides</span>{I['search']}<input id="bq" type="search" placeholder="Filter {esc(cname)} guides…"></label></div></div></header>
 <section class="sec"><div class="wrap"><div class="grid" id="bgrid" data-per="9">{grid}</div><p class="empty" id="bempty" hidden>No guides match. Try another word or <a href="../search.html">search everything</a>.</p><nav class="pager" id="pager" aria-label="Pages"></nav></div></section>
+<section class="sec tight"><div class="wrap narrow prose"><h2>About {esc(cname)} guides</h2>{"".join(f"<p>{esc(x)}</p>" for x in CAT_INTRO.get(k, ()))}</div></section>
 <section class="sec alt tight"><div class="wrap"><h2 class="h3">Other categories</h2><div class="ochips">{others}</div></div></section>"""
     schema = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": cname, "description": cdesc, "url": f"{SITE}/{path}",
                "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/articles/{a['slug']}.html"} for i, a in enumerate(items)]}},

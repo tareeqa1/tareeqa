@@ -1,6 +1,6 @@
 ---
 title: 'Child Passport in Pakistan 2026: Documents, B-Form and Fee'
-description: How to get a passport for a child in Pakistan in 2026. B-Form (CRC) and juvenile card rules, parents' documents, consent for divorced parents, 5-year validity and fees.
+description: 'Child passport in Pakistan 2026: B-Form (CRC) and juvenile card rules, parents'' documents, consent for divorced parents, 5-year validity and fees.'
 category: passport
 order: 37
 updated: 2026-12-13

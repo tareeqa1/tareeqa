@@ -1,6 +1,6 @@
 ---
 title: 'Roshan Digital Account 2026: How to Open Online and Naya Pakistan Certificate Rates'
-description: Step-by-step guide for overseas Pakistanis to open a Roshan Digital Account (RDA) online in 2026, documents, what you can do with it, and current Naya Pakistan Certificate profit rates.
+description: 'Open a Roshan Digital Account online from abroad in 2026: documents, step-by-step process, what you can do with it, and Naya Pakistan Certificate rates.'
 category: overseas
 order: 27
 summary: A Roshan Digital Account lets non-resident Pakistanis, POC holders and now foreign nationals open a Pakistani bank account fully online from abroad. You can hold dollars or rupees, pay bills in Pakistan, buy property and invest in Naya Pakistan Certificates, which currently pay 6.75% to 7.75% in USD and 11.75% to 12.75% in PKR.

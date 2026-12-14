@@ -1,6 +1,6 @@
 ---
 title: 'How to Pay Pakistan Electricity and Gas Bills from Abroad (2026)'
-description: Overseas Pakistanis can check and pay LESCO, MEPCO, IESCO, K-Electric, SSGC, SNGPL and other bills in Pakistan from the USA, UK or Gulf. All the ways, step by step.
+description: 'Overseas Pakistanis can pay LESCO, MEPCO, IESCO, K-Electric, SSGC, SNGPL and other Pakistan bills from the USA, UK or Gulf. Every method, step by step.'
 category: overseas
 order: 29
 summary: First get the bill online with the reference or consumer number. Then pay it from a Roshan Digital Account app, a Pakistani bank app, a family member's JazzCash or Easypaisa, or through a money transfer company that offers Pakistan bill payment. Pay before the due date to avoid the late surcharge.
