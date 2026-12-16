@@ -140,3 +140,5 @@ Pakistanis living abroad apply for a NICOP through Pak ID. Fees are in US dollar
 - Choosing normal processing when you need the card for travel soon. Executive is the fastest option.
 
 Prefer reading in Roman Urdu? Read [shanakhti card renew karne ka tarika](shanakhti-card-renew-karne-ka-tarika.html).
+
+Applying for a job or a work visa? You may also need a police character certificate. Download the free [Punjab police character certificate form PDF](police-character-certificate-punjab.html) and see the fee and steps.

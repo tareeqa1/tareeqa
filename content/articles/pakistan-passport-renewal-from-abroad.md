@@ -87,3 +87,5 @@ DGIP lists about **21 working days for normal** and **5 working days for urgent*
 - **Renew your NICOP first** if it has expired. Use the [NICOP guide](nicop-fee-2026.html) for current fees.
 - If you hold foreign nationality and your NADRA record shows dual nationality, carry both passports when you travel.
 - Keep the application tracking ID. Your mission will ask for it if there is a delay.
+
+Working in the Gulf? A Punjab police character certificate is often needed for a work visa, and a relative can apply for you. See the [Punjab police character certificate form PDF](police-character-certificate-punjab.html). Living in Saudi Arabia? See the [Pakistani ID card fee in Saudi Arabia](pakistani-id-card-fee-in-saudi-arabia.html).
