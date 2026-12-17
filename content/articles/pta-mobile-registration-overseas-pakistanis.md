@@ -1,4 +1,5 @@
 ---
+seo_title: 'PTA Registration for Overseas Pakistanis 2026: Tax'
 title: 'PTA Phone Registration for Overseas Pakistanis 2026: Free 120 Days and Tax'
 description: 'Register a phone from abroad with PTA DIRBS: the free 120-day temporary registration and the permanent registration tax on passport vs CNIC.'
 category: overseas

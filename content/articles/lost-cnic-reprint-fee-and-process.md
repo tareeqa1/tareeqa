@@ -1,4 +1,5 @@
 ---
+seo_title: 'Lost CNIC Reprint Fee 2026: Duplicate ID Card Process'
 title: Lost CNIC? Reprint Fee 2026 and How to Get a Duplicate ID Card
 description: Lost or damaged your CNIC? See the 2026 NADRA reprint fee (Rs 400 normal, Rs 1,150 urgent, Rs 2,150 executive) and how to apply on Pak ID or at a NADRA centre.
 category: nadra

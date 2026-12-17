@@ -716,3 +716,10 @@ a,button{-webkit-tap-highlight-color:transparent}
 .dltext .btn{margin-top:.4em;color:#fff;text-decoration:none}
 .dlnote{font-size:12.5px;color:var(--mute)}
 @media (max-width:640px){.dlbox{grid-template-columns:1fr}.dlprev{max-width:220px;margin:0 auto}}
+/* sources as plain text (no outbound links) */
+.src .srci{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-weight:600;font-size:15.5px;line-height:1.4}
+span.osrc:hover{text-decoration:none}
+.cform{display:grid;gap:4px;max-width:560px;margin:18px 0 26px}
+.cform label{display:block;font-weight:600;margin-bottom:6px}
+.cform input,.cform select,.cform textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--accent);border-color:transparent}

@@ -1,4 +1,5 @@
 ---
+seo_title: 'Marriage Certificate Pakistan 2026: NADRA MRC Process'
 title: 'Marriage Certificate Pakistan 2026: NADRA MRC, Union Council and Online Process'
 description: 'How to get a computerised marriage registration certificate (MRC) in Pakistan in 2026: Union Council steps, documents, Pak ID online nikah registration, CNIC update and fees.'
 category: nadra

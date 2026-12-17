@@ -1,4 +1,5 @@
 ---
+seo_title: 'Passport Tracking Pakistan 2026: Check Status Online'
 title: 'Passport Tracking in Pakistan 2026: Check Status by SMS 9988 and Online'
 description: 'Track a Pakistani passport in 2026: SMS your tracking number to 9988, check online applications on the portal, embassy tracking, and what each status means.'
 category: passport

@@ -1,4 +1,5 @@
 ---
+seo_title: 'Electricity Bill Check Online Pakistan 2026 (All DISCOs)'
 title: How to Check Your Electricity Bill Online in Pakistan (All DISCOs)
 description: Check LESCO, MEPCO, IESCO, FESCO, GEPCO, PESCO, HESCO, SEPCO, QESCO, TESCO and K-Electric bills online with your 14-digit reference number.
 category: bills

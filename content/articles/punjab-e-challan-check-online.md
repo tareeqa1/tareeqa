@@ -1,4 +1,5 @@
 ---
+seo_title: 'Punjab E-Challan Check Online 2026: Check & Pay'
 title: 'Punjab E-Challan Check Online 2026: Check, Pay and Challenge a Challan'
 description: 'Check your Punjab e-challan online by vehicle number on the PSCA website or Public Safety app, pay it with the PSID, and challenge a wrong challan. Penalties for unpaid challans.'
 category: services

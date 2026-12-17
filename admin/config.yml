@@ -33,6 +33,8 @@ collections:
     fields:
       - { label: 'SEO Title (Google mein dikhne wala title)', name: title, widget: string,
           hint: 'Behtar hai 60 characters se kam ho. Isi se naye article ka URL banta hai.' }
+      - { label: 'Google Title (optional, 60 characters se kam)', name: seo_title, widget: string, required: false,
+          hint: 'Agar upar wala title lamba hai to yahan chhota title likhein. Khali chhor dein to upar wala title use hoga.' }
       - { label: 'Meta Description (Google mein title ke neeche)', name: description, widget: text,
           hint: '140-160 characters behtar hain.' }
       - label: Category

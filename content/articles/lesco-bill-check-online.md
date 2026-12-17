@@ -1,4 +1,5 @@
 ---
+seo_title: 'LESCO Bill Check Online 2026: Duplicate Bill Download'
 title: 'LESCO Bill Check Online 2026: Duplicate Bill by Reference Number'
 description: Check your LESCO bill online for Lahore, Kasur, Okara, Sheikhupura or Nankana Sahib with the 14-digit reference number. Print the duplicate bill and pay it.
 category: bills

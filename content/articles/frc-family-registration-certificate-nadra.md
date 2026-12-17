@@ -1,4 +1,5 @@
 ---
+seo_title: 'FRC NADRA 2026: Family Registration Certificate Fee'
 title: 'FRC NADRA 2026: Family Registration Certificate Fee, Types and How to Apply'
 description: 'NADRA FRC (Family Registration Certificate) fee 2026 is Rs 1,000. Learn the 3 FRC types (birth, marriage, adoption), documents, Pak ID online steps and uses for visas.'
 category: nadra

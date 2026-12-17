@@ -1,4 +1,5 @@
 ---
+seo_title: 'BISP 8171 Check Online by CNIC 2026: Eligibility'
 title: 'BISP 8171 Check Online by CNIC (2026): Eligibility and Payment'
 description: 'Check BISP 8171 eligibility and payment by CNIC online or by SMS. Current Rs 14,000 quarterly amount, Rs 18,000 from January 2027, and fake message warnings.'
 category: services

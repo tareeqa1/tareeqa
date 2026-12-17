@@ -1,4 +1,5 @@
 ---
+seo_title: 'MEPCO Bill Check Online 2026: Duplicate Bill Download'
 title: 'MEPCO Bill Check Online 2026: Duplicate Bill by Reference Number'
 description: MEPCO bill check online for Multan, Bahawalpur, D.G. Khan, Sahiwal, Rahim Yar Khan and all 13 South Punjab districts. Duplicate bill by reference number.
 category: bills

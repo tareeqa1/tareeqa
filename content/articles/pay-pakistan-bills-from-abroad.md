@@ -1,4 +1,5 @@
 ---
+seo_title: 'Pay Pakistan Electricity & Gas Bills from Abroad 2026'
 title: 'How to Pay Pakistan Electricity and Gas Bills from Abroad (2026)'
 description: 'Overseas Pakistanis can pay LESCO, MEPCO, IESCO, K-Electric, SSGC, SNGPL and other Pakistan bills from the USA, UK or Gulf. Every method, step by step.'
 category: overseas

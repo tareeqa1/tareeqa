@@ -1,4 +1,5 @@
 ---
+seo_title: 'Roshan Digital Account 2026: How to Open Online'
 title: 'Roshan Digital Account 2026: How to Open Online and Naya Pakistan Certificate Rates'
 description: 'Open a Roshan Digital Account online from abroad in 2026: documents, step-by-step process, what you can do with it, and Naya Pakistan Certificate rates.'
 category: overseas

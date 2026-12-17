@@ -1,4 +1,5 @@
 ---
+seo_title: 'Vehicle Token Tax Punjab Online 2026 (ePay Punjab)'
 title: 'How to Pay Vehicle Token Tax Online in Punjab (ePay Punjab 2026)'
 description: 'Pay car or motorcycle token tax online in Punjab with ePay Punjab: check the amount by registration number, generate a PSID and pay by app, ATM or bank.'
 category: services

@@ -1,4 +1,5 @@
 ---
+seo_title: 'Pakistan Government Fees 2026: CNIC, Passport, NICOP'
 title: 'Pakistan Government Fees 2026: CNIC, Passport, NICOP and More'
 description: 'All Pakistan government fees for 2026 in one table: CNIC, NICOP, B-Form, e-passport, POC, domicile, driving licence and police certificate, with sources.'
 category: services

@@ -1,4 +1,5 @@
 ---
+seo_title: 'FBR ATL Status Check 2026: Active Taxpayer by SMS'
 title: How to Check FBR Active Taxpayer (ATL) Status by SMS and Online
 description: Check if you are a filer on FBR's Active Taxpayer List by sending ATL and your CNIC to 9966, online, or by downloading the list.
 category: tax

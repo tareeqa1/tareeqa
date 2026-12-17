@@ -1,4 +1,5 @@
 ---
+seo_title: 'Pakistani Passport Renewal from Abroad 2026: Fees'
 title: 'Pakistani Passport Renewal from Abroad 2026: Online Steps, e-Passport and Fees'
 description: 'Renew a Pakistani passport online from the USA, UK, Gulf or Europe in 2026: the switch to e-passports, documents, fees and delivery time.'
 category: overseas

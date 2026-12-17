@@ -1,4 +1,5 @@
 ---
+seo_title: 'B-Form Fee 2026: NADRA Child Registration Certificate'
 title: B-Form (Child Registration Certificate) Fee 2026 and How to Apply
 description: 'NADRA B-Form (CRC) fee 2026: Rs 50 normal and Rs 500 executive. Documents you need and how to apply on the Pak ID app or at a NADRA office.'
 category: nadra

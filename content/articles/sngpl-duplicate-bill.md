@@ -1,4 +1,5 @@
 ---
+seo_title: 'SNGPL Duplicate Bill 2026: Check Gas Bill Online'
 title: 'SNGPL Duplicate Bill 2026: Check Sui Northern Gas Bill Online'
 description: 'Download your SNGPL (Sui Northern Gas) duplicate bill online with the consumer number, for Lahore, Islamabad, Rawalpindi, Faisalabad and Peshawar.'
 category: bills

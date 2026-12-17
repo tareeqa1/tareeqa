@@ -1,4 +1,5 @@
 ---
+seo_title: 'FESCO Bill Check Online 2026: Duplicate Bill Download'
 title: 'FESCO Bill Check Online 2026: Duplicate Bill by Reference Number'
 description: FESCO bill check online for Faisalabad, Sargodha, Jhang, Chiniot, Toba Tek Singh, Mianwali and nearby districts. Get the duplicate bill by reference number.
 category: bills

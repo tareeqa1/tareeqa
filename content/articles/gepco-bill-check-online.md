@@ -1,4 +1,5 @@
 ---
+seo_title: 'GEPCO Bill Check Online 2026: Duplicate Bill Download'
 title: 'GEPCO Bill Check Online 2026: Duplicate Bill by Reference Number'
 description: GEPCO bill check online for Gujranwala, Sialkot, Gujrat, Wazirabad, Hafizabad, Narowal and Mandi Bahauddin. Get the duplicate bill and pay from abroad.
 category: bills

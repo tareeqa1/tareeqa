@@ -1,4 +1,5 @@
 ---
+seo_title: 'SSGC Duplicate Bill 2026: Check Gas Bill Online'
 title: 'SSGC Duplicate Bill 2026: Check and Download Sui Southern Gas Bill'
 description: Download your SSGC (Sui Southern Gas) duplicate bill online with your consumer number. For Karachi, Hyderabad, Sukkur, Quetta and all of Sindh and Balochistan.
 category: bills

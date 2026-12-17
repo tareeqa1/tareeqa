@@ -1,4 +1,5 @@
 ---
+seo_title: 'Learner Licence Punjab 2026: Online Apply & Fee'
 title: 'Learner Driving Licence Punjab 2026: Online Apply, Fee and Validity'
 description: 'Apply for a learner driving licence (learner permit) in Punjab online on DLIMS or at a Police Khidmat Markaz. Fee, documents, 6-month validity, 42-day rule and age limits.'
 category: services
