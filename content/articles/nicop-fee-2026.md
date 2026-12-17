@@ -49,4 +49,6 @@ A NICOP (National Identity Card for Overseas Pakistanis) is for Pakistanis livin
 - Proof of residence abroad if asked.
 - For a child, the parents' CNIC or NICOP.
 
+Living in Saudi Arabia? See the [Pakistani ID card fee in Saudi Arabia](pakistani-id-card-fee-in-saudi-arabia.html) guide, with riyal fees and how to apply from Riyadh or Jeddah.
+
 Living in Pakistan? See the [CNIC renewal fee guide](cnic-renewal-fee-and-process.html).

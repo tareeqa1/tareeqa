@@ -103,3 +103,5 @@ See our full [passport tracking guide](passport-tracking-pakistan.html).
 | Payment | Debit or credit card | QR code, banking app, or bank |
 | Delivery | Courier to your home | Collect from the office |
 | Best for | Simple renewals | First passports, corrections, children |
+
+Getting a passport for a job abroad? Most work visas also need a police character certificate. Download the [Punjab police character certificate form PDF](police-character-certificate-punjab.html).

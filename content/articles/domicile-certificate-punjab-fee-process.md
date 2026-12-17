@@ -71,3 +71,5 @@ The government has said domicile services will also come to the **Dastak app**. 
 - **Address mismatch:** if your CNIC shows another district, get your CNIC address updated first. See the [CNIC renewal and update guide](cnic-renewal-fee-and-process.html).
 - **Already have a domicile elsewhere:** you must cancel the old one before getting a new district's domicile.
 - **Paying an agent:** there is no need. The fee is fixed at Rs 550 and paid only through ePay Punjab.
+
+Many jobs ask for a domicile and a police character certificate together. See the [Punjab police character certificate form PDF and fee](police-character-certificate-punjab.html).
