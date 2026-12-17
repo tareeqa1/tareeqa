@@ -651,6 +651,13 @@ sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps
 write("sitemap.xml", sm)
 write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {SITE}/sitemap.xml\n")
 write("favicon.svg", FAVICON)
+_llms = [f"# {NAME}\n", f"> {NAME} explains Pakistani government services (NADRA, passport, bills, FBR tax, overseas Pakistanis) in plain English and Roman Urdu, with 2026 fees and official sources. Last updated {UPDATED}.\n"]
+for _k, (_cn, _cd) in CATS.items():
+    _llms.append(f"\n## {_cn}\n")
+    for _a in ARTICLES:
+        if _a["cat"] == _k:
+            _llms.append(f"- [{_a['title']}]({SITE}/articles/{_a['slug']}.html): {_a['summary']}")
+write("llms.txt", "\n".join(_llms) + "\n")
 print("built", len(urls), "pages")
 
 # ---------------------------------------------------------------- static files and admin panel
