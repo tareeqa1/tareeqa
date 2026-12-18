@@ -104,7 +104,7 @@ _MARK = ('<defs><linearGradient id="tqbg" x1="0" y1="0" x2="1" y2="1"><stop offs
 LOGO = f'<svg class="logo" viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">{_MARK}</svg>'
 FAVICON = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">{_MARK}</svg>'
 
-ORG = {"@type": "Organization", "name": NAME, "url": SITE + "/", "logo": SITE + "/favicon.svg"}
+ORG = {"@type": "Organization", "name": NAME, "url": SITE + "/", "logo": SITE + "/favicon.svg", "email": "tareeqaguide@gmail.com"}
 POPULAR = [("CNIC Renewal Fee", "cnic renewal fee"), ("Passport Fee", "passport fee"),
            ("Electricity Bill Check", "electricity bill check"), ("FBR Filer Status", "fbr filer status"),
            ("NICOP Application", "nicop")]
@@ -613,6 +613,7 @@ simple("about.html", "About Us", f"About {NAME}, a free and independent guide to
 
 simple("contact.html", "Contact", f"Contact {NAME} to report a mistake or suggest a new guide.", "Contact us", f"""
 <p>Found a mistake, an old fee, or want a guide on a new topic? Send us a message with the form below and we will check it. Most messages are answered within a few days.</p>
+<p>You can also email us at <a href="mailto:tareeqaguide@gmail.com">tareeqaguide@gmail.com</a>. Bloggers, journalists and community groups are welcome to quote our <a href="articles/pakistan-government-fees-2026.html">Pakistan government fees 2026</a> table.</p>
 <form class="cform" name="contact" method="POST" data-netlify="true" netlify-honeypot="company" action="thank-you.html">
 <input type="hidden" name="form-name" value="contact">
 <p class="sr"><label>Do not fill this <input name="company"></label></p>
