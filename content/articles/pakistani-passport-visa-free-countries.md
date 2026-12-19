@@ -4,8 +4,8 @@ title: 'Visa-Free Countries for Pakistani Passport Holders 2026: Full List'
 description: 'Where can Pakistanis travel without a visa? 2026 list of visa-free, visa on arrival and eTA countries for the Pakistani passport, Henley rank, and travel tips.'
 category: passport
 order: 51
-published: 2027-01-08
-updated: 2027-01-08
+published: 2026-12-19
+updated: 2026-12-19
 summary: In the July 2026 Henley Passport Index, the Pakistani passport gave entry to about 30 destinations without a visa in advance. These include Maldives, Nepal, Cambodia and Sri Lanka (eTA) in Asia, Rwanda and Kenya (eTA) in Africa, and Caribbean islands like Barbados and Trinidad and Tobago.
 urdu: 'Pakistani passport par taqreeban 30 mulkon mein pehle se visa liye baghair ja sakte hain, jaise Maldives, Nepal, Cambodia, Sri Lanka (eTA), Kenya (eTA), Rwanda aur Barbados. Kuch mulkon mein visa airport par milta hai. Safar se pehle embassy se zaroor confirm karein.'
 faqs:

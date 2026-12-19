@@ -4,8 +4,8 @@ title: "Married Women's Passport in Pakistan 2026: Keep Father's Name or Add Hus
 description: "Since February 2026, married Pakistani women can keep their father's name on the passport instead of the husband's. What to bring, CNIC tips, and how to change the name."
 category: passport
 order: 50
-published: 2027-01-08
-updated: 2027-01-08
+published: 2026-12-19
+updated: 2026-12-19
 summary: Since February 2026, DGI&P lets women keep their father's name on the passport whatever their marital status, after directions from the Lahore High Court. You can still choose your husband's name. Make sure your CNIC details match the choice you make, and check the printout before signing.
 urdu: 'February 2026 se shadi shuda khawateen passport par walid ka naam rakh sakti hain, shohar ka naam lagana zaroori nahin. Chahein to shohar ka naam bhi likhwa sakti hain. Passport office jane se pehle CNIC ki tafseelat check kar lein.'
 faqs:

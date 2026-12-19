@@ -4,8 +4,8 @@ title: 'E-Passport in Pakistan 2026: Fee, Chip Features and What Happens to Your
 description: 'Pakistan e-passport explained: issued since 23 October 2026, chip and NFC features, 2026 fee table, whether old machine-readable passports stay valid, and how to apply.'
 category: passport
 order: 49
-published: 2027-01-08
-updated: 2027-01-08
+published: 2026-12-19
+updated: 2026-12-19
 summary: Since 23 October 2026, Pakistan issues only e-passports, which carry an electronic chip with your passport and biometric data. Your old machine-readable passport stays valid until its expiry date. A 36-page, 5-year e-passport costs Rs 9,000 normal or Rs 15,000 urgent.
 urdu: '23 October 2026 se Pakistan sirf e-passport bana raha hai, jis mein chip lagi hoti hai. Aap ka purana machine readable passport expiry tak chalta rahega, naya banwane ki zaroorat nahin. 36 safhay 5 saal e-passport ki normal fees Rs 9,000 hai.'
 faqs:
