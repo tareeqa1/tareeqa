@@ -1,8 +1,9 @@
 ---
+seo_title: 'Punjab Police Character Certificate Form PDF Download 2026'
 title: 'Punjab Police Character Certificate Form PDF, Fee & Process'
-description: 'Download the Punjab police character certificate form PDF (free printable), with fee Rs 500, documents, PKM steps, authority letter for overseas applicants and FAQs.'
+description: 'Download the Punjab police character certificate form PDF and affidavit format (free printable). Fee Rs 500, documents, PKM steps and how to apply from abroad.'
 category: services
-updated: 2026-12-16
+updated: 2026-12-21
 order: 32
 summary: Download our free printable Punjab police character certificate form PDF (application sheet, authority letter and affidavit), then visit any Police Khidmat Markaz with your original CNIC and passport. The fee is Rs 500 at the counter (reported in 2025 and 2026) and the certificate is usually ready in about 3 working days. Overseas Pakistanis can apply through a blood relative.
 urdu: 'Punjab police character certificate ka form PDF neeche se free download karein, print karke bharein aur original CNIC, passport aur affidavit ke saath kisi bhi Police Khidmat Markaz jayein. Fees Rs 500 counter par jama hoti hai aur taqreeban 3 working days mein certificate mil jata hai. Bahar rehne wale authority letter de kar apne khoon ke rishtedar se apply karwa sakte hain.'
@@ -23,6 +24,10 @@ faqs:
   a: No. The certificate is issued and handed over (or couriered) by the Police Khidmat Markaz. Websites that offer an instant certificate download are not official. The form PDF on this page is only to prepare your application.
 - q: How do I check that a character certificate is genuine?
   a: Certificates issued by Police Khidmat Markaz carry a QR code and reference number. Embassies and employers can check them on the PKM document verification page at pkm.punjab.gov.pk/verify.
+- q: What should the affidavit for a police character certificate say?
+  a: That you are a citizen of Pakistan, your CNIC number and address, that you have no criminal case registered or pending against you, and that the information you gave is true. Type it on stamp paper and sign it. A sample is in the affidavit format section on this page and on page 3 of the PDF.
+- q: Is a police clearance certificate the same as a character certificate?
+  a: Yes. Embassies and employers abroad often call it a police clearance certificate (PCC). In Punjab it is issued as the police character certificate by Police Khidmat Markaz.
 - q: Is a police character certificate the same as police verification?
   a: No. Police verification is for tenants, employees or domestic workers. A character certificate is about your own record.
 sources:
@@ -92,6 +97,14 @@ A police character certificate says you have no criminal record in Punjab. You u
 - Recent photographs.
 - If you live abroad: an authority letter for the relative who applies for you.
 
+## Affidavit format for police character certificate
+
+PKM asks for a short affidavit on stamp paper. Type it like this, fill in your own details and sign it:
+
+*I, [full name], son/daughter/wife of [father's or husband's name], holder of CNIC No. [13-digit number], resident of [full address, police station, district], do hereby solemnly affirm and declare that I am a citizen of Pakistan, that no criminal case is registered or pending against me in any police station or court, and that I have never been convicted by any court. The information given in my application for a police character certificate is true and correct to the best of my knowledge and belief.*
+
+Add the deponent's signature and date at the end. Page 3 of the free PDF above has the same text ready to copy. Some districts also ask for the affidavit to be attested by an oath commissioner, so ask at your PKM.
+
 ## Character certificate fee in Punjab
 
 | Service | Fee | Time |
@@ -126,9 +139,9 @@ Need your NICOP first? See the [Pakistani ID card fee in Saudi Arabia](pakistani
 
 You can download the **form** from this page, but not the **certificate** itself. The certificate is printed and handed over by the Police Khidmat Markaz, with a QR code and reference number. Anyone can check a certificate on the [PKM verification page](https://pkm.punjab.gov.pk/verify). Be careful with websites that promise an instant certificate download.
 
-## Police verification vs character certificate
+## Police clearance certificate, police verification and character certificate
 
-They are different. A **police verification certificate** confirms details for a tenant, employee or domestic worker. A **character certificate** is about your own record. Both are available at Police Khidmat Markaz centres.
+A **police clearance certificate (PCC)**, as embassies abroad call it, is the same document as the Punjab police character certificate. A **police verification** is different. A **police verification certificate** confirms details for a tenant, employee or domestic worker. A **character certificate** is about your own record. Both are available at Police Khidmat Markaz centres.
 
 ## Tips to avoid delays
 
