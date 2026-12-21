@@ -687,6 +687,14 @@ sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps
 write("sitemap.xml", sm)
 write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {SITE}/sitemap.xml\n")
 write("favicon.svg", FAVICON)
+# Netlify also serves every page without ".html" (/blog and /blog.html), so Google indexed some
+# pages twice. Send each extensionless address to the one canonical ".html" URL with a 301.
+_rd = []
+for _u, _ in urls:
+    if _u.endswith(".html"):
+        _rd.append(f"/{_u[:-5]} /{_u} 301!")
+        _rd.append(f"/{_u[:-5]}/ /{_u} 301!")
+write("_redirects", "\n".join(_rd) + "\n")
 _llms = [f"# {NAME}\n", f"> {NAME} explains Pakistani government services (NADRA, passport, bills, FBR tax, overseas Pakistanis) in plain English and Roman Urdu, with 2026 fees and official sources. Last updated {UPDATED}.\n"]
 for _k, (_cn, _cd) in CATS.items():
     _llms.append(f"\n## {_cn}\n")
