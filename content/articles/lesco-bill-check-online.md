@@ -1,7 +1,7 @@
 ---
-seo_title: 'LESCO Bill Check Online 2026: Duplicate Bill Download'
-title: 'LESCO Bill Check Online 2026: Duplicate Bill by Reference Number'
-description: Check your LESCO bill online for Lahore, Kasur, Okara, Sheikhupura or Nankana Sahib with the 14-digit reference number. Print the duplicate bill and pay it.
+seo_title: 'LESCO Bill Check Online 2026: Lahore Duplicate Bill Download'
+title: 'LESCO Bill Check Online 2026: Lahore Electric Supply Company Duplicate Bill'
+description: 'LESCO (Lahore Electric Supply Company) bill check online for Lahore, Kasur, Okara, Sheikhupura and Nankana Sahib. Enter the 14-digit reference number, print the duplicate bill and pay it.'
 category: bills
 order: 10
 summary: Go to bill.pitc.com.pk, pick LESCO, type the 14-digit reference number and press search. The duplicate bill opens for Lahore, Kasur, Okara, Sheikhupura and Nankana Sahib, and you can pay it in any banking app.
@@ -9,6 +9,8 @@ urdu: Lahore, Kasur, Okara, Sheikhupura ya Nankana mein bijli LESCO deta hai. Bi
 faqs:
 - q: Is Sheikhupura or Kasur under LESCO?
   a: Yes. LESCO serves Lahore, Kasur, Okara, Sheikhupura and Nankana Sahib, so choose LESCO for these districts.
+- q: What is the full name of LESCO?
+  a: LESCO is the Lahore Electric Supply Company, the government power company for Lahore, Kasur, Okara, Sheikhupura and Nankana Sahib. Its bills are printed through PITC at bill.pitc.com.pk.
 - q: Is Gujranwala electricity LESCO or GEPCO?
   a: Gujranwala is GEPCO, not LESCO. Choose GEPCO on bill.pitc.com.pk if your bill comes from Gujranwala.
 - q: Where is the reference number on a LESCO bill?
@@ -36,12 +38,23 @@ sources:
   url: https://www.lesco.gov.pk/
 - title: Ministry of Energy (Power Division), electricity billing
   url: https://power.gov.pk/Detail/YThmNWQ5OGQtZGY5NC00NDk0LTgzN2MtZThhZTEzMTY5NTg2
-updated: '2026-12-18'
+updated: '2026-12-22'
 ---
+
+## LESCO bill check at a glance
+
+| Item | Details |
+| --- | --- |
+| Full name | Lahore Electric Supply Company (LESCO) |
+| Official bill site | bill.pitc.com.pk (choose LESCO), linked from lesco.gov.pk |
+| What you need | 14-digit reference number |
+| Cost | Free, no login |
+| Pay by | Banking app, bill QR code, JazzCash, Easypaisa, bank branch |
+| Helpline | 118 |
 
 ## Which areas does LESCO serve?
 
-LESCO supplies power to five districts in central Punjab. The head office is in Lahore.
+LESCO (Lahore Electric Supply Company) supplies power to five districts in central Punjab. The head office is in Lahore.
 
 | District | Main towns |
 | --- | --- |
