@@ -1,12 +1,12 @@
 ---
 seo_title: 'K-Electric Bill Online 2026: Duplicate Bill Check'
 title: 'K-Electric Bill Online 2026: Duplicate Bill Check, Download and Pay'
-updated: '2026-12-18'
+updated: '2026-12-22'
 description: 'Check your K-Electric (KE) duplicate bill online with the 13-digit account number on KE Live, WhatsApp 0348-0000118 or SMS 8119. Download, pay and complain.'
 category: bills
 order: 8
 summary: Use the 13-digit account number from the top right of your KE bill. You can see the current bill on the KE Live app or live.ke.com.pk, on WhatsApp at 0348-0000118, or by sending BILL and your account number to 8119. KE Live and WhatsApp also let you download the last 6 months of bills, pay online and lodge complaints.
-urdu: K-Electric ka bill dekhne ke liye bill ke upar right side par likha 13 hindson ka account number lein, phir KE Live app ya live.ke.com.pk par bill dekhein, download karein aur pay karein.
+urdu: K-Electric ka bill dekhne ke liye bill ke upar right side par likha 13 hindson ka account number lein. KE Live app, WhatsApp 0348-0000118 (HI likhein) ya 8119 par "BILL account number" SMS kar ke bill mangwayein. Bijli band ho to 118 par call karein.
 faqs:
 - q: Where is my K-Electric account number?
   a: It is the 13-digit number at the top right corner of your KE bill.
@@ -22,6 +22,8 @@ faqs:
   a: You need the 13-digit account number. Find it on any old bill or a bank payment receipt, or call 118 from the phone number registered with KE.
 - q: Can I get a K-Electric income tax certificate?
   a: Yes. KE's WhatsApp service lets you download the income tax certificate for the tax deducted on your electricity bills, which helps when you file your return.
+- q: Can I check a K-Electric bill on the PITC (WAPDA) website?
+  a: No. bill.pitc.com.pk is for LESCO, MEPCO and other government companies. Karachi uses K-Electric's own app, website, WhatsApp and SMS 8119.
 - q: What is the K-Electric helpline number?
   a: Call 118 from any phone in Karachi, or use WhatsApp 0348-0000118.
 sources:
@@ -29,11 +31,26 @@ sources:
   url: https://ke.com.pk/?p=6099
 - title: K-Electric, Know Your Bill
   url: https://ke.com.pk/?p=3895
+- title: K-Electric, 8119 SMS service
+  url: https://ke.com.pk/new-connections/8119-sms-service/
+- title: K-Electric, KE WhatsApp
+  url: https://ke.com.pk/?p=11198
 ---
+
+## Quick answer
+
+| Method | What to do | Needs internet? |
+| --- | --- | --- |
+| KE Live app or website | Add your 13-digit account number and open the bill | Yes |
+| WhatsApp | Send **Hi** to **0348-0000118** | Yes |
+| SMS | Send `BILL 0400012345678` to **8119** | No |
+| Phone | Call **118** | No |
+
+All four channels are run by K-Electric itself. You do not need any third-party "bill checker" website.
 
 ## What you need
 
-Your **13-digit account number**. It is printed at the top right corner of your K-Electric bill.
+Your **13-digit account number**. It is printed at the top right corner of your K-Electric bill and usually starts with **0400**. It is not your CNIC and not the meter number. Keep a photo of one bill on your phone.
 
 ## Method 1: KE Live app
 

@@ -13,12 +13,28 @@ faqs:
   a: No. K-Electric customers should use the K-Electric website or app with their account number.
 - q: Is a printed online bill valid for payment?
   a: Yes. Banks accept the duplicate bill printed from the official site.
+- q: Can I check my electricity bill with my CNIC?
+  a: No. The official PITC site only searches by the 14-digit reference number or customer ID. Use an old bill, a bank receipt or call 118.
+- q: How do I get a K-Electric duplicate bill?
+  a: Use the KE Live app, send HI on WhatsApp to 0348-0000118, or SMS BILL and your 13-digit account number to 8119.
+- q: When does the new month's bill come online?
+  a: A few days after your meter reading date. If it is not there yet, try again after two or three days.
 - q: What is the WAPDA complaint number?
   a: Dial 118 from any phone for electricity complaints in LESCO, MEPCO, IESCO, FESCO, GEPCO, PESCO, HESCO and other WAPDA companies.
 sources:
 - title: PITC official bill portal
   url: https://bill.pitc.com.pk
+- title: K-Electric, KE WhatsApp
+  url: https://ke.com.pk/?p=11198
+updated: '2026-12-15'
 ---
+
+## Quick answer
+
+| You live in | Use | Number you need |
+| --- | --- | --- |
+| Lahore, Multan, Islamabad, Faisalabad, Peshawar, Hyderabad and every non-Karachi area | **bill.pitc.com.pk** | 14-digit reference number |
+| Karachi | **K-Electric** (KE Live, WhatsApp 0348-0000118, SMS 8119) | 13-digit account number |
 
 ## What you need
 
@@ -41,10 +57,22 @@ Only your **14-digit reference number**. It is printed near the top of every ele
 | FESCO | Faisalabad, Sargodha, Jhang |
 | IESCO | Islamabad, Rawalpindi, Attock, Jhelum |
 | GEPCO | Gujranwala, Sialkot, Gujrat |
-| PESCO / TESCO | Khyber Pakhtunkhwa and former tribal districts |
-| HESCO / SEPCO | Hyderabad, Sukkur and interior Sindh |
+| PESCO | Peshawar, Mardan, Swat, Abbottabad and most of Khyber Pakhtunkhwa |
+| TESCO | Former tribal districts of KP |
+| HESCO | Hyderabad and lower Sindh |
+| SEPCO | Sukkur, Larkana and upper Sindh |
 | QESCO | Quetta and Balochistan |
 | K-Electric | Karachi (uses its own website and app) |
+
+## How to read your electricity bill
+
+- **Reference number:** 14 digits, near the top. You need it for every online check and payment.
+- **Units consumed:** present reading minus previous reading. This decides your slab and rate.
+- **Protected or non-protected:** household users who stay at or under 200 units a month for the last six months get cheaper "protected" rates. Crossing 200 units even once can remove this for the next months.
+- **FPA (fuel price adjustment):** an extra charge or refund that the regulator announces each month.
+- **Taxes:** GST, electricity duty and, for non-filers with large bills, extra income tax.
+- **Arrears:** any unpaid amount from earlier months.
+- **Payable within / after due date:** pay the first amount to avoid the late charge.
 
 ## Ways to pay the bill
 
@@ -65,7 +93,7 @@ Each company has its own page with the areas it serves, its official website and
 - [GEPCO bill check](gepco-bill-check-online.html) (Gujranwala, Sialkot)
 - [PESCO bill check](pesco-bill-check-online.html) (Peshawar, KP)
 - [HESCO bill check](hesco-bill-check-online.html) (Hyderabad, lower Sindh)
-- [K-Electric bill](k-electric-bill-online.html) (Karachi)
+- [K-Electric bill](k-electric-bill-online.html) (Karachi: KE Live, WhatsApp, SMS 8119)
 
 ## Reference number not working?
 
@@ -73,3 +101,7 @@ Each company has its own page with the areas it serves, its official website and
 - Type only digits, without spaces or dashes.
 - A new month's bill appears a few days after the meter reading date. Try again later.
 - Lost every old bill? A previous bank payment receipt or SMS alert also shows the reference number, or call 118.
+
+## Gas bill too?
+
+Gas bills work the same way with a consumer number. See [check gas bill online: SNGPL and SSGC](check-gas-bill-online-sngpl-ssgc.html), or [pay Pakistan bills from abroad](pay-pakistan-bills-from-abroad.html) if you are overseas.

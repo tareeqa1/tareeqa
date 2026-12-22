@@ -4,7 +4,7 @@ title: '668 SIM Information: Check How Many SIMs Are on Your CNIC (2026)'
 description: 'Send your CNIC number to 668 to see how many SIMs are registered in your name. Online check, the 8-SIM limit, 668 not replying, and how to block a SIM you do not own.'
 category: nadra
 order: 6
-updated: 2026-12-21
+updated: 2026-12-22
 summary: Send your 13-digit CNIC number (without dashes) by SMS to 668. PTA's system replies with the number of SIMs on your CNIC and the network of each. Remove unknown SIMs at that operator's franchise.
 urdu: Apne shanakhti card par kitni SIMs hain, yeh janne ke liye apna 13 hindson ka CNIC number bina dash ke 668 par SMS karein. Jo SIM aap ki nahi, use franchise ja kar band karwayein.
 faqs:
@@ -22,6 +22,8 @@ faqs:
   a: No. It shows only how many SIMs each network has issued on your CNIC. To see the actual numbers, visit that network's franchise with your CNIC.
 - q: What is 668 verification?
   a: 668 is PTA's SIM Information System. Mobile companies also use it to check that a SIM is issued against the right CNIC after biometric verification. For you, it is the free way to see your own SIM count.
+- q: Am I responsible if someone else uses a SIM on my CNIC?
+  a: Yes. PTA warns that the registered owner can be held responsible if a SIM in their name is used for an illegal act, so do not let others use SIMs on your CNIC.
 - q: Can I check SIMs on my family member's CNIC?
   a: Yes, the SMS works with any CNIC number, but only the card holder can block a SIM, in person with their original CNIC.
 sources:
@@ -33,6 +35,8 @@ sources:
   url: https://www.brecorder.com/news/4348307
 - title: Daily Pakistan, PTA proposal for 3 SIMs per CNIC, Nov 2026
   url: https://en.dailypakistan.com.pk/14-Nov-2026/pakistanis-may-be-allowed-only-3-sims-per-id-card-under-new-pta-proposal
+- title: ARY News, PTA urges citizens to check SIMs on their CNICs, 5 June 2026
+  url: https://arynews.tv/pta-urges-citizens-to-check-sims-registered-against-their-cnics
 - title: Dawn, SIM information system introduced
   url: https://www.dawn.com/news/879496
 ---
@@ -102,10 +106,17 @@ At present one CNIC can hold **8 SIMs: 5 for voice and 3 for data**. In November
 - After you gave a copy of your CNIC to a shop, agent or employer.
 - Before you buy a new SIM, to make sure you are under the limit.
 
+## How to stay safe
+
+- **Buy SIMs only from official franchises** and customer service centres, never from street sellers.
+- **Do not give your thumb impression twice.** If a seller says the scan "failed", ask for proof. A second scan can be used to issue a SIM you never receive.
+- **Do not let other people use a SIM in your name**, even relatives or employees. PTA says the owner can be held responsible for its misuse.
+
 ## Why this matters
 
 - A SIM misused for fraud or crime can be traced back to your CNIC.
 - Extra unused SIMs can stop you from getting a new one.
+- Bank apps, wallets and WhatsApp are linked to SIMs. A SIM in the wrong hands can be used to take over these accounts.
 - Overseas Pakistanis bringing a phone home also need a SIM in their own name to register it with PTA. See [PTA phone registration for overseas Pakistanis](pta-mobile-registration-overseas-pakistanis.html).
 
 ## Roman Urdu mein parhna chahte hain?
