@@ -1,8 +1,10 @@
 ---
-title: 'Pakistani Passport Renewal from Abroad 2026: Online Steps, e-Passport and Fees'
-description: 'Renew a Pakistani passport online from the USA, UK, Gulf or Europe in 2026: the switch to e-passports, documents, fees and delivery time.'
+seo_title: 'Pakistani Passport Renewal Online for Overseas 2026: Fee & Steps'
+title: 'Pakistani Passport Renewal Online for Overseas Pakistanis 2026: Steps, e-Passport and Fees'
+description: 'Pakistani passport renewal online for overseas Pakistanis in 2026: who qualifies, 8 steps on onlinemrp.dgip.gov.pk, UAE e-passport fees, documents and delivery time.'
 category: overseas
 order: 24
+updated: 2026-12-21
 summary: If your details match your old passport and NADRA record, you can renew from abroad online at onlinemrp.dgip.gov.pk and pay by card. Since 23 October 2026 all passport offices and missions issue only e-passports. Missions set fees in local currency, so check your embassy or consulate page before paying.
 urdu: Bahar reh kar passport renew karne ke liye onlinemrp.dgip.gov.pk par account banayein, Renewal chunein, photo aur purane passport ki scan upload karein aur card se fees dein. Ab sirf e-passport banta hai. Fees har mulk ke embassy ke hisaab se alag hai.
 faqs:
@@ -16,6 +18,12 @@ faqs:
   a: DGIP lists about 21 working days for normal and 5 for urgent after processing. Courier time to your country is extra.
 - q: My passport is lost abroad. Can I renew online?
   a: No. A lost passport needs a police report and an in-person application at your embassy or consulate.
+- q: Can I renew my Pakistani passport online from Saudi Arabia or the UAE?
+  a: Yes. The same portal onlinemrp.dgip.gov.pk works from the Gulf. The Embassy in Abu Dhabi says to apply only when your passport has less than six months of validity left.
+- q: How much is the passport renewal fee in the UAE?
+  a: Since 23 October 2026 a 36-page 5-year e-passport costs AED 145 normal or AED 235 urgent, and a 36-page 10-year one AED 215 or AED 355, as announced by the Embassy of Pakistan in Abu Dhabi.
+- q: Can I renew my child's passport online from abroad?
+  a: Yes, if the child already had a Pakistani passport and the details have not changed. A child's first passport needs an in-person visit to the embassy or consulate.
 - q: Do I need NICOP to renew my passport abroad?
   a: You need a valid CNIC or NICOP. If your card has expired, renew it first with the Pak ID app.
 sources:
@@ -25,6 +33,8 @@ sources:
   url: https://dgip.gov.pk/passport/ordinary-passport.php
 - title: Express Tribune, e-passport replaces old system as costs double (16 Oct 2026)
   url: https://tribune.com.pk/story/2635112/e-passport-replaces-old-system-as-costs-double
+- title: Gulf News, Pakistan e-passport issuance begins in UAE, new fees (23 Oct 2026)
+  url: https://gulfnews.com/uae/dubai/pakistani-expats-in-uae-e-passport-issuance-begins-new-fees-and-renewal-rules-explained-1.500721565
 - title: Pak ID app by NADRA (for NICOP renewal)
   url: https://id.nadra.gov.pk
 ---
@@ -61,6 +71,19 @@ Your old machine-readable passport stays valid until its expiry date. You do not
 
 Passport fees abroad are set by each mission in **local currency** (USD, GBP, AED, SAR and so on). With the e-passport switch the fee went up. In Pakistan, for comparison, a 5-year 36-page e-passport now costs **Rs 9,000 normal** and **Rs 15,000 urgent**, about double the old fee.
 
+### Example: e-passport fee in the UAE (from 23 October 2026)
+
+The Embassy of Pakistan in Abu Dhabi announced these e-passport fees for renewal and new passports:
+
+| Pages | Validity | Normal | Urgent |
+| --- | --- | --- | --- |
+| 36 pages | 5 years | AED 145 | AED 235 |
+| 36 pages | 10 years | AED 215 | AED 355 |
+| 72 pages | 5 years | AED 260 | AED 425 |
+| 72 pages | 10 years | AED 390 | AED 635 |
+
+A passport lost for the first time costs double these amounts, and a second loss four times. Other countries charge their own local amounts, so use the next table to find yours.
+
 | What to check | Where |
 | --- | --- |
 | Exact fee for your country | Your embassy or consulate website, passport section |
@@ -68,6 +91,20 @@ Passport fees abroad are set by each mission in **local currency** (USD, GBP, AE
 | Courier charges | Added at checkout, depends on the country |
 
 > Always check the fee on the official portal on the day you apply. Fees abroad change with exchange rates and DGIP notices.
+
+## Renewing from Saudi Arabia, the UAE, the UK or the USA
+
+The online steps above are the same in every country. What changes is the fee currency and where a passport is printed or collected:
+
+| You live in | What to know |
+| --- | --- |
+| UAE | Fees in AED (table above). The Abu Dhabi embassy says apply when less than 6 months of validity is left. |
+| Saudi Arabia | Fees in SAR, set by the embassy in Riyadh and the consulate in Jeddah. Renew your NICOP first if it has expired: see the [ID card fee in Saudi Arabia](pakistani-id-card-fee-in-saudi-arabia.html). |
+| UK | Fees in GBP. Apply online, and the passport is sent to you or to your mission by courier. |
+| USA and Canada | Fees in USD or CAD, set by each consulate. Courier time is often the longest. |
+| Europe | Fees in EUR. Several countries are served by one embassy, so check which one covers your city. |
+
+If anything about you has changed (name, marital status, nationality), the online renewal will not work and you must book an in-person visit at the mission.
 
 ## How long it takes
 
@@ -86,4 +123,7 @@ DGIP lists about **21 working days for normal** and **5 working days for urgent*
 
 - **Renew your NICOP first** if it has expired. Use the [NICOP guide](nicop-fee-2026.html) for current fees.
 - If you hold foreign nationality and your NADRA record shows dual nationality, carry both passports when you travel.
-- Keep the application tracking ID. Your mission will ask for it if there is a delay.
+- Keep the application tracking ID. Your mission will ask for it if there is a delay. You can also follow it with our [passport tracking guide](passport-tracking-pakistan.html).
+- Renewing in Pakistan instead? See [passport renewal online in Pakistan](passport-renewal-online-pakistan.html). For a child, see the [child passport guide](child-passport-pakistan.html).
+
+Working in the Gulf? A Punjab police character certificate is often needed for a work visa, and a relative can apply for you. See the [Punjab police character certificate form PDF](police-character-certificate-punjab.html). Living in Saudi Arabia? See the [Pakistani ID card fee in Saudi Arabia](pakistani-id-card-fee-in-saudi-arabia.html).

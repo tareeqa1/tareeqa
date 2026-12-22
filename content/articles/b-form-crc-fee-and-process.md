@@ -1,4 +1,5 @@
 ---
+seo_title: 'B-Form Fee 2026: NADRA Child Registration Certificate'
 title: B-Form (CRC) Fee 2026 and How to Apply on Pak ID or at NADRA
 description: 'NADRA B-Form (CRC) fee 2026: Rs 50 normal and Rs 500 executive. Documents, photo and fingerprint rules, Pak ID app steps, lost B-Form and mother without CNIC.'
 category: nadra

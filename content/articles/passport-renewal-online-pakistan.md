@@ -1,4 +1,5 @@
 ---
+seo_title: 'Passport Renewal Online Pakistan 2026: Step by Step'
 title: 'Passport Renewal Online in Pakistan 2026: Step-by-Step on DGIP Portal'
 description: 'Renew your Pakistani passport online from home in 2026 on the DGIP portal: fees, who can apply, Pak ID fingerprint check, card payment and courier delivery.'
 category: passport
@@ -103,3 +104,5 @@ See our full [passport tracking guide](passport-tracking-pakistan.html).
 | Payment | Debit or credit card | QR code, banking app, or bank |
 | Delivery | Courier to your home | Collect from the office |
 | Best for | Simple renewals | First passports, corrections, children |
+
+Getting a passport for a job abroad? Most work visas also need a police character certificate. Download the [Punjab police character certificate form PDF](police-character-certificate-punjab.html).

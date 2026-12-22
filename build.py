@@ -53,7 +53,7 @@ for _f in glob.glob(os.path.join(_HERE, "content", "articles", "*.md")):
         body=_render(_m.group(2)), order=float(_fm.get("order", 9999)),
         updated=str(_fm.get("updated") or DEFAULT_UPDATED), published=str(_fm.get("published") or _fm.get("updated") or DEFAULT_UPDATED), faqs=_faqs,
         sources=[(str(x["title"]), str(x["url"])) for x in (_fm.get("sources") or []) if x.get("url")],
-        image=str(_fm.get("image") or ""), image_alt=str(_fm.get("image_alt") or "")))
+        image=str(_fm.get("image") or ""), image_alt=str(_fm.get("image_alt") or ""), seo_title=str(_fm.get("seo_title") or "")))
     if _fm.get("urdu"):
         URDU[_slug] = str(_fm["urdu"])
 ARTICLES.sort(key=lambda x: (x["order"], x["slug"]))
@@ -104,7 +104,7 @@ _MARK = ('<defs><linearGradient id="tqbg" x1="0" y1="0" x2="1" y2="1"><stop offs
 LOGO = f'<svg class="logo" viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">{_MARK}</svg>'
 FAVICON = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">{_MARK}</svg>'
 
-ORG = {"@type": "Organization", "name": NAME, "url": SITE + "/", "logo": SITE + "/favicon.svg"}
+ORG = {"@type": "Organization", "name": NAME, "url": SITE + "/", "logo": SITE + "/favicon.svg", "email": "tareeqaguide@gmail.com"}
 POPULAR = [("CNIC Renewal Fee", "cnic renewal fee"), ("Passport Fee", "passport fee"),
            ("Electricity Bill Check", "electricity bill check"), ("FBR Filer Status", "fbr filer status"),
            ("NICOP Application", "nicop")]
@@ -119,15 +119,18 @@ CAT_INTRO = {
     "nadra": ("Most NADRA work starts with your CNIC: renewing it before it expires, getting a duplicate after a loss, or registering children with a B-Form (CRC). Overseas Pakistanis use the NICOP instead of a CNIC.",
               "Each guide lists the current NADRA fee for normal, urgent and executive service, the documents to bring, and whether you can apply online through Pak ID or must visit a NADRA centre."),
     "passport": ("Pakistani passports are issued by the Directorate General of Immigration and Passports (DGI&P). Fees depend on the number of pages, validity and normal or urgent processing.",
-                 "These guides cover the passport fee table, renewal online and from abroad, child passports, a lost passport and tracking your application by SMS 9988 or online."),
+                 "These guides cover the passport fee table, renewal online and from abroad, child passports, a lost passport and tracking your application by SMS 9988 or online.",
+                 "Before you apply, check that your CNIC is valid and your details match, because the passport is made from your NADRA record. Children need a B-Form, and a parent must come with them."),
     "bills": ("Every government power company (LESCO, MEPCO, IESCO, FESCO, GEPCO, PESCO, HESCO) prints its bills through PITC, so the duplicate bill is found with the 14-digit reference number. Karachi uses K-Electric, and gas bills come from SNGPL or SSGC.",
               "Pick your company below to see which districts it serves, how to download the duplicate bill, how to pay it online and who to call for complaints."),
     "tax": ("FBR guides in simple words: how to get an NTN on IRIS, how to become a filer, and how to check if you are on the Active Taxpayer List (ATL) by SMS 9966 or online.",
-            "Being a filer lowers the withholding tax you pay on property, vehicles, bank withdrawals and more, so it is worth doing even on a small income."),
+            "Being a filer lowers the withholding tax you pay on property, vehicles, bank withdrawals and more, so it is worth doing even on a small income.",
+            "Start with the NTN guide if you are new to FBR. Once you have an NTN, the filer guide explains how to file your yearly income tax return on IRIS before the deadline, usually 30 September, and how your name is added to the ATL after filing.",
+            "Salaried people, freelancers, shopkeepers and overseas Pakistanis with income or property in Pakistan can all use these guides. Each one lists the documents you need, the steps on IRIS or the Tax Asaan app, and common mistakes to avoid."),
     "overseas": ("Guides for Pakistanis living abroad: renewing a passport from outside Pakistan, the Pakistan Origin Card (POC) and NICOP, registering a phone with PTA, opening a Roshan Digital Account, sending money home and paying family bills.",
                  "Each guide says what you can do online from abroad and what needs a visit to an embassy, a consulate or an office in Pakistan."),
     "services": ("Provincial and local services that people search for most: driving licence renewal, vehicle token tax, police character certificate, domicile certificate and the BISP 8171 programme.",
-                 "Rules differ by province. These guides mostly cover Punjab, with official links so you can check the current fee before you go."),
+                 "Rules differ by province. These guides mostly cover Punjab, and we note the date we last checked each fee."),
 }
 
 # ---------------------------------------------------------------- layout
@@ -213,7 +216,7 @@ def page(path, title, desc, body, schema=None, depth=0, og_type="website", extra
 <footer class="ftr"><div class="wrap">
 <div class="fgrid">
 <div class="fabout"><a class="brand" href="{r}index.html">{LOGO}<span class="bname"><span>Taree<span class="q">qa</span></span><small>{TAG}</small></span></a>
-<p>Free, independent step-by-step guides for Pakistani government services: CNIC, passport, bills, FBR tax and more. Every fee is dated and linked to its source.</p></div>
+<p>Free, independent step-by-step guides for Pakistani government services: CNIC, passport, bills, FBR tax and more. Every fee is dated and checked against official sources.</p></div>
 <div><h3>Categories</h3><ul>{fcats}</ul></div>
 <div><h3>Popular guides</h3><ul>{fpop}</ul></div>
 <div><h3>{NAME}</h3><ul><li><a href="{r}about.html">About us</a></li><li><a href="{r}contact.html">Contact</a></li><li><a href="{r}blog.html">All guides</a></li><li><a href="{r}privacy-policy.html">Privacy Policy</a></li><li><a href="{r}disclaimer.html">Disclaimer</a></li><li><a href="{r}sitemap.xml">Sitemap</a></li></ul></div>
@@ -320,7 +323,7 @@ hero_visual = f"""<div class="hvis" aria-hidden="true">{HERO_SCENE}
 <div class="sms">ATL &lt;13-digit CNIC&gt;</div><div class="ok">{I['check']} Reply in seconds</div></div>
 <div class="hcard h3c"><div class="hc-top"><span class="ico c-passport">{ICON['passport']}</span><span><strong>E-passport, 36 pages</strong><small>5-year validity</small></span></div>
 <div class="feerow"><span>Normal</span><b>Rs 9,000</b></div><div class="feerow"><span>Urgent</span><b>Rs 15,000</b></div></div>
-<div class="hbadge">{I['shield']}<span>Official sources linked</span></div>
+<div class="hbadge">{I['shield']}<span>Official sources checked</span></div>
 </div>"""
 
 cats_html = "".join(f"""<a class="catcard reveal" href="category/{k}.html"><span class="ico lg c-{k}">{ICON[k]}</span>
@@ -361,7 +364,7 @@ home_body = f"""
 </ul></div></section>
 
 <section class="sec" id="categories"><div class="wrap">
-<div class="shead"><div><span class="eyebrow">Categories</span><h2>Kaunsa kaam karna hai?</h2><p>Pick a category to see every guide, fee table and official link in one place.</p></div></div>
+<div class="shead"><div><span class="eyebrow">Categories</span><h2>Kaunsa kaam karna hai?</h2><p>Pick a category to see every guide and fee table in one place.</p></div></div>
 <div class="cats">{cats_html}</div></div></section>
 
 <section class="sec alt" id="latest"><div class="wrap">
@@ -391,7 +394,7 @@ home_body = f"""
 <section class="sec alt" id="why"><div class="wrap">
 <div class="shead"><div><span class="eyebrow">Why Tareeqa</span><h2>Why choose Tareeqa</h2><p>Built to make government information simple, honest and easy to act on.</p></div></div>
 <div class="why">
-<div class="wcard reveal"><span class="sico c-nadra">{I['shield']}</span><h3>Official sources linked</h3><p>Every fee and rule links to the official website or source, so you can verify it yourself.</p></div>
+<div class="wcard reveal"><span class="sico c-nadra">{I['shield']}</span><h3>Official sources checked</h3><p>Every fee and rule is checked against the official website or a trusted news source, with the date we checked it.</p></div>
 <div class="wcard reveal"><span class="sico c-passport">{I['cal']}</span><h3>Dates you can trust</h3><p>Each guide shows when it was last checked, so you know how fresh the information is.</p></div>
 <div class="wcard reveal"><span class="sico c-tax">{I['list']}</span><h3>Step by step</h3><p>Fees, documents and every step in order, in simple English and Roman Urdu.</p></div>
 <div class="wcard reveal"><span class="sico c-overseas">{I['check']}</span><h3>Free, no sign-up</h3><p>All guides are free to read. No account, no fees, no hidden charges.</p></div>
@@ -400,7 +403,7 @@ home_body = f"""
 <section class="sec" id="faq"><div class="wrap narrow">
 <div class="shead"><div><span class="eyebrow">FAQ</span><h2>Frequently asked questions</h2></div></div>
 <div class="faq">
-<details class="qa"><summary>Kya Tareeqa ek sarkari website hai?</summary><div class="answer"><p>Nahi. Tareeqa ek independent information website hai. Hum official sources ko link karte hain, lekin hum kisi government department ka hissa nahi hain.</p></div></details>
+<details class="qa"><summary>Kya Tareeqa ek sarkari website hai?</summary><div class="answer"><p>Nahi. Tareeqa ek independent information website hai. Hum official sources se maloomat check karte hain, lekin hum kisi government department ka hissa nahi hain.</p></div></details>
 <details class="qa"><summary>Fees kitni baar check hoti hain?</summary><div class="answer"><p>Har guide par likha hota hai ke us ki fees aur steps aakhri baar kab check kiye gaye. Apply karne se pehle official website par zaroor confirm karein.</p></div></details>
 <details class="qa"><summary>Kya guides parhne ke paise lagte hain?</summary><div class="answer"><p>Nahi, saare guides bilkul free hain aur koi sign-up nahi chahiye.</p></div></details>
 <details class="qa"><summary>Mujhe apna topic nahi mil raha, kya karoon?</summary><div class="answer"><p>Upar search bar mein English ya Roman Urdu mein likhein, ya <a href="contact.html">contact page</a> se humein bata dein.</p></div></details>
@@ -413,7 +416,7 @@ home_schema = [{"@context": "https://schema.org", "@type": "WebSite", "name": NA
                {"@context": "https://schema.org", "@type": "ItemList", "name": "Latest guides", "itemListElement": [
                    {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/articles/{a['slug']}.html", "name": a["title"]} for i, a in enumerate(NEWEST[:10])]}]
 write("index.html", page("index.html", f"{NAME}: CNIC, NADRA, Passport & FBR Guides Pakistan",
-                         "Step-by-step guides for Pakistani government services: CNIC renewal fee, passport fee, electricity bill check, FBR filer status, NICOP and more, with official links.",
+                         "Step-by-step guides for Pakistani government services: CNIC renewal fee, passport fee, electricity bill check, FBR filer status, NICOP and more.",
                          home_body, home_schema, bodycls="home"))
 
 # ---------------------------------------------------------------- articles
@@ -448,23 +451,24 @@ for a in ARTICLES:
         for code, (url, lab) in SMS_SRC.items():
             if re.search(r"\b" + code + r"\b", txt):
                 tag = m.group(1)
-                return blk[:-len(tag) - 3] + f' <a class="osrc" href="{url}" target="_blank" rel="noopener">{I["shield"]}Official source: {lab}</a></{tag}>'
+                return blk[:-len(tag) - 3] + f' <span class="osrc">{I["shield"]}Official source: {lab}</span></{tag}>'
         return blk
     body_html = re.sub(r"<(li|p)>(?:(?!</?\1>).)*?</\1>", _osrc, body_html, flags=re.S)
     def _h2src(m):
         txt = re.sub(r"<[^>]+>", "", m.group(0))
         for code, (url, lab) in SMS_SRC.items():
             if "SMS" in txt.upper() and re.search(r"\b" + code + r"\b", txt):
-                return m.group(0) + f'<p><a class="osrc" href="{url}" target="_blank" rel="noopener">{I["shield"]}Official source: {lab}</a></p>'
+                return m.group(0) + f'<p><span class="osrc">{I["shield"]}Official source: {lab}</span></p>'
         return m.group(0)
     body_html = re.sub(r"<h2[^>]*>.*?</h2>", _h2src, body_html)
+    body_html = re.sub(r'<a [^>]*href="https?://(?!tareeqa\.netlify\.app)[^"]*"[^>]*>(.*?)</a>', r"\1", body_html, flags=re.S)
     if a["faqs"]: heads.append(("faqs", "Frequently asked questions"))
-    if a["sources"]: heads.append(("official-links", "Official links and sources"))
+    if a["sources"]: heads.append(("official-links", "Sources we checked"))
     toc_items = "".join(f'<li><a href="#{h}">{esc(html.unescape(t))}</a></li>' for h, t in heads)
     toc = f'<nav class="toc" aria-label="Table of contents"><p class="toct">{I["list"]} On this page</p><ol>{toc_items}</ol></nav>'
     faq_html = "".join(f'<details class="qa"><summary>{esc(q)}<span class="pm" aria-hidden="true"></span></summary><div><p>{esc(ans)}</p></div></details>' for q, ans in a["faqs"])
     def _host(u): return re.sub(r"^https?://(www\.)?", "", u).split("/")[0]
-    src_html = "".join(f'<li><a href="{esc(u)}" rel="nofollow noopener" target="_blank">{I["ext"]}<span>{esc(t)}<small>{esc(_host(u))}</small></span></a></li>' for t, u in a["sources"])
+    src_html = "".join(f'<li><span class="srci">{I["shield"]}<span>{esc(t)}<small>{esc(_host(u))}</small></span></span></li>' for t, u in a["sources"])
     ur = URDU.get(a["slug"])
     ur_html = f'<div class="urdu" lang="ur-Latn"><strong>Roman Urdu mein</strong><p>{esc(ur)}</p></div>' if ur else ""
     # Rotate links around each article so every guide gets internal links (not only the newest ones)
@@ -486,7 +490,7 @@ for a in ARTICLES:
     for _t, _u in a["sources"]:
         _h = _host(_u)
         if re.search(r"\.gov\.pk$|nadra|fbr|pta\.gov|pitc|bisp|sbp\.org\.pk|dgip|punjab\.gov|epay|sngpl|ssgc|ke\.com\.pk|kp\.gov", _h):
-            _off = f'<li><span>Official website</span><a href="{esc(_u)}" target="_blank" rel="noopener nofollow">{esc(_h)} {I["ext"]}</a></li>'; break
+            _off = f'<li><span>Official website</span><b>{esc(_h)}</b></li>'; break
     kinfo = (f'<div class="abox kinfo"><p class="toct">{I["info"]} Key information</p><ul>'
              + (f'<li><span>Fee</span><b>{esc(_fee.group(0))}</b></li>' if _fee else '')
              + f'<li><span>Category</span><a href="../category/{k}.html">{esc(cname)}</a></li>'
@@ -511,7 +515,7 @@ for a in ARTICLES:
 {ur_html}
 {body_html}
 {('<h2 id="faqs">Frequently asked questions</h2><div class="faq">' + faq_html + '</div>') if a['faqs'] else ''}
-{('<h2 id="official-links">Official links and sources</h2><ul class="src">' + src_html + '</ul>') if a['sources'] else ''}
+{('<h2 id="official-links">Sources we checked</h2><ul class="src">' + src_html + '</ul>') if a['sources'] else ''}
 <aside class="disc" role="note">{I['info']}<div><strong>Disclaimer</strong><p>{NAME} is an independent guide and is not linked to NADRA, DGI&amp;P, FBR, any electricity or gas company, or any government office. Fees and rules can change without notice. Always confirm on the official website before you pay or apply. Last checked {hdate(a['updated'])}.</p></div></aside>
 {share}
 </article>
@@ -536,7 +540,7 @@ for a in ARTICLES:
         schema.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in a["faqs"]]})
     head = f'<meta property="article:modified_time" content="{a["updated"]}">\n<meta property="article:section" content="{esc(cname)}">\n'
-    write(path, page(path, f"{a['title']} | {NAME}", a["desc"], body, schema, depth=1, og_type="article", extra_head=head, bodycls="art"))
+    write(path, page(path, (a["seo_title"] or f"{a['title']} | {NAME}"), a["desc"], body, schema, depth=1, og_type="article", extra_head=head, bodycls="art"))
 
 # ---------------------------------------------------------------- categories
 for k, (cname_long, cdesc) in CATS.items():
@@ -595,16 +599,35 @@ simple("about.html", "About Us", f"About {NAME}, a free and independent guide to
 <p>{NAME} explains everyday Pakistani paperwork in plain words: renewing a CNIC, getting a passport, checking a bill, becoming a tax filer, or handling government work from abroad.</p>
 <p>Government websites have the official information, but it is often hard to find or written in difficult language. We collect it in one place, check it against official and news sources, and show the date we last checked.</p>
 <h2>Our promise</h2>
-<ul><li>Every fee is dated and linked to a source.</li><li>We update guides when rules change.</li><li>We never ask for your CNIC, passwords or payments.</li></ul>
+<ul><li>Every fee is dated and checked against official and trusted news sources.</li><li>We update guides when rules change.</li><li>We never ask for your CNIC, passwords or payments.</li></ul>
+<h2>Why we started</h2>
+<p>Government websites in Pakistan have the right information, but it is often spread across many pages, written in difficult language, or out of date on unofficial blogs. Many people end up paying agents for simple work they could do themselves, or travel to an office only to find a document missing. {NAME} puts the fee, the documents and the steps for each service on one clear page, in English with a short Roman Urdu summary.</p>
+<h2>How we write and check guides</h2>
+<ul><li>We start from the official department's own pages, fee notices and apps.</li><li>We compare them with recent reports in trusted national newspapers to catch new fees and rule changes.</li><li>Every guide shows a "last checked" date, so you know how fresh the information is.</li><li>When a fee or step changes, we update the guide and the date.</li><li>We never invent figures. If something is unclear, we say so and tell you to confirm at the office.</li></ul>
+<h2>Who we are for</h2>
+<p>Students, workers, families, small business owners and overseas Pakistanis who want to finish their sarkari kaam quickly, safely and without paying extra. All guides are free to read.</p>
 <h2>What we cover</h2>
 <ul>{"".join(f'<li><a href="category/{k}.html">{esc(CAT_SHORT[k])}</a>: {esc(v[1])}</li>' for k, v in CATS.items())}</ul>
 <p class="note">{NAME} is independent and is not part of NADRA, DGI&amp;P, FBR or any government office.</p>""",
   lead=f"{TAG}. Free, independent and checked guides for every Pakistani.")
 
-simple("contact.html", "Contact", f"Contact {NAME} to report a mistake or suggest a new guide.", "Contact us", """
-<p>Found a mistake, an old fee, or want a guide on a new topic? Write to us and we will check it.</p>
-<p><strong>Email:</strong> <span class="mono">contact@yourdomain.com</span></p>
-<p class="note">Replace this address with your own email before publishing. Please do not send your CNIC number, passwords or bank details.</p>""",
+simple("contact.html", "Contact", f"Contact {NAME} to report a mistake or suggest a new guide.", "Contact us", f"""
+<p>Found a mistake, an old fee, or want a guide on a new topic? Send us a message with the form below and we will check it. Most messages are answered within a few days.</p>
+<p>You can also email us at <a href="mailto:tareeqaguide@gmail.com">tareeqaguide@gmail.com</a>. Bloggers, journalists and community groups are welcome to quote our <a href="articles/pakistan-government-fees-2026.html">Pakistan government fees 2026</a> table.</p>
+<form class="cform" name="contact" method="POST" data-netlify="true" netlify-honeypot="company" action="thank-you.html">
+<input type="hidden" name="form-name" value="contact">
+<p class="sr"><label>Do not fill this <input name="company"></label></p>
+<p><label for="cn">Your name</label><input id="cn" name="name" type="text" required></p>
+<p><label for="ce">Your email</label><input id="ce" name="email" type="email" required></p>
+<p><label for="ct">Topic</label><select id="ct" name="topic"><option>Report a mistake or old fee</option><option>Suggest a new guide</option><option>Other</option></select></p>
+<p><label for="cm">Message</label><textarea id="cm" name="message" rows="6" required></textarea></p>
+<p><button class="btn primary" type="submit">Send message</button></p>
+</form>
+<h2>What to include</h2>
+<ul><li>The link of the guide you are writing about.</li><li>What is wrong or out of date, and what the correct fee or step is now.</li><li>Where you saw the new information, for example a notice at the office or a news report.</li></ul>
+<h2>What we cannot help with</h2>
+<p>{NAME} is not a government office. We cannot check your application status, change your records, issue documents or take payments. For those, please contact the department directly, for example NADRA, the passport office, FBR or your electricity or gas company.</p>
+<p class="note">Please do not send your CNIC number, passwords, OTP codes or bank details. We will never ask for them.</p>""",
   lead="Report a mistake or suggest a new guide.")
 
 simple("privacy-policy.html", "Privacy Policy", f"Privacy policy for {NAME}.", "Privacy Policy", f"""
@@ -612,14 +635,27 @@ simple("privacy-policy.html", "Privacy Policy", f"Privacy policy for {NAME}.", "
 <h2>Information we collect</h2><p>{NAME} does not ask you to create an account. If you email us, we receive your email address and message and use them only to reply. If you join our newsletter, we store your email address only to send you updates, and you can ask us to remove it at any time.</p>
 <h2>Log files and analytics</h2><p>Like most websites, our hosting provider may log IP addresses, browser type, pages visited and time of visit. We may use analytics tools to understand which guides are useful. This data is not used to identify you.</p>
 <h2>Cookies and local storage</h2><p>{NAME} does not use advertising cookies. Your browser remembers your dark or light mode choice in local storage on your own device. Our fonts are loaded from Google Fonts. If we add analytics or advertising in the future, we will update this policy first and explain how to opt out.</p>
-<h2>Third-party links</h2><p>Our guides link to government and other websites, and our share buttons open WhatsApp, Facebook, X or LinkedIn. We are not responsible for their content or privacy practices.</p>
+<h2>Contact form</h2><p>If you use our contact form, we receive your name, email address and message. We use them only to reply to you and to fix or improve our guides. We do not sell or share them.</p>
+<h2>Third-party services</h2><p>Our share buttons open WhatsApp, Facebook, X or LinkedIn, and our website is hosted on Netlify. These services have their own privacy policies, and we are not responsible for their content or practices.</p>
+<h2>Your choices</h2><p>You can ask us to delete any message or email address you have sent us, and you can unsubscribe from the newsletter at any time by replying to any email or writing through our contact page.</p>
+<h2>Security</h2><p>{NAME} never asks for your CNIC number, passwords, OTP codes, bank card numbers or payments. If someone asks for these in our name, it is a scam.</p>
 <h2>Children</h2><p>We do not knowingly collect information from children under 13.</p>
 <h2>Changes</h2><p>We may update this policy. The date at the top shows the latest version.</p>
 <h2>Contact</h2><p>Questions about this policy can be sent through our <a href="contact.html">contact page</a>.</p>""")
 
 simple("disclaimer.html", "Disclaimer", f"Disclaimer for {NAME}.", "Disclaimer", f"""
 <p>{NAME} is an independent information website. We are not affiliated with NADRA, the Directorate General of Immigration &amp; Passports, FBR, any electricity or gas company or any government body.</p>
-<p>We check fees and steps against official and news sources and show the date we checked them, but rules and fees can change without notice. Always confirm on the official website before paying or applying.</p>""")
+<p>We check fees and steps against official and news sources and show the date we checked them, but rules and fees can change without notice. Always confirm on the official website before paying or applying.</p>
+<h2>No official documents or services</h2>
+<p>We do not issue CNICs, passports, certificates, licences or bills, and we cannot check or change any government record. Images on this website are illustrations made by {NAME}. They are not real government documents or official screenshots.</p>
+<h2>Accuracy</h2>
+<p>We write each guide carefully from official notices, department websites and trusted newspapers, and show the date we last checked it. Even so, a fee, form or process may change before we update the page, or may differ in your province, district or office. {NAME} is not responsible for any loss caused by relying on information on this website.</p>
+<h2>Fees and payments</h2>
+<p>We never collect fees or payments. Pay government fees only at the official office, bank, PSID or official app. Be careful of agents and websites that ask for extra money to do a free or simple service.</p>
+<h2>Names and trademarks</h2>
+<p>Names of departments, companies and apps such as NADRA, DGI&amp;P, FBR, PTA, LESCO or Pak ID are used only to describe their services. They belong to their owners, and their use does not mean that they support or endorse {NAME}.</p>
+<h2>Questions</h2>
+<p>If you find a mistake, please tell us through our <a href="contact.html">contact page</a> so we can fix it.</p>""")
 
 write("thank-you.html", page("thank-you.html", f"Thank you | {NAME}", "Thanks for subscribing.",
       f'<header class="phead"><div class="wrap"><h1>Shukriya! You are subscribed.</h1><p class="alead">We will email you when an important fee or rule changes.</p><p><a class="btn primary" href="index.html">Back to homepage {I["arrow"]}</a></p></div></header>', noindex=True))
@@ -651,6 +687,21 @@ sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps
 write("sitemap.xml", sm)
 write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {SITE}/sitemap.xml\n")
 write("favicon.svg", FAVICON)
+# Netlify also serves every page without ".html" (/blog and /blog.html), so Google indexed some
+# pages twice. Send each extensionless address to the one canonical ".html" URL with a 301.
+_rd = []
+for _u, _ in urls:
+    if _u.endswith(".html"):
+        _rd.append(f"/{_u[:-5]} /{_u} 301!")
+        _rd.append(f"/{_u[:-5]}/ /{_u} 301!")
+write("_redirects", "\n".join(_rd) + "\n")
+_llms = [f"# {NAME}\n", f"> {NAME} explains Pakistani government services (NADRA, passport, bills, FBR tax, overseas Pakistanis) in plain English and Roman Urdu, with 2026 fees and official sources. Last updated {UPDATED}.\n"]
+for _k, (_cn, _cd) in CATS.items():
+    _llms.append(f"\n## {_cn}\n")
+    for _a in ARTICLES:
+        if _a["cat"] == _k:
+            _llms.append(f"- [{_a['title']}]({SITE}/articles/{_a['slug']}.html): {_a['summary']}")
+write("llms.txt", "\n".join(_llms) + "\n")
 print("built", len(urls), "pages")
 
 # ---------------------------------------------------------------- static files and admin panel

@@ -1,4 +1,5 @@
 ---
+seo_title: 'Driving Licence Renewal Punjab 2026: Fee & Online'
 title: 'Driving Licence Renewal in Punjab 2026: Fee and Online Process'
 description: 'Punjab driving licence renewal fee 2026: car Rs 1,830, motorcycle Rs 930 including courier. Renew online with the Dastak app and get it delivered home.'
 category: services

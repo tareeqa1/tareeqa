@@ -1,9 +1,10 @@
 ---
-title: 'Child Passport in Pakistan 2026: Documents, B-Form and Fee'
-description: 'Child passport in Pakistan 2026: B-Form (CRC) and juvenile card rules, parents'' documents, consent for divorced parents, 5-year validity and fees.'
+seo_title: 'Child Passport Fee in Pakistan 2026: Rs 9,000, B-Form & Documents'
+title: 'Child Passport in Pakistan 2026: Fee Rs 9,000, B-Form and Documents'
+description: 'Child passport fee in Pakistan 2026 is Rs 9,000 (normal) or Rs 15,000 (urgent) for 36 pages. B-Form and juvenile card rules, parents'' documents, newborns and divorced parents.'
 category: passport
 order: 37
-updated: 2026-12-13
+updated: 2026-12-21
 summary: A child needs a NADRA B-Form (CRC) and both parents' valid CNICs. Children aged 10 and above need an updated CRC with fingerprints and photo, or a Juvenile Card. A parent must come along. Children under 15 get a 5-year passport; the 36-page normal fee is Rs 9,000.
 urdu: 'Bachon ke passport ke liye NADRA ka B-Form aur maa baap dono ke CNIC chahiye. 10 saal ya zyada umar ke bachon ke liye fingerprints aur photo wala naya B-Form ya Juvenile Card zaroori hai. Walid ya walida ka saath aana lazmi hai. 36 safhay 5 saal normal fees Rs 9,000 hai.'
 faqs:
@@ -11,6 +12,12 @@ faqs:
   a: The child's NADRA B-Form (CRC) or Family Registration Certificate, both parents' original valid CNICs or passports, and a parent or legal guardian present at the office.
 - q: Does a child aged 10 or above need a new B-Form?
   a: Yes. DGI&P asks for an updated CRC with the child's fingerprints and photo, or a Juvenile Card, for children aged 10 and above.
+- q: What is the child passport fee in Pakistan in 2026?
+  a: Rs 9,000 normal or Rs 15,000 urgent for a 36-page 5-year passport, and Rs 16,500 normal or Rs 27,000 urgent for 72 pages. Children pay the same fee as adults.
+- q: Do both parents need to come to the passport office?
+  a: At least one parent or the legal guardian must come with the child. Bring the original CNICs of both parents.
+- q: How do I renew my child's passport?
+  a: Take the child, the old passport, the B-Form (updated CRC or Juvenile Card if 10 or older) and a parent's CNIC to a passport office. Overseas parents can renew online from abroad if the child's details have not changed.
 - q: Can a child get a 10-year passport?
   a: No. Children under 15 are issued only 5-year passports.
 - q: What if the parents are divorced?
@@ -25,6 +32,14 @@ sources:
 - title: The News, enhanced Form B for children aged 10 and above
   url: https://thenews.com.pk/print/1267775-enhanced-form-b-introduced-with-security-features-for-children-aged-10
 ---
+
+## Quick checklist
+
+- Child's **B-Form (CRC)**, or updated CRC / Juvenile Card if the child is **10 or older**
+- **Both parents' CNICs** (originals and copies)
+- **One parent** comes with the child to the passport office
+- Fee: **Rs 9,000** normal or **Rs 15,000** urgent (36 pages, 5 years)
+- Time: about **21 working days** normal, **5** urgent
 
 ## Child passport fee (2026)
 
@@ -70,6 +85,14 @@ The passport office takes the child's details from NADRA, so the B-Form must be 
 4. Attend the short interview.
 5. Pay the fee by scanning the QR code on the slip with a banking app, EasyPaisa or JazzCash, or at the bank.
 6. Keep the receipt with the tracking number.
+
+## Newborn and baby passport
+
+A baby's passport follows the same steps. First get the baby's birth registered with the Union Council and a B-Form from NADRA (see the [birth certificate guide](birth-certificate-pakistan-online.html)), then visit the passport office with the baby and a parent. The photo is taken at the counter, and babies are not asked for fingerprints.
+
+## Child passport from abroad
+
+If your family lives overseas, apply at the Pakistani embassy or consulate. A child who already has a passport can often be renewed online. See [passport renewal for overseas Pakistanis](pakistan-passport-renewal-from-abroad.html).
 
 ## How long does it take?
 

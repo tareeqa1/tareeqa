@@ -1,4 +1,5 @@
 ---
+seo_title: 'Pakistan Passport Fee 2026: Normal & Urgent Rates'
 title: 'Pakistan Passport Fee 2026: E-Passport Normal and Urgent Rates'
 description: Pakistan e-passport fee 2026 for 36 and 72 pages, 5 and 10 years validity, normal and urgent, with documents and how to apply.
 category: passport

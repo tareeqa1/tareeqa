@@ -1,4 +1,5 @@
 ---
+seo_title: 'Pakistan Origin Card (POC) 2026: Fee & How to Apply'
 title: 'Pakistan Origin Card (POC) 2026: Fee, Eligibility and How to Apply'
 description: Pakistan Origin Card (POC) fee 2026 in USD for normal, urgent and executive, who can get a POC, validity, benefits and how to apply with the NADRA Pak ID app.
 category: overseas

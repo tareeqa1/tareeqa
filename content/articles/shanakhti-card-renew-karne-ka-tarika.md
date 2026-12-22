@@ -1,4 +1,5 @@
 ---
+seo_title: 'Shanakhti Card Renew Karne Ka Tarika 2026 aur Fees'
 title: Shanakhti Card Renew Karne Ka Tarika 2026 (Fees aur Mukammal Tareeqa)
 description: 'Shanakhti card (CNIC) renew karne ka tarika Roman Urdu mein: 2026 ki fees, Pak ID app se ghar baithe renewal, NADRA office ka tareeqa aur zaroori kagzat.'
 category: nadra

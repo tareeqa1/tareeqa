@@ -1,8 +1,10 @@
 ---
+seo_title: 'ID Card Par SIM Check Karne Ka Tarika 2026: 668 SMS'
 title: CNIC Par SIM Check Karne Ka Tarika 2026 (668 SMS aur Online)
 description: 'Apne shanakhti card par kitni SIMs registered hain, check karne ka tarika Roman Urdu mein: 668 par SMS, PTA website, aur fake SIM band karwane ka tareeqa.'
 category: nadra
 order: 23
+updated: 2026-12-21
 summary: Apna 13 hindson ka CNIC number bina dash ke 668 par SMS karein. Jawab mein har company ki SIMs ki tadaad aa jayegi. Jo SIM aap ki nahi, use us company ki franchise ja kar biometric ke saath band karwayein.
 urdu: 'Mukhtasar: CNIC number bina dash ke 668 par SMS karein. Jo SIM aap ki nahi, franchise ja kar band karwayein.'
 faqs:
@@ -12,6 +14,12 @@ faqs:
   a: Abhi kul 8 SIMs (5 voice aur 3 data) ki hadd hai. PTA is hadd ko kam karne par ghaur kar raha hai.
 - q: Fake SIM kaise band karwayein?
   a: Us company ki franchise par CNIC le kar jayein aur biometric ke baad SIM block karwayein.
+- q: 668 se jawab nahi aa raha, kya karoon?
+  a: Sirf 13 hindse bina dash aur space ke bhejein, SMS balance check karein aur kuch der baad dobara try karein. Phir bhi na aaye to PTA ki website se online check karein.
+- q: Kya 668 ke jawab mein SIM numbers bhi aate hain?
+  a: Nahi, sirf har company ki SIMs ki tadaad aati hai. Numbers dekhne ke liye us company ki franchise par CNIC le kar jayein.
+- q: Kya ghar walon ke ID card par bhi SIM check ho sakti hai?
+  a: Ji haan, kisi bhi CNIC number se SMS bheja ja sakta hai. Lekin SIM band sirf card wala khud franchise ja kar karwa sakta hai.
 - q: Kya online bhi SIMs check ho sakti hain?
   a: Ji haan, PTA ki website par SIM information system se.
 sources:
@@ -24,6 +32,16 @@ sources:
 - title: Daily Pakistan, PTA proposal for 3 SIMs per CNIC, Nov 2026
   url: https://en.dailypakistan.com.pk/14-Nov-2026/pakistanis-may-be-allowed-only-3-sims-per-id-card-under-new-pta-proposal
 ---
+
+## Mukhtasar tareeqa
+
+| Kya | Tafseel |
+| --- | --- |
+| SMS number | 668 (PTA SIM Information System) |
+| Kya bhejna hai | 13 hindson ka CNIC number, bina dash |
+| Jawab mein | Har company ki SIMs ki tadaad |
+| SIM ki hadd | 8 (5 voice, 3 data) |
+| SIM band karwana | Us company ki franchise, biometric ke saath |
 
 ## Tareeqa 1: 668 par SMS
 
@@ -40,6 +58,17 @@ sources:
 2. Apna CNIC number dalein aur captcha bharein.
 3. Submit karne par aap ke naam ki SIMs ki tadaad nazar aa jayegi.
 
+## 668 ka jawab kaise samjhein
+
+Jawab mein har company ke saath ginti hoti hai, maslan "Jazz 2, Telenor 1". In sab ko jama karein aur dekhein ke aap kitni SIMs khud chala rahe hain. Tablet, pocket Wi-Fi, car tracker ki data SIMs aur ghar walon ko di hui SIMs bhi ginein. Agar tadaad zyada hai to koi SIM aap ke naam par baghair ijazat chal rahi hai.
+
+## 668 se jawab na aaye to
+
+- Sirf **13 hindse** bhejein. Dash, space ya alfaaz na likhein.
+- Check karein ke aap ke paas **SMS balance** ya bundle hai.
+- Kuch minute baad dobara bhejein, ya doosri company ki SIM se try karein.
+- Phir bhi na ho to **PTA ki website** wala online tareeqa istemal karein.
+
 ## Agar koi SIM aap ki nahi
 
 - Us company ki customer service franchise par shanakhti card le kar jayein.
@@ -48,6 +77,8 @@ sources:
 
 ## Yeh check kyun zaroori hai?
 
-Aap ke naam par kisi aur ki SIM se fraud, dhamki ya ghalat kaam ho to zimmedari aap par aa sakti hai. Har kuch mahine baad 668 se check zaroor karein, khaas kar shanakhti card gum hone ke baad.
+Aap ke naam par kisi aur ki SIM se fraud, dhamki ya ghalat kaam ho to zimmedari aap par aa sakti hai. Har kuch mahine baad 668 se check zaroor karein, khaas kar shanakhti card gum hone ke baad ([gum shuda CNIC ka tareeqa](lost-cnic-reprint-fee-and-process.html)), ya jab aap ne kisi dukaan ya agent ko CNIC ki copy di ho.
+
+Bahar se phone la rahe hain? PTA registration ke liye SIM aap ke apne naam par honi chahiye: [PTA phone registration ka tareeqa](pta-mobile-registration-overseas-pakistanis.html). Shanakhti card renew karwana hai? [Shanakhti card renew karne ka tarika](shanakhti-card-renew-karne-ka-tarika.html).
 
 English mein: [How to check SIMs on your CNIC](check-sims-on-cnic-668.html).

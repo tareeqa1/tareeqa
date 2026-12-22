@@ -1,4 +1,5 @@
 ---
+seo_title: 'HESCO Bill Check Online 2026: Duplicate Bill Download'
 title: 'HESCO Bill Check Online 2026: Duplicate Bill by Reference Number'
 description: HESCO bill check online for Hyderabad, Mirpurkhas, Badin, Thatta, Sanghar, Tharparkar and lower Sindh. SEPCO and K-Electric explained.
 category: bills

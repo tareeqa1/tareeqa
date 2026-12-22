@@ -1,8 +1,9 @@
 ---
+seo_title: 'Domicile Certificate Punjab 2026: Rs 550 Fee & Process'
 title: 'Domicile Certificate Punjab 2026: New Rs 550 Fee and How to Apply'
 description: 'Punjab domicile fee is now Rs 550 (fee, e-stamp and service charge), paid only via ePay Punjab. Documents, process and home delivery explained.'
 category: services
-updated: 2026-12-10
+updated: 2026-12-21
 order: 34
 summary: A Punjab domicile certificate now costs Rs 550 in total, made of a Rs 200 domicile fee, Rs 300 e-stamp affidavit and Rs 50 service charge. Payment is only through ePay Punjab, manual payment has ended, and the certificate is couriered to your home in about 2 to 3 days.
 urdu: Punjab mein domicile ki nayi fees Rs 550 hai (Rs 200 fees, Rs 300 e-stamp aur Rs 50 service charge). Payment sirf ePay Punjab se hoti hai. Certificate courier ke zariye ghar aata hai aur 2 se 3 din lagte hain.
@@ -15,6 +16,12 @@ faqs:
   a: Authorities say 2 to 3 days under the new digital system, with home delivery by courier.
 - q: Why do I need a domicile?
   a: For government jobs, provincial quota seats in universities and colleges, and some scholarships. It shows which district you belong to.
+- q: Which domicile does a married woman get?
+  a: A married woman usually applies on her husband's CNIC and district. The documents list asks for the husband's CNIC instead of the father's.
+- q: Can a student under 18 get a domicile?
+  a: Yes. Apply with the B-Form instead of a CNIC, along with the father's CNIC and domicile. Students often need it for quota seats in admissions.
+- q: Do I need to pay an agent to get a domicile?
+  a: No. The full fee is Rs 550 paid through ePay Punjab, and the certificate is couriered to your home.
 - q: Can I have domicile of two districts?
   a: No. A person can hold domicile of only one district at a time.
 sources:
@@ -36,6 +43,16 @@ sources:
 | **Total** | **Rs 550** |
 
 > The old total was Rs 200. Rs 500 now goes to the Punjab treasury and Rs 50 to PITB, which runs the system.
+
+## Domicile Punjab at a glance
+
+| Item | Details |
+| --- | --- |
+| Total fee | Rs 550 (paid only through ePay Punjab) |
+| Time | About 2 to 3 days |
+| Delivery | Courier to your home |
+| Main documents | CNIC or B-Form, father's (or husband's) CNIC, proof of residence |
+| One district only | You cannot hold two domiciles |
 
 ## What is a domicile certificate?
 
@@ -71,3 +88,7 @@ The government has said domicile services will also come to the **Dastak app**. 
 - **Address mismatch:** if your CNIC shows another district, get your CNIC address updated first. See the [CNIC renewal and update guide](cnic-renewal-fee-and-process.html).
 - **Already have a domicile elsewhere:** you must cancel the old one before getting a new district's domicile.
 - **Paying an agent:** there is no need. The fee is fixed at Rs 550 and paid only through ePay Punjab.
+
+Applying as a student under 18? Get the child's B-Form first: see the [B-Form (CRC) guide](b-form-crc-fee-and-process.html).
+
+Many jobs ask for a domicile and a police character certificate together. See the [Punjab police character certificate form PDF and fee](police-character-certificate-punjab.html).

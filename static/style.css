@@ -704,3 +704,22 @@ a,button{-webkit-tap-highlight-color:transparent}
 @media (max-width:760px){.rlist{grid-template-columns:1fr}.rthumb{width:120px}.rbody strong{font-size:15px}.mthumb{width:116px}}
 @media print{.aside{display:none!important}}
 @media (max-width:1000px){.knote{display:none}}
+/* downloadable form box */
+.dlbox{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;margin:0 0 2em;padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:var(--sh2)}
+.dlprev{display:block;line-height:0}
+.dlprev img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 10px 24px -14px rgba(16,36,58,.45);transition:transform .2s}
+.dlprev:hover img{transform:translateY(-3px)}
+.dltext p,.dltext ul{margin:.35em 0}
+.dltext ul{padding-left:1.1em;font-size:15px}
+.dlkick{font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--green)}
+.dlh{font-size:1.25rem;font-weight:800;color:var(--ink);line-height:1.25}
+.dltext .btn{margin-top:.4em;color:#fff;text-decoration:none}
+.dlnote{font-size:12.5px;color:var(--mute)}
+@media (max-width:640px){.dlbox{grid-template-columns:1fr}.dlprev{max-width:220px;margin:0 auto}}
+/* sources as plain text (no outbound links) */
+.src .srci{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-weight:600;font-size:15.5px;line-height:1.4}
+span.osrc:hover{text-decoration:none}
+.cform{display:grid;gap:4px;max-width:560px;margin:18px 0 26px}
+.cform label{display:block;font-weight:600;margin-bottom:6px}
+.cform input,.cform select,.cform textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--accent);border-color:transparent}

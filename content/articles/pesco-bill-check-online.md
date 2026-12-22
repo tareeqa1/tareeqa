@@ -1,4 +1,5 @@
 ---
+seo_title: 'PESCO Bill Check Online 2026: Duplicate Bill Download'
 title: 'PESCO Bill Check Online 2026: Duplicate Bill by Reference Number'
 description: PESCO bill check online for Peshawar, Mardan, Swat, Swabi, Bannu, D.I. Khan and other KP districts. HAZECO and TESCO explained.
 category: bills

@@ -1,4 +1,5 @@
 ---
+seo_title: 'Lost Passport Pakistan 2026: Fee, FIR & New Passport'
 title: 'Lost Passport in Pakistan 2026: Police Report, Double Fee and New Passport'
 description: 'Lost your Pakistani passport? Police report, documents, double fee for a first loss, quadruple fee for a second loss, and rules for overseas Pakistanis.'
 category: passport

@@ -1,4 +1,5 @@
 ---
+seo_title: 'How to Become a Filer in Pakistan 2026: Full Guide'
 title: How to Become a Filer in Pakistan 2026 (and What Non-Filers Lose)
 description: 'Become a tax filer in Pakistan: register on FBR IRIS, file your return and get on the Active Taxpayer List. Deadlines, ATL surcharge and non-filer penalties.'
 category: tax

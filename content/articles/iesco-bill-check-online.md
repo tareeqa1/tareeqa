@@ -1,4 +1,5 @@
 ---
+seo_title: 'IESCO Bill Check Online 2026: Duplicate Bill Download'
 title: 'IESCO Bill Check Online 2026: Duplicate Bill by Reference Number'
 description: IESCO bill check online for Islamabad, Rawalpindi, Attock, Jhelum, Chakwal and Talagang. Get your duplicate bill by 14-digit reference number and pay it.
 category: bills

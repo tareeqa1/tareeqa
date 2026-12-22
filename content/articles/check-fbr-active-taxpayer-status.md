@@ -1,4 +1,5 @@
 ---
+seo_title: 'FBR ATL Status Check 2026: Active Taxpayer by SMS'
 title: 'Check FBR ATL Status 2026: Filer or Non-Filer by SMS 9966'
 description: 'Check if you are a filer by sending ATL and your CNIC to 9966 or online on FBR. Plus the new Rs 25,000 ATL surcharge for late filers in 2026.'
 category: tax

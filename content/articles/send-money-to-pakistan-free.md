@@ -1,4 +1,5 @@
 ---
+seo_title: 'Send Money to Pakistan Free 2026: Best Ways'
 title: 'How to Send Money to Pakistan for Free in 2026: Bank, Wallet and Cash Pickup'
 description: 'Cheapest legal ways to send money to Pakistan free in 2026: bank, wallet and cash pickup, what happened to Sohni Dharti points, and why to avoid hundi.'
 category: overseas
