@@ -4,8 +4,8 @@ title: 'Passport Banane Ka Tarika 2026 (Fees, Kagzat aur Mukammal Tareeqa)'
 description: 'Passport banane ka tarika Roman Urdu mein: 2026 ki e-passport fees, zaroori kagzat, passport office ka step by step tareeqa, QR se fees ki adaigi aur kitne din lagte hain.'
 category: passport
 order: 53
-published: 2027-01-08
-updated: 2027-01-08
+published: 2026-12-19
+updated: 2026-12-19
 summary: Pehla passport banwane ke liye asal shanakhti card le kar Regional Passport Office jayein. 36 safhay 5 saal ki normal fees Rs 9,000 aur urgent Rs 15,000 hai. Fees token par bane QR code se app ke zariye ada hoti hai, cash nahin liya jata. Normal passport taqreeban 21 kaam ke din mein banta hai.
 urdu: 'Mukhtasar: asal CNIC le kar passport office jayein, photo aur fingerprints dein, interview ke baad QR code se fees ada karein. Fees Rs 9,000 (normal) aur Rs 15,000 (urgent) se shuru.'
 faqs:

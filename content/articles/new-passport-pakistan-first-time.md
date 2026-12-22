@@ -4,8 +4,8 @@ title: 'How to Apply for a New Passport in Pakistan (First Time) 2026'
 description: 'First Pakistani passport in 2026: who must visit in person, documents for adults and children, fee table, QR payment, office timings and how long it takes.'
 category: passport
 order: 48
-published: 2027-01-08
-updated: 2027-01-08
+published: 2026-12-19
+updated: 2026-12-19
 summary: A first passport cannot be applied for online inside Pakistan. Take your original CNIC to a Regional Passport Office, get your photo and fingerprints taken, attend the interview and pay by scanning the QR code on your token. A 36-page, 5-year passport costs Rs 9,000 normal or Rs 15,000 urgent.
 urdu: 'Pehla passport banwane ke liye asal CNIC le kar Regional Passport Office jayein. Wahan photo aur fingerprints liye jate hain, interview hota hai, aur fees token par bane QR code se app ke zariye ada hoti hai. 36 safhay 5 saal ki normal fees Rs 9,000 hai.'
 faqs:

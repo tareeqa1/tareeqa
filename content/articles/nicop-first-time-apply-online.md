@@ -4,8 +4,8 @@ title: 'How to Get Your First NICOP Online on Pak ID (2026): Documents and Steps
 description: 'Apply for your first NICOP from abroad on the Pak ID app in 2026: who can apply, documents for people born abroad, family biometric verification, witnesses and fees.'
 category: overseas
 order: 52
-published: 2027-01-08
-updated: 2027-01-08
+published: 2026-12-19
+updated: 2026-12-19
 summary: Overseas Pakistanis aged 18 and above can apply for a first NICOP on the NADRA Pak ID app. You need a parent's or blood relative's CNIC or NICOP number, your passport or residence document, and, if born abroad, a foreign birth certificate. A parent or sibling verifies you with their fingerprints in the app. Fees start at $20 in Gulf countries and $39 in the USA, UK and Europe.
 urdu: 'Pehla NICOP Pak ID app se ghar baithe banwa sakte hain. Walid, walida ya kisi khooni rishtedar ka CNIC/NICOP number, aap ka passport ya iqama, aur bahar paida huay hon to birth certificate chahiye. Walidain ya behan bhai app mein fingerprint se tasdeeq karte hain. Fees Gulf mein $20 aur America/UK/Europe mein $39 se shuru hai.'
 faqs:
