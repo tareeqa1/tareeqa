@@ -27,6 +27,8 @@ faqs:
 - q: How do I know the bill was paid?
   a: Save the receipt and transaction ID, then check the bill online again after a few days. If it still shows unpaid, contact the service you paid through with the receipt.
 sources:
+- title: PITC official electricity bill portal
+  url: https://bill.pitc.com.pk
 - title: HBL, HBL Pay Billing Portal
   url: https://www.hbl.com/personal/digital-banking/hbl-pay-billing-portal
 - title: K-Electric, customer FAQs on card payment
@@ -49,20 +51,18 @@ sources:
   url: https://www.sama.gov.sa/en-US/payment/Pages/SADAD.aspx
 - title: Profit, NEPRA late payment surcharge slabs (21 October 2024)
   url: https://profit.pakistantoday.com.pk/2024/10/21/nepra-imposes-new-slabs-on-consumers-for-late-payments/
-- title: PITC official electricity bill portal
-  url: https://bill.pitc.com.pk
 ---
 
 ## Compare fees: every way to pay from abroad
 
-| Method | Fee | On a Rs 20,000 bill | Pakistani account? | Best for |
+| Method | Fee | On a 20,000 rupee bill | Pakistani account? | Best for |
 | --- | --- | --- | --- | --- |
-| K-Electric website, by card | No card fee at present | Rs 0 | No | Karachi home bills |
-| HBL Pay, by card | 1.7% of the bill | Rs 340 | No | Other companies, from any country |
-| Bayfikr app | 1.5% of the bill | Rs 300 | No | People living in the UK |
+| K-Electric website, by card | No card fee at present | 0 | No | Karachi home bills |
+| HBL Pay, by card | 1.7% of the bill | 340 rupees | No | Other companies, from any country |
+| Bayfikr app | 1.5% of the bill | 300 rupees | No | People living in the UK |
 | myZoi app | Service fee plus exchange margin | Not published | No | People living in the UAE |
 | Roshan Digital Account app | Depends on the bank | Ask your bank | Yes, opened online | Paying every month |
-| Send money to family, they pay | No transfer fee on eligible transfers, usually USD 200 or more | Rs 0 if eligible | Family's account or wallet | Larger amounts |
+| Send money to family, they pay | No transfer fee on eligible transfers, usually USD 200 or more | 0 if eligible | Family's account or wallet | Larger amounts |
 
 Fees were checked on 23 December 2026. Two costs are not in this table: your card company may add a **foreign transaction fee**, and every service sets its own **exchange rate**. Compare the final amount in your own currency before you confirm.
 
@@ -113,9 +113,7 @@ You do not need the paper bill. You only need the number printed on an old one. 
 
 Company guides: [LESCO](lesco-bill-check-online.html), [MEPCO](mepco-bill-check-online.html), [IESCO](iesco-bill-check-online.html), [FESCO](fesco-bill-check-online.html), [K-Electric](k-electric-bill-online.html), [SSGC](ssgc-duplicate-bill.html), [SNGPL](sngpl-duplicate-bill.html).
 
-## How to pay with each method
-
-### K-Electric website (Karachi)
+## How to pay a K-Electric bill with a foreign card
 
 1. Open **ke.com.pk** or the **KE Live** app.
 2. Enter the 13-digit account number and check the name and amount.
@@ -124,14 +122,14 @@ Company guides: [LESCO](lesco-bill-check-online.html), [MEPCO](mepco-bill-check-
 
 Card payment is for **residential** bills and only for the **full amount**, not part payments or instalments. KE says a completed payment cannot be cancelled, and that it may add a convenience fee later.
 
-### HBL Pay Billing Portal
+## How to pay with HBL Pay
 
 1. Open the HBL Pay page on **hbl.com** and register. You do **not** need to be an HBL customer.
 2. Find the company. HBL lists more than 100 billers.
 3. Enter the reference or consumer number and check the amount.
 4. Pay by card. HBL adds **1.7%** to each payment.
 
-### Bayfikr (UK)
+## How to pay with Bayfikr (UK)
 
 1. Install the app and register.
 2. Choose the company and enter the bill number.
@@ -139,7 +137,7 @@ Card payment is for **residential** bills and only for the **full amount**, not 
 
 Bayfikr is registered with HMRC in the UK as a bill payment service provider. Some app store reviews mention failed payments and sign-up codes that did not arrive, so do not leave it until the due date.
 
-### Roshan Digital Account
+## How to pay from a Roshan Digital Account
 
 1. Log in to your bank's app and open **Bill Payment**.
 2. Pick the company and enter the reference or consumer number.
@@ -147,7 +145,7 @@ Bayfikr is registered with HMRC in the UK as a bill payment service provider. So
 
 HBL and Allied Bank list bill payment for their Roshan Digital Accounts. UBL's January to June 2026 charges sheet said bill payment was **not offered**, so ask the bank before you open one. See [how to open a Roshan Digital Account](roshan-digital-account-how-to-open.html). A normal Pakistani bank account with a working app can also pay bills.
 
-### Send money to family
+## Send money to family
 
 Send money to a relative's bank account, **JazzCash** or **Easypaisa**, and they pay the bill in their app. Transfer companies such as ACE work this way: the money goes to your family, and your family pays the bill.
 
