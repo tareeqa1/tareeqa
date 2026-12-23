@@ -15,23 +15,27 @@ function europe(){
 }
 function allowed(){var s=saved();if(s)return s==="granted";return !navigator.globalPrivacyControl&&!europe()}
 
-/* Drop everything after "?" except campaign tags, so text typed in search never reaches Google */
+/* Drop the query except campaign tags. Google's script reads the real address bar and ignores a
+   page_location override on its automatic page view, so the address itself is cleaned first.
+   The search page has no tag, and its referrer meta tag hides its query from the next page. */
 function clean(u){
   try{var x=new URL(u),q=new URLSearchParams();
     x.searchParams.forEach(function(v,k){if(/^(utm_\w+|gclid|fbclid)$/.test(k))q.append(k,v)});
-    x.search=q.toString();x.hash="";return x.href}catch(e){return ""}
+    x.search=q.toString();return x.href}catch(e){return u}
 }
 function gtag(){w.dataLayer.push(arguments)}
 function load(){
   w["ga-disable-"+ID]=false;
   if(loaded||location.hostname!==me.getAttribute("data-host"))return; /* no data from previews or local builds */
-  loaded=true;w.dataLayer=w.dataLayer||[];
+  loaded=true;
+  var url=clean(location.href);if(url!==location.href)history.replaceState(history.state,"",url);
+  w.dataLayer=w.dataLayer||[];
   var no={ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"};
   gtag("consent","default",Object.assign({analytics_storage:"granted"},no));
   gtag("consent","default",Object.assign({analytics_storage:"denied",region:REGIONS},no));
   if(saved()==="granted")gtag("consent","update",{analytics_storage:"granted"});
   gtag("js",new Date());
-  gtag("config",ID,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:clean(location.href),page_referrer:clean(d.referrer)});
+  gtag("config",ID,{allow_google_signals:false,allow_ad_personalization_signals:false});
   var s=d.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+ID;d.head.appendChild(s);
 }
 function stop(){

@@ -12,7 +12,7 @@ DEFAULT_UPDATED = "2026-12-09"
 CSS_VER = "5"
 JS_VER = "4"
 GA_ID = "G-SCG2G82X4Z"  # Google Analytics 4 measurement ID (public)
-GA_VER = "1"
+GA_VER = "2"
 POLICY_UPDATED = "2026-12-23"  # change whenever the privacy policy text changes
 
 CATS = {
@@ -592,7 +592,7 @@ write("search.html", page("search.html", f"Search Guides | {NAME}", f"Search eve
 <input id="sq" name="q" type="search" placeholder="CNIC renewal fee, passport fee, bijli bill…"><button type="submit">Search</button></form>
 <div class="pop"><span>Popular:</span>{chips_html()}</div></div></header>
 <section class="sec"><div class="wrap"><p class="rcount" id="rcount" aria-live="polite"></p><div class="results" id="results"></div>
-<noscript><p>Search needs JavaScript. You can <a href="blog.html">browse all guides</a> instead.</p></noscript></div></section>""", noindex=True))
+<noscript><p>Search needs JavaScript. You can <a href="blog.html">browse all guides</a> instead.</p></noscript></div></section>""", noindex=True, extra_head='<meta name="referrer" content="origin">\n'))
 
 # ---------------------------------------------------------------- static pages
 def simple(path, title, desc, h1, inner, lead=""):
