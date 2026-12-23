@@ -1,9 +1,9 @@
 ---
-seo_title: 'Driving Licence Renewal Punjab 2026: Fee & Online'
-title: 'Driving Licence Renewal in Punjab 2026: Fee and Online Process'
-description: 'Punjab driving licence renewal fee 2026: car Rs 1,830, motorcycle Rs 930 including courier. Renew online with the Dastak app and get it delivered home.'
+seo_title: 'Punjab Driving Licence Renewal 2026: Fee Rs 1,830 & Renew Online'
+title: 'Driving Licence Renewal in Punjab 2026: Fee and How to Renew Online'
+description: 'Punjab driving licence renewal fee 2026: car Rs 1,830, motorcycle Rs 930 with courier. Renew your driving licence online in Punjab with the Dastak app, or at a licensing centre in Lahore and other districts.'
 category: services
-updated: 2026-12-10
+updated: 2026-12-23
 order: 30
 summary: Renewing a Punjab car licence costs Rs 1,830 and a motorcycle licence Rs 930, both including the Rs 480 courier charge. You can renew online through the Dastak app, pay with a PSID and get the new card at home. Late fines are added if the licence has already expired.
 urdu: Punjab mein car licence renew karwane ki fees Rs 1,830 aur motorcycle ki Rs 930 hai (Rs 480 courier shamil). Dastak app se online apply karein, PSID se payment karein aur licence ghar aa jata hai. Expire hone ke baad renew karein to jurmana bhi lagta hai.
@@ -18,6 +18,14 @@ faqs:
   a: Only if you are over 50. It must be signed by a government doctor.
 - q: Is there a fine for late renewal?
   a: Yes. A late fine is added based on the licence category and how long it has been expired. The app shows the final amount before you pay.
+- q: Licence renewal ki fees kitni hai?
+  a: Punjab mein car licence renewal Rs 1,350 aur courier Rs 480, yani kul Rs 1,830. Motorcycle ka Rs 450 aur courier Rs 480, yani kul Rs 930. Expire hone ke baad late fine alag se lagta hai.
+- q: Can someone else renew my licence for me?
+  a: The online renewal is done in your own Dastak account with your CNIC and photo, so a family member can help you fill it in, but the application must be in your name. At a licensing centre you must go yourself because your photo and signature are taken.
+- q: Where can I renew my driving licence in Lahore?
+  a: Online through the Dastak app from anywhere, or at a Traffic Police licensing centre in Lahore with your original CNIC and old licence. The fee is the same either way.
+- q: My licence expired a long time ago. Can I still renew it?
+  a: Usually yes, with a late fine that grows with the time since expiry. The Dastak app or the licensing centre shows the exact amount. If it has been expired for many years, the centre may ask you to take a driving test again, so ask before you pay.
 - q: Can I download an e-licence?
   a: Yes. On dlims.punjab.gov.pk choose the e-licence option, enter your CNIC and date of birth and download the PDF. Traffic police treat it the same as the card.
 sources:
@@ -28,6 +36,17 @@ sources:
 - title: Punjab DLIMS (licence verification and e-licence)
   url: https://dlims.punjab.gov.pk
 ---
+
+## Punjab driving licence renewal at a glance
+
+| Item | Details |
+| --- | --- |
+| Car licence renewal | Rs 1,830 (Rs 1,350 fee + Rs 480 courier) |
+| Motorcycle renewal | Rs 930 (Rs 450 fee + Rs 480 courier) |
+| Renew online | Dastak app, pay by PSID, card couriered home |
+| Renew in person | District Traffic Police licensing centre |
+| Medical certificate | Only if you are over 50 |
+| Late renewal | Late fine added on top |
 
 ## Renewal fee table (Punjab, 2026)
 
@@ -65,6 +84,18 @@ sources:
 
 You can still go to your district Traffic Police licensing centre. Take your original CNIC and old licence. The fee is the same, and staff take your photo and signature at the counter.
 
+**In Lahore**, the Traffic Police run several licensing centres across the city. Because the Dastak app works from home, most Lahore drivers now renew online and skip the queue. Go to a centre if your details need changing, if you want to add a category, or if the app rejects your documents.
+
+## Licence renewal ki fees aur tareeqa (Roman Urdu)
+
+Punjab mein **car licence renew** karwane ki kul fees **Rs 1,830** hai (Rs 1,350 fees aur Rs 480 courier). **Motorcycle** ki kul fees **Rs 930** hai. Licence expire ho chuka ho to late fine alag se lagta hai.
+
+1. **Dastak app** install karein aur CNIC aur mobile number se account banayein.
+2. **Driving Licence Renewal** chunein aur CNIC, licence number aur pata likhein.
+3. Photo, CNIC aur purane licence ki dono taraf ki tasveer upload karein. 50 saal se zyada umar ho to sarkari doctor ka medical certificate bhi.
+4. **PSID** banayein aur mobile banking ya ATM se fees jama karein.
+5. Naya licence courier se ghar aa jata hai. Status Dastak ya dlims.punjab.gov.pk par dekhein.
+
 ## How to check or download your licence
 
 - Open **dlims.punjab.gov.pk**, choose licence verification and enter your CNIC to see the status and expiry date.
@@ -77,4 +108,4 @@ You can still go to your district Traffic Police licensing centre. Take your ori
 - Only generate a PSID inside the official app. Do not pay agents who promise a faster licence.
 - If you paid but the status does not move, keep your PSID and receipt and call the Punjab traffic helpline.
 
-Need a new CNIC first? See the [CNIC renewal fee guide](cnic-renewal-fee-and-process.html).
+Need a new CNIC first? See the [CNIC renewal fee guide](cnic-renewal-fee-and-process.html). Getting a licence for the first time? See the [learner driving licence guide](learner-driving-licence-punjab-online.html). Also check for unpaid fines with the [Punjab e-challan check](punjab-e-challan-check-online.html), and pay your [vehicle token tax](vehicle-token-tax-punjab-online.html) online.
