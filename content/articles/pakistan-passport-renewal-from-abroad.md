@@ -4,7 +4,7 @@ title: 'Pakistani Passport Renewal Online for Overseas Pakistanis 2026: Steps, e
 description: 'Pakistani passport renewal online for overseas Pakistanis in 2026: who qualifies, 8 steps on onlinemrp.dgip.gov.pk, UAE e-passport fees, documents and delivery time.'
 category: overseas
 order: 24
-updated: 2026-12-21
+updated: 2026-12-23
 summary: If your details match your old passport and NADRA record, you can renew from abroad online at onlinemrp.dgip.gov.pk and pay by card. Since 23 October 2026 all passport offices and missions issue only e-passports. Missions set fees in local currency, so check your embassy or consulate page before paying.
 urdu: Bahar reh kar passport renew karne ke liye onlinemrp.dgip.gov.pk par account banayein, Renewal chunein, photo aur purane passport ki scan upload karein aur card se fees dein. Ab sirf e-passport banta hai. Fees har mulk ke embassy ke hisaab se alag hai.
 faqs:
@@ -17,13 +17,13 @@ faqs:
 - q: How long does online renewal from abroad take?
   a: DGIP lists about 21 working days for normal and 5 for urgent after processing. Courier time to your country is extra.
 - q: My passport is lost abroad. Can I renew online?
-  a: No. A lost passport needs a police report and an in-person application at your embassy or consulate.
+  a: Not as a renewal, but DGI&P has a separate online reprint for overseas Pakistanis after a first or second loss. A third loss must go through your embassy or consulate.
 - q: Can I renew my Pakistani passport online from Saudi Arabia or the UAE?
   a: Yes. The same portal onlinemrp.dgip.gov.pk works from the Gulf. The Embassy in Abu Dhabi says to apply only when your passport has less than six months of validity left.
 - q: How much is the passport renewal fee in the UAE?
   a: Since 23 October 2026 a 36-page 5-year e-passport costs AED 145 normal or AED 235 urgent, and a 36-page 10-year one AED 215 or AED 355, as announced by the Embassy of Pakistan in Abu Dhabi.
 - q: Can I renew my child's passport online from abroad?
-  a: Yes, if the child already had a Pakistani passport and the details have not changed. A child's first passport needs an in-person visit to the embassy or consulate.
+  a: Yes, if the child already had a Pakistani passport and the details have not changed. A first passport can be requested online only for a newborn up to two years old. Older children need a visit to the embassy or consulate.
 - q: Do I need NICOP to renew my passport abroad?
   a: You need a valid CNIC or NICOP. If your card has expired, renew it first with the Pak ID app.
 sources:
@@ -48,7 +48,7 @@ You can use the online renewal if **all** of these are true:
 - Your **name, date of birth and other details match** your old passport and your NADRA record (CNIC or NICOP).
 - You have a **valid CNIC or NICOP**.
 
-If you need to change your name or other details, if the passport is lost, or if it is a child's first passport, you must apply in person at your embassy or consulate.
+If you need to change your name or other details, or if it is a first passport for a child over two, apply in person at your embassy or consulate. If the passport is lost, see [lost Pakistani passport abroad](lost-pakistani-passport-abroad.html).
 
 ## What changed in 2026: e-passports only
 

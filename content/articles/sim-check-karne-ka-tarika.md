@@ -4,7 +4,7 @@ title: CNIC Par SIM Check Karne Ka Tarika 2026 (668 SMS aur Online)
 description: 'Apne shanakhti card par kitni SIMs registered hain, check karne ka tarika Roman Urdu mein: 668 par SMS, PTA website, aur fake SIM band karwane ka tareeqa.'
 category: nadra
 order: 23
-updated: 2026-12-21
+updated: 2026-12-23
 summary: Apna 13 hindson ka CNIC number bina dash ke 668 par SMS karein. Jawab mein har company ki SIMs ki tadaad aa jayegi. Jo SIM aap ki nahi, use us company ki franchise ja kar biometric ke saath band karwayein.
 urdu: 'Mukhtasar: CNIC number bina dash ke 668 par SMS karein. Jo SIM aap ki nahi, franchise ja kar band karwayein.'
 faqs:
@@ -15,13 +15,15 @@ faqs:
 - q: Fake SIM kaise band karwayein?
   a: Us company ki franchise par CNIC le kar jayein aur biometric ke baad SIM block karwayein.
 - q: 668 se jawab nahi aa raha, kya karoon?
-  a: Sirf 13 hindse bina dash aur space ke bhejein, SMS balance check karein aur kuch der baad dobara try karein. Phir bhi na aaye to PTA ki website se online check karein.
+  a: Sirf 13 hindse bina dash aur space ke bhejein, SMS balance check karein aur kuch der baad dobara try karein. Phir bhi na aaye to cnic.sims.pk par online check karein.
 - q: Kya 668 ke jawab mein SIM numbers bhi aate hain?
   a: Nahi, sirf har company ki SIMs ki tadaad aati hai. Numbers dekhne ke liye us company ki franchise par CNIC le kar jayein.
 - q: Kya ghar walon ke ID card par bhi SIM check ho sakti hai?
   a: Ji haan, kisi bhi CNIC number se SMS bheja ja sakta hai. Lekin SIM band sirf card wala khud franchise ja kar karwa sakta hai.
 - q: Kya online bhi SIMs check ho sakti hain?
-  a: Ji haan, PTA ki website par SIM information system se.
+  a: Ji haan, cnic.sims.pk par. PTA apni website par isi site ka pata deta hai.
+- q: Anjaan SIM ki shikayat kahan karein?
+  a: PTA ki helpline 0800-55055, PTA CMS app ya PTA ke online complaint form par.
 sources:
 - title: PTA, biometric verification and SIM information
   url: https://www.pta.gov.pk/en/biometric-verification
@@ -52,10 +54,10 @@ sources:
 
 > Upar wala number sirf misaal hai. Apna CNIC number likhein. Is SMS par chhota sa charge lag sakta hai.
 
-## Tareeqa 2: PTA website se online
+## Tareeqa 2: cnic.sims.pk se online
 
-1. PTA ki website (pta.gov.pk) par SIM information system ka option kholein.
-2. Apna CNIC number dalein aur captcha bharein.
+1. **cnic.sims.pk** kholein. PTA ne online check ke liye yehi site batayi hai.
+2. Apna CNIC number dalein aur verification code bharein.
 3. Submit karne par aap ke naam ki SIMs ki tadaad nazar aa jayegi.
 
 ## 668 ka jawab kaise samjhein
@@ -67,12 +69,13 @@ Jawab mein har company ke saath ginti hoti hai, maslan "Jazz 2, Telenor 1". In s
 - Sirf **13 hindse** bhejein. Dash, space ya alfaaz na likhein.
 - Check karein ke aap ke paas **SMS balance** ya bundle hai.
 - Kuch minute baad dobara bhejein, ya doosri company ki SIM se try karein.
-- Phir bhi na ho to **PTA ki website** wala online tareeqa istemal karein.
+- Phir bhi na ho to **cnic.sims.pk** wala online tareeqa istemal karein.
 
 ## Agar koi SIM aap ki nahi
 
 - Us company ki customer service franchise par shanakhti card le kar jayein.
 - Biometric verification ke baad woh SIM block karwa dein.
+- Tadaad ghalat lage to PTA ko shikayat karein: **0800-55055**, CMS app ya online complaint form.
 - Abhi ek CNIC par kul 8 SIMs ki hadd hai (5 voice aur 3 data). PTA ne Nov 2026 mein ise kam karne ki tajweez di hai, is liye fazool SIMs band karwa dein.
 
 ## Yeh check kyun zaroori hai?

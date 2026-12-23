@@ -4,7 +4,7 @@ title: 'PTA Phone Registration for Overseas Pakistanis 2026: Free 120 Days and T
 description: 'PTA mobile registration online for overseas Pakistanis: register one phone free for 120 days on DIRBS, step by step, and pay lower PTA tax on passport than CNIC.'
 category: overseas
 order: 26
-updated: 2026-12-21
+updated: 2026-12-23
 summary: Overseas Pakistanis visiting Pakistan can register one personal phone free for up to 120 days from their arrival date through PTA's DIRBS portal. To use the phone permanently you must pay the PTA (FBR) tax, and the tax is lower when you register on your passport than on your CNIC.
 urdu: Bahar se phone la kar Pakistan aaye hain to PTA ke DIRBS portal par aik phone 120 din ke liye muft register karein. Hamesha chalane ke liye PTA tax dena hota hai, jo passport par CNIC se kam hai.
 faqs:
@@ -18,6 +18,12 @@ faqs:
   a: The phone stops working on Pakistani SIMs unless you pay the tax for permanent registration. It works again on your next visit with a new temporary registration.
 - q: How do I check if my phone is PTA approved?
   a: Send the 15-digit IMEI by SMS to 8484, or check it on the DIRBS website.
+- q: What if I register my phone late?
+  a: Apply within 30 days of landing. PTA's FAQ says that if you apply after 30 days, the phone is registered for 90 days instead of 120.
+- q: Can I change the SIM after temporary registration?
+  a: The phone works only with the SIM you registered. PTA says another SIM gets no service until you add it, in your own name, through the same DIRBS account.
+- q: Can I use the same phone again on my next visit?
+  a: Yes, with a new application using the same passport and account details. The phone cannot be registered for free again on another person's passport.
 - q: Can I register more than one phone for free?
   a: No. The free temporary registration covers one personal phone per visitor per visit. Any other phone needs the PTA tax.
 - q: Can I do PTA registration online for free?
@@ -29,8 +35,12 @@ faqs:
 sources:
 - title: PTA Device Identification Registration and Blocking System (DIRBS)
   url: https://dirbs.pta.gov.pk
-- title: Pakistan Telecommunication Authority
-  url: https://www.pta.gov.pk
+- title: PTA, temporary registration FAQs (July 2025)
+  url: https://www.pta.gov.pk/assets/media/2025-07-23-temp-reg-FAQs.pdf
+- title: PTA, temporary registration process (July 2025)
+  url: https://www.pta.gov.pk/assets/media/2025-07-23-Temp-Registration-Process.pdf
+- title: ProPakistani, tax-free registration for 120 days, 29 October 2026
+  url: https://propakistani.pk/2026/10/29/how-overseas-pakistanis-can-register-mobile-phones-tax-free-for-120-days/
 ---
 
 ## Quick answer
@@ -53,19 +63,32 @@ sources:
 This facility is for overseas Pakistanis and foreigners visiting Pakistan.
 
 - **One personal phone** per visitor.
-- **Up to 120 days**, counted from your **arrival date**, not the day you apply. Register early to use all of it.
+- **Up to 120 days**, counted from your **arrival date**, not the day you apply. Apply within 30 days of landing: PTA says later applicants get only 90 days.
 - **Free**, no tax or duty.
-- You can use it again on **every new visit**.
+- You can use it again on **every new visit**, with a fresh application on the same passport.
 
 ### How to register temporarily
 
 1. Before travelling, dial **\*#06#** on your phone and note the **IMEI** number.
 2. After landing, buy a **Pakistani SIM in your own name** from Jazz, Zong, Telenor or Ufone on your passport, CNIC or NICOP.
-3. Open **dirbs.pta.gov.pk**, create an account and choose **temporary registration for overseas Pakistanis / foreigners**.
+3. Open **dirbs.pta.gov.pk/drs**, create an account, activate it from the email link and choose **temporary registration for overseas Pakistanis / foreigners**.
 4. Enter your passport or CNIC/NICOP number, the new SIM number, the IMEI, and your arrival and departure dates.
-5. Submit and wait for the approval message. Restart the phone.
+5. Submit and enter the one-time codes sent to your email and SIM. PTA checks your arrival date with FIA immigration records.
+6. Wait for the SIM to be paired, then restart the phone.
 
 > If the phone still shows no service 24 hours after approval, file a complaint on PTA's complaint portal with your IMEI.
+
+### Rules that catch visitors out
+
+| Situation | What PTA's FAQ says |
+| --- | --- |
+| You put in a different SIM | No service. The phone is paired with the SIM you registered. |
+| You want a second SIM | Add it through the same DIRBS account. It must be in your name. |
+| Dual-SIM phone | One registered SIM is paired with both IMEIs. |
+| You give or sell the phone to someone | It needs normal registration with tax. Another person's passport will not work. |
+| You only use a foreign SIM on roaming | No registration needed. |
+
+For help, call PTA on **0800-55055**.
 
 ## Permanent registration and PTA tax
 
@@ -95,7 +118,7 @@ The exact tax depends on the **model** and the **exchange rate on the day you pa
 ## Common mistakes
 
 - **Using a SIM in someone else's name.** The SIM must be in your own name for temporary registration.
-- **Registering the wrong IMEI.** Dual-SIM phones have two IMEIs. Register the one for the slot you will use.
-- **Waiting too long.** The 120 days start when you land, so register in the first few days.
+- **Swapping SIMs after approval.** Only the registered SIM works.
+- **Waiting too long.** The 120 days start when you land, and applying after 30 days cuts the period to 90 days.
 
 Need to check which SIMs are on your CNIC? See [how to check SIMs on your CNIC](check-sims-on-cnic-668.html). Also visiting to renew documents? See [passport renewal for overseas Pakistanis](pakistan-passport-renewal-from-abroad.html) and the [NICOP fee guide](nicop-fee-2026.html).

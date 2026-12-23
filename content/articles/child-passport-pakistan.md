@@ -4,7 +4,7 @@ title: 'Child Passport in Pakistan 2026: Fee Rs 9,000, B-Form and Documents'
 description: 'Child passport fee in Pakistan 2026 is Rs 9,000 (normal) or Rs 15,000 (urgent) for 36 pages. B-Form and juvenile card rules, parents'' documents, newborns and divorced parents.'
 category: passport
 order: 37
-updated: 2026-12-21
+updated: 2026-12-23
 summary: A child needs a NADRA B-Form (CRC) and both parents' valid CNICs. Children aged 10 and above need an updated CRC with fingerprints and photo, or a Juvenile Card. A parent must come along. Children under 15 get a 5-year passport; the 36-page normal fee is Rs 9,000.
 urdu: 'Bachon ke passport ke liye NADRA ka B-Form aur maa baap dono ke CNIC chahiye. 10 saal ya zyada umar ke bachon ke liye fingerprints aur photo wala naya B-Form ya Juvenile Card zaroori hai. Walid ya walida ka saath aana lazmi hai. 36 safhay 5 saal normal fees Rs 9,000 hai.'
 faqs:
@@ -15,7 +15,9 @@ faqs:
 - q: What is the child passport fee in Pakistan in 2026?
   a: Rs 9,000 normal or Rs 15,000 urgent for a 36-page 5-year passport, and Rs 16,500 normal or Rs 27,000 urgent for 72 pages. Children pay the same fee as adults.
 - q: Do both parents need to come to the passport office?
-  a: At least one parent or the legal guardian must come with the child. Bring the original CNICs of both parents.
+  a: Usually one parent is enough at an office in Pakistan, with both parents' original CNICs or passports. Dawn's 2026 guide says the absent parent must also give written consent on stamp paper, so take it with you. Some embassies, such as Washington, expect both parents.
+- q: How can I get my child's passport if the father is abroad?
+  a: The mother can take the child. Bring both parents' original CNICs or passports and the father's written consent on stamp paper. Ask your passport office beforehand how a consent signed abroad must be attested.
 - q: How do I renew my child's passport?
   a: Take the child, the old passport, the B-Form (updated CRC or Juvenile Card if 10 or older) and a parent's CNIC to a passport office. Overseas parents can renew online from abroad if the child's details have not changed.
 - q: Can a child get a 10-year passport?
@@ -29,6 +31,14 @@ sources:
   url: https://dgip.gov.pk/passport/ordinary-passport.php
 - title: Dawn, step-by-step guide to applying for a Pakistani passport, 26 November 2026
   url: https://www.dawn.com/news/2044025
+- title: DGI&P, online passport services (newborns of overseas Pakistanis)
+  url: https://dgip.gov.pk/eServices/online-passport.php
+- title: Embassy of Pakistan Washington, passport services (minors)
+  url: https://mofa.gov.pk/washington-passport-services
+- title: Consulate General of Pakistan Jeddah, passport requirements
+  url: https://parepjeddah.org/?p=325
+- title: High Commission for Pakistan Ottawa, passport FAQs
+  url: https://mofa.gov.pk/ottawa-faqs
 - title: The News, enhanced Form B for children aged 10 and above
   url: https://thenews.com.pk/print/1267775-enhanced-form-b-introduced-with-security-features-for-children-aged-10
 ---
@@ -69,6 +79,23 @@ Children aged 15 to 17 can choose 5 or 10 years. See all rates in our [passport 
 - **A parent has died:** original death certificate and a photocopy.
 - **Lost passport:** police report with the old passport number. See [lost passport guide](lost-passport-pakistan.html).
 
+## If one parent is abroad or cannot come
+
+One parent can take the child to a passport office in Pakistan. Prepare these before the visit:
+
+- **Both parents' original CNICs or passports**, with copies. The absent parent's document is still needed.
+- **Written consent from the absent parent on stamp paper.** Dawn's November 2026 guide lists this whenever only one parent comes. DGI&P's own page mentions it for divorced or separated parents.
+- **If the absent parent is overseas**, ask your passport office how the consent should be attested before it is signed and posted.
+
+Missions abroad do not all follow the same practice:
+
+| Where you apply | Who must come with the child |
+| --- | --- |
+| Passport office in Pakistan | One parent or the legal guardian |
+| Washington | Both parents, or a signed consent form if one cannot attend |
+| Jeddah | At least one parent |
+| Ottawa | One parent, with both parents' identity documents |
+
 ## Step 1: Get or update the B-Form
 
 The passport office takes the child's details from NADRA, so the B-Form must be correct first.
@@ -92,7 +119,7 @@ A baby's passport follows the same steps. First get the baby's birth registered 
 
 ## Child passport from abroad
 
-If your family lives overseas, apply at the Pakistani embassy or consulate. A child who already has a passport can often be renewed online. See [passport renewal for overseas Pakistanis](pakistan-passport-renewal-from-abroad.html).
+If your family lives overseas, a **newborn up to two years old** can get a first passport online through DGI&P. The minor's form must be signed by both parents or the guardian. An older child's first passport needs a visit to the embassy or consulate. A child who already has a passport can often be renewed online. See [passport renewal for overseas Pakistanis](pakistan-passport-renewal-from-abroad.html).
 
 ## How long does it take?
 
@@ -102,5 +129,4 @@ Normal processing is about 21 working days and urgent about 5 working days. Foll
 
 - Dress the child in clothes that contrast with a light background, and keep hair away from the face for the photo.
 - Bring snacks and come early. Offices can be crowded around school holidays.
-- If one parent is abroad, arrange the consent document before your visit.
 - Plan ahead. A 5-year passport for a young child expires sooner than an adult's 10-year one.

@@ -18,7 +18,7 @@ faqs:
 - q: Can I check my FESCO bill on fesco.com.pk?
   a: FESCO's website sends you to the PITC bill site, bill.pitc.com.pk, which prints the official duplicate bill for FESCO and every other government power company. Choose FESCO there and enter your 14-digit reference number.
 - q: Can I check a FESCO bill by CNIC or meter number?
-  a: No. The official site searches only by the 14-digit reference number. Find it on an old bill or a bank payment receipt, or ask on 118.
+  a: No. The official site searches by the 14-digit reference number or customer ID. Find it on an old bill or a bank payment receipt, or ask on 118.
 - q: My FESCO bill did not arrive. What should I do?
   a: You do not need the paper bill. Open the duplicate bill online with your reference number, print or save it, and pay before the due date.
 - q: Can I see last month's FESCO bill?
