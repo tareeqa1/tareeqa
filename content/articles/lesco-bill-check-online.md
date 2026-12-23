@@ -16,7 +16,7 @@ faqs:
 - q: Where is the reference number on a LESCO bill?
   a: It is the 14-digit number near the top left of the bill, labelled Reference No.
 - q: Can I check a LESCO bill by CNIC?
-  a: No. The official site only searches by reference number. Use an old bill, a bank receipt or call 118.
+  a: No. The official site searches by reference number or customer ID, not CNIC. Use an old bill, a bank receipt or call 118.
 - q: What is the LESCO complaint number?
   a: Dial 118 from any phone, or visit your local LESCO sub-division office with a copy of the bill.
 - q: Is www.lesco.gov.pk the place to check my bill?
@@ -38,7 +38,7 @@ sources:
   url: https://www.lesco.gov.pk/
 - title: Ministry of Energy (Power Division), electricity billing
   url: https://power.gov.pk/Detail/YThmNWQ5OGQtZGY5NC00NDk0LTgzN2MtZThhZTEzMTY5NTg2
-updated: '2026-12-22'
+updated: '2026-12-23'
 ---
 
 ## LESCO bill check at a glance
@@ -70,7 +70,7 @@ Living near the edge of the LESCO area? **Gujranwala and Hafizabad are GEPCO**, 
 
 ## What you need
 
-- The **14-digit reference number** from any old LESCO bill, labelled "Reference No".
+- The **14-digit reference number** from any old LESCO bill, labelled "Reference No". No old bill? See [how to find your reference number](find-electricity-bill-reference-number.html).
 - A phone or computer with internet. No account or login is needed.
 
 ## How to check the LESCO bill online

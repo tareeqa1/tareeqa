@@ -14,7 +14,7 @@ faqs:
 - q: Where is the reference number on an IESCO bill?
   a: It is the 14-digit number near the top left of the bill, labelled Reference No.
 - q: Can I check an IESCO bill by CNIC?
-  a: No. The official site only searches by reference number. Use an old bill or call 118.
+  a: No. The official site searches by reference number or customer ID, not CNIC. Use an old bill or call 118.
 - q: What is the IESCO helpline?
   a: Dial 118 from any phone, or visit your nearest IESCO sub-division office.
 sources:

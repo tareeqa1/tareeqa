@@ -26,7 +26,7 @@ sources:
   url: https://bill.pitc.com.pk
 - title: K-Electric, KE WhatsApp
   url: https://ke.com.pk/?p=11198
-updated: '2026-12-15'
+updated: '2026-12-23'
 ---
 
 ## Quick answer
@@ -38,7 +38,7 @@ updated: '2026-12-15'
 
 ## What you need
 
-Only your **14-digit reference number**. It is printed near the top of every electricity bill. Some companies also let you search with the customer ID.
+Only your **14-digit reference number**. It is printed near the top of every electricity bill. The official form also has a field for the customer ID.
 
 ## Steps to check the bill
 
@@ -100,7 +100,7 @@ Each company has its own page with the areas it serves, its official website and
 - Check that you selected the correct company. A LESCO number will not open on the MEPCO page.
 - Type only digits, without spaces or dashes.
 - A new month's bill appears a few days after the meter reading date. Try again later.
-- Lost every old bill? A previous bank payment receipt or SMS alert also shows the reference number, or call 118.
+- Lost every old bill? A previous bank payment receipt or SMS alert also shows the reference number, or call 118. See [how to find your reference number without a bill](find-electricity-bill-reference-number.html).
 
 ## Gas bill too?
 

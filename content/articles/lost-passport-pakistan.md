@@ -4,7 +4,7 @@ title: 'Lost Passport in Pakistan 2026: Police Report, Double Fee and New Passpo
 description: 'Lost your Pakistani passport? Police report, documents, double fee for a first loss, quadruple fee for a second loss, and rules for overseas Pakistanis.'
 category: passport
 order: 36
-updated: 2026-12-13
+updated: 2026-12-23
 summary: Report the loss at a police station first. Then apply at a Regional Passport Office with your CNIC and the police report. DGI&P charges double the normal fee for a first loss (for example about Rs 18,000 for a 36-page, 5-year normal passport) and four times the fee for a second loss.
 urdu: 'Passport gum ho jaye to pehle police station mein report darj karwayein. Phir CNIC aur police report le kar passport office jayein. Pehli dafa gum hone par double fees lagti hai (36 safhay, 5 saal normal taqreeban Rs 18,000) aur doosri dafa chaar guna.'
 faqs:
@@ -13,7 +13,7 @@ faqs:
 - q: Do I need an FIR for a lost passport?
   a: You need a police report that mentions your previous passport number. If you do not know the number, give a written complaint with a copy of your CNIC.
 - q: Can I apply for a lost passport online?
-  a: Inside Pakistan, a replacement for a lost passport is made at a Regional Passport Office. Overseas Pakistanis can use the online reprint service for lost passports.
+  a: Inside Pakistan, a replacement for a lost passport is made at a Regional Passport Office. Overseas Pakistanis can use the online reprint service for a first or second loss.
 - q: What if I find my old passport later?
   a: Once reported lost, the old passport is cancelled. Do not use it for travel. Hand it to the passport office.
 sources:
@@ -71,10 +71,7 @@ Lost-passport cases can take longer than normal applications, because the old pa
 
 ## Lost your passport abroad?
 
-1. Report the loss to the local police and get a written report.
-2. Contact the nearest Pakistani embassy or consulate. They can issue an emergency travel document if you need to return home.
-3. Overseas Pakistanis can apply for a lost-passport reprint through the DGI&P online portal, onlinemrp.dgip.gov.pk.
-4. If you lose a passport abroad a third time, the mission may review the case before it goes to DGI&P.
+Report it to the local police, then apply for a reprint online (first or second loss only) or at your embassy or consulate. For urgent travel home, the mission can issue an emergency travel document. Steps, documents and fees for the UK, Saudi Arabia, UAE and USA are in our guide to a [lost Pakistani passport abroad](lost-pakistani-passport-abroad.html).
 
 ## Protect yourself after a loss
 
