@@ -430,8 +430,9 @@ body{font-size:16px}
 .hero .wrap{position:relative;z-index:1}
 
 /* ---------- v5 polish layer: brand palette, rhythm, premium footer */
-:root{--navy:#10243A;--navy2:#163150;--green:#16845B;--green2:#1a9a6b;--link:#137451;--accent:#16845B;--focus:#1fae78;--bg2:#f6f8fb;--bg3:#eef2f6;--line:#e4e9f0;--r:14px;--r2:18px;
---sh1:0 1px 2px rgba(16,36,58,.05),0 1px 3px rgba(16,36,58,.04);--sh2:0 2px 6px rgba(16,36,58,.04),0 12px 28px -8px rgba(16,36,58,.12);--sh3:0 6px 12px rgba(16,36,58,.05),0 28px 56px -16px rgba(16,36,58,.24)}
+:root{--navy:#10243A;--navy2:#163150;--green:#16845B;--green2:#1a9a6b;--focus:#1fae78;--r:14px;--r2:18px;}
+/* light only: a plain :root here would override the dark theme above */
+[data-theme=light]{--link:#137451;--accent:#16845B;--bg2:#f6f8fb;--bg3:#eef2f6;--line:#e4e9f0;--sh1:0 1px 2px rgba(16,36,58,.05),0 1px 3px rgba(16,36,58,.04);--sh2:0 2px 6px rgba(16,36,58,.04),0 12px 28px -8px rgba(16,36,58,.12);--sh3:0 6px 12px rgba(16,36,58,.05),0 28px 56px -16px rgba(16,36,58,.24)}
 body{font-size:16.5px;line-height:1.7}
 .hero{background:radial-gradient(1100px 520px at 80% -10%,#1d4a74 0%,transparent 60%),radial-gradient(800px 480px at -10% 110%,#0f5a45 0%,transparent 55%),linear-gradient(165deg,#10243A 0%,#0d1e33 60%,#0a1829 100%);padding-top:clamp(64px,10vw,120px)}
 .hero h1{font-size:clamp(40px,6.2vw,72px);line-height:1.02;letter-spacing:-.04em;margin-bottom:22px}
@@ -524,7 +525,7 @@ a,button{-webkit-tap-highlight-color:transparent}
 @media (max-width:640px){.how li{padding:28px 22px}.how li::after{font-size:64px}.feat .fbody{padding:20px}.nform{padding:12px}.nrow{background:transparent}}
 
 /* ---------- v7 site-wide pass */
-:root{--ink2:#263445;--bg2:#F5F7FA}
+[data-theme=light]{--ink2:#263445;--bg2:#F5F7FA}
 .hdr{border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
 .navl{transition:color .2s,background .2s}
 .ddmenu{border-radius:16px;box-shadow:var(--sh3)}
