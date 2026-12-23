@@ -9,8 +9,11 @@ SITE = "https://tareeqa.netlify.app"
 NAME = "Tareeqa"
 TAG = "Sarkari Kaam, Asaan Tareeqay Se"
 DEFAULT_UPDATED = "2026-12-09"
-CSS_VER = "4"
+CSS_VER = "5"
 JS_VER = "4"
+GA_ID = "G-SCG2G82X4Z"  # Google Analytics 4 measurement ID (public)
+GA_VER = "1"
+POLICY_UPDATED = "2026-12-23"  # change whenever the privacy policy text changes
 
 CATS = {
     "nadra": ("NADRA & ID Card", "CNIC, NICOP, B-Form and family registration guides with the latest NADRA fees."),
@@ -145,6 +148,8 @@ def page(path, title, desc, body, schema=None, depth=0, og_type="website", extra
         ("cnic-renewal-fee-and-process", "CNIC renewal fee"), ("passport-fee-pakistan", "Passport fee"),
         ("check-electricity-bill-online", "Electricity bill check"), ("check-fbr-active-taxpayer-status", "FBR filer (ATL) status"),
         ("nicop-fee-2026", "NICOP fee"), ("bisp-8171-check-online-cnic", "BISP 8171 check")])
+    # Not on the search page: its address and history hold whatever the visitor typed
+    ga = "" if path == "search.html" else f'<script src="{r}analytics.js?v={GA_VER}" data-ga="{GA_ID}" data-host="{SITE.split("//")[1]}" defer></script>\n'
     robots = "noindex,follow" if noindex else "index,follow,max-image-preview:large"
     sfx = f" | {NAME}"
     if title.endswith(sfx) and len(title) > 60:
@@ -180,7 +185,7 @@ def page(path, title, desc, body, schema=None, depth=0, og_type="website", extra
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
 <link rel="stylesheet" href="{r}style.css?v={CSS_VER}">
 <script src="{r}app.js?v={JS_VER}" defer></script>
-{sch}
+{ga}{sch}
 </head>
 <body class="{bodycls}" data-root="{r}">
 <a class="skip" href="#main">Skip to content</a>
@@ -631,10 +636,17 @@ simple("contact.html", "Contact", f"Contact {NAME} to report a mistake or sugges
   lead="Report a mistake or suggest a new guide.")
 
 simple("privacy-policy.html", "Privacy Policy", f"Privacy policy for {NAME}.", "Privacy Policy", f"""
-<p>Last updated: {hdate(UPDATED)}</p>
+<p>Last updated: {hdate(POLICY_UPDATED)}</p>
 <h2>Information we collect</h2><p>{NAME} does not ask you to create an account. If you email us, we receive your email address and message and use them only to reply. If you join our newsletter, we store your email address only to send you updates, and you can ask us to remove it at any time.</p>
-<h2>Log files and analytics</h2><p>Like most websites, our hosting provider may log IP addresses, browser type, pages visited and time of visit. We may use analytics tools to understand which guides are useful. This data is not used to identify you.</p>
-<h2>Cookies and local storage</h2><p>{NAME} does not use advertising cookies. Your browser remembers your dark or light mode choice in local storage on your own device. Our fonts are loaded from Google Fonts. If we add analytics or advertising in the future, we will update this policy first and explain how to opt out.</p>
+<h2>Log files</h2><p>Like most websites, our hosting provider may log IP addresses, browser type, pages visited and time of visit.</p>
+<h2 id="analytics">Google Analytics</h2><p>We use Google Analytics to understand which guides are useful and how visitors find us. It tells us things like the pages opened, time spent, the website you came from, your device and browser type, and your approximate location (such as city). We do not use it to identify you, and we have turned off its advertising features. It does not run on our search page, and we remove search words from the page addresses we send to Google.</p>
+<p>Google processes this data for us, and may do so on servers outside your country. Read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener nofollow">how Google uses data from sites that use its services</a>.</p>
+<ul><li><strong>In the UK and Europe</strong>, we ask first. If your device is set to a European time zone, Google Analytics does not load unless you choose "Allow".</li><li><strong>Everywhere else</strong>, it is on by default and you can turn it off below at any time.</li><li>If your browser sends a Global Privacy Control signal, it stays off unless you turn it on.</li></ul>
+<h3>Turn analytics on or off</h3>
+<p id="gastatus" role="status">These buttons need JavaScript. Without JavaScript, Google Analytics does not run.</p>
+<p class="gactl"><button class="btn ghost sm" type="button" data-analytics="denied">Turn off analytics</button><button class="btn ghost sm" type="button" data-analytics="granted">Allow analytics</button></p>
+<p>Your choice applies to this browser only. You can also use Google's <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener nofollow">opt-out browser add-on</a>.</p>
+<h2>Cookies and local storage</h2><p>{NAME} does not use advertising cookies. When Google Analytics is on, it sets cookies whose names start with <strong>_ga</strong>, which last up to two years and tell one browser from another. Turning analytics off deletes them. Your browser also remembers your dark or light mode and your analytics choice in local storage on your own device. Our fonts are loaded from Google Fonts. If we add advertising in the future, we will update this policy first and explain how to opt out.</p>
 <h2>Contact form</h2><p>If you use our contact form, we receive your name, email address and message. We use them only to reply to you and to fix or improve our guides. We do not sell or share them.</p>
 <h2>Third-party services</h2><p>Our share buttons open WhatsApp, Facebook, X or LinkedIn, and our website is hosted on Netlify. These services have their own privacy policies, and we are not responsible for their content or practices.</p>
 <h2>Your choices</h2><p>You can ask us to delete any message or email address you have sent us, and you can unsubscribe from the newsletter at any time by replying to any email or writing through our contact page.</p>
@@ -676,7 +688,7 @@ for a in NEWEST:
 write("search-index.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
 
 # ---------------------------------------------------------------- seo files
-urls = [("", UPDATED), ("blog.html", UPDATED), ("about.html", UPDATED), ("contact.html", UPDATED), ("privacy-policy.html", UPDATED), ("disclaimer.html", UPDATED)] + \
+urls = [("", UPDATED), ("blog.html", UPDATED), ("about.html", UPDATED), ("contact.html", UPDATED), ("privacy-policy.html", POLICY_UPDATED), ("disclaimer.html", UPDATED)] + \
        [(f"category/{k}.html", max(a["updated"] for a in ARTICLES if a["cat"] == k)) for k in CATS] + \
        [(f"articles/{a['slug']}.html", a["updated"]) for a in ARTICLES]
 def _smimg(u):
