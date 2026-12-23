@@ -1,10 +1,10 @@
 ---
-seo_title: 'Passport Tracking Pakistan 2026: Check Status Online'
-title: 'Passport Tracking in Pakistan 2026: Check Status by SMS 9988 and Online'
-description: 'Track a Pakistani passport in 2026: SMS your tracking number to 9988, check online applications on the portal, embassy tracking, and what each status means.'
+seo_title: '9988 Passport Tracking Pakistan 2026: Check Status by SMS & Online'
+title: 'Pakistani Passport Tracking 2026: Check Status by SMS 9988 and Online'
+description: 'Pakistani passport tracking in 2026: send your tracking number to 9988, check online renewal status on onlinemrp.dgip.gov.pk, track from abroad, and what each 9988 message means.'
 category: passport
 order: 38
-updated: 2026-12-13
+updated: 2026-12-23
 summary: Send your passport tracking number (from your receipt) by SMS to 9988, or log in to onlinemrp.dgip.gov.pk if you applied online. Updates also come by SMS from 9988 to the mobile number you gave at data entry.
 urdu: 'Passport ka status check karne ke liye receipt par likha tracking number 9988 par SMS karein. Online apply kiya hai to onlinemrp.dgip.gov.pk par login kar ke status dekhein. 9988 se SMS updates khud bhi aati hain.'
 faqs:
@@ -12,6 +12,14 @@ faqs:
   a: Send the tracking number from your passport receipt, without spaces, to 9988. You also get automatic updates from 9988 on the mobile number given at data entry.
 - q: Can I track my passport with my CNIC number?
   a: Use the tracking number on your receipt. Online applicants can log in to the DGI&P portal to see the status.
+- q: What is 9988?
+  a: 9988 is the official SMS short code of the Directorate General of Immigration and Passports (DGI&P). You send your tracking number to it to get your passport status, and it sends you status updates by itself.
+- q: Is the token number the same as the tracking number?
+  a: Use the number printed as the tracking number on your passport fee receipt or application slip. The small queue ticket you get at the office door only calls you to the counter and cannot be tracked.
+- q: How do I track my passport renewal online?
+  a: If you renewed on onlinemrp.dgip.gov.pk, log in to the same account and open your application to see its stage. Updates also come by email and SMS.
+- q: Someone sent me a passport verification code. Should I share it?
+  a: No. A code sent to your phone or email by the DGI&P portal is only for you to log in or confirm your application. Never share it with anyone who calls or messages you.
 - q: My passport status has not changed for weeks. What should I do?
   a: Contact the passport office where you applied, or DGI&P on +92-51-111-344-777 or info@dgip.gov.pk, with your tracking number.
 - q: How will I know my passport is ready?
@@ -25,6 +33,14 @@ sources:
   url: https://onlinemrp.dgip.gov.pk/
 ---
 
+## Passport tracking at a glance
+
+| Way to track | What you need | Best for |
+| --- | --- | --- |
+| SMS to 9988 | Tracking number from your receipt | Passports applied for at a passport office in Pakistan |
+| onlinemrp.dgip.gov.pk | Your portal login | Online applications and renewals, in Pakistan or abroad |
+| Embassy or consulate | Tracking number | Passports applied for in person at a mission abroad |
+
 ## Method 1: Track by SMS to 9988
 
 DGI&P's official SMS service uses the short code **9988**.
@@ -35,6 +51,14 @@ DGI&P's official SMS service uses the short code **9988**.
 4. You get a reply with the current status.
 
 DGI&P also **sends updates automatically** from 9988 to the mobile number you gave at the data entry counter. That is why it matters to give a number you use.
+
+### Where to find the tracking number
+
+Look on the **fee receipt or application slip** the passport office gave you after data entry. It is printed as the tracking number. Keep a photo of the receipt on your phone, because you also need it to collect the passport.
+
+### Messages you get from 9988
+
+You do not have to keep asking. DGI&P sends SMS updates from **9988** as your application moves, for example when it is approved, sent for printing, dispatched and ready for collection. Messages from 9988 never ask for money, a PIN or a code. If a message asks you to pay or share a code, it is not from DGI&P.
 
 ## Method 2: Track an online application on the portal
 
@@ -75,4 +99,4 @@ After approval, normal passports take about **21 working days** and urgent ones 
 
 Only use 9988, dgip.gov.pk and onlinemrp.dgip.gov.pk. Never pay anyone to "speed up" a passport, and never share OTP codes.
 
-Related: [online passport renewal](passport-renewal-online-pakistan.html), [passport fee 2026](passport-fee-pakistan.html).
+Related: [online passport renewal](passport-renewal-online-pakistan.html), [passport renewal for overseas Pakistanis](pakistan-passport-renewal-from-abroad.html), [child passport](child-passport-pakistan.html), [passport fee 2026](passport-fee-pakistan.html).
