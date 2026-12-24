@@ -67,6 +67,8 @@ Islamabad and Rawalpindi are both IESCO, so you do not need to choose between th
 
 Pay through any banking app (Bill Payment, Electricity, IESCO), JazzCash, Easypaisa, or at a bank branch or post office with the printed bill. Pay before the due date to avoid the late surcharge.
 
+Paying for parents in Islamabad or Rawalpindi from overseas? Compare the [ways to pay an IESCO bill from abroad](pay-pakistan-bills-from-abroad.html).
+
 To understand units, FPA and taxes on the bill, see [how to read your electricity bill](check-electricity-bill-online.html).
 
 ## IESCO complaints and helpline

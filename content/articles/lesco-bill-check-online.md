@@ -137,7 +137,7 @@ To understand units, FPA and taxes on the bill, see [how to read your electricit
 - **New connection:** apply to LESCO with the owner's CNIC, ownership or tenancy proof and the completed application. LESCO issues a demand notice that you pay at the bank before the meter is installed.
 - **Name change on the bill:** apply at the sub-division office with the new owner's CNIC and the sale deed or transfer papers.
 - **Gas bill too?** If you also have a Sui gas connection in Lahore, see the [SNGPL duplicate bill guide](sngpl-duplicate-bill.html).
-- **Living abroad?** You can pay a Lahore bill for your family from overseas. See [how to pay Pakistan bills from abroad](pay-pakistan-bills-from-abroad.html).
+- **Living abroad?** You can pay a Lahore bill for your family from overseas. See [how to pay a LESCO bill from abroad](pay-pakistan-bills-from-abroad.html), with fees from Australia, Bahrain, Saudi Arabia, the UAE, UK and USA.
 
 ## LESCO complaints and helpline
 

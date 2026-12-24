@@ -62,4 +62,4 @@ Hundi and hawala are **illegal** in Pakistan. If the agent disappears you cannot
 
 - Spell the receiver's name **exactly as on the CNIC**.
 - For regular support such as bills and school fees, a [Roshan Digital Account](roshan-digital-account-how-to-open.html) lets you pay directly.
-- You can also [pay your family's bills directly from abroad](pay-pakistan-bills-from-abroad.html).
+- Sending money only for bills? Compare it with [paying the bill directly from abroad](pay-pakistan-bills-from-abroad.html).

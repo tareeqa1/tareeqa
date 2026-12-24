@@ -76,6 +76,6 @@ Naya Pakistan Certificates are government savings certificates for RDA holders.
 
 ## Tips
 
-- Use the RDA to [pay family bills from abroad](pay-pakistan-bills-from-abroad.html) instead of sending cash.
+- Use the RDA to [pay family bills from abroad](pay-pakistan-bills-from-abroad.html) instead of sending cash. Ask first if your bank's RDA app has bill payment, because not every bank offers it.
 - Keep proof of every transfer. It makes repatriation and tax questions easy.
 - This guide is information, not financial advice. Compare banks and ask your bank about charges.

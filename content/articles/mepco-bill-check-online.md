@@ -69,6 +69,8 @@ Much of the MEPCO area is rural, so many customers are farms and small homes:
 
 Pay through any banking app (Bill Payment, Electricity, MEPCO), JazzCash, Easypaisa, or at a bank branch or post office with the printed bill. Pay before the due date to avoid the late surcharge.
 
+Family abroad can pay too: see [how to pay a MEPCO bill from abroad](pay-pakistan-bills-from-abroad.html).
+
 To understand units, FPA and taxes on the bill, see [how to read your electricity bill](check-electricity-bill-online.html).
 
 ## MEPCO complaints and helpline

@@ -64,6 +64,8 @@ Sindh has three power companies. **Karachi is K-Electric** (see our [K-Electric 
 
 Pay through any banking app (Bill Payment, Electricity, HESCO), JazzCash, Easypaisa, or at a bank branch or post office with the printed bill. Pay before the due date to avoid the late surcharge.
 
+Living overseas? See [how to pay a HESCO bill from abroad](pay-pakistan-bills-from-abroad.html) by card or through family.
+
 To understand units, FPA and taxes on the bill, see [how to read your electricity bill](check-electricity-bill-online.html).
 
 ## HESCO complaints and helpline

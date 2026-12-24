@@ -65,6 +65,8 @@ This is the most common mistake for KP bills. **Hazara division (Abbottabad, Man
 
 Pay through any banking app (Bill Payment, Electricity, PESCO), JazzCash, Easypaisa, or at a bank branch or post office with the printed bill. Pay before the due date to avoid the late surcharge.
 
+Working in the Gulf or elsewhere? See [how to pay a PESCO bill from abroad](pay-pakistan-bills-from-abroad.html), with fees by country.
+
 To understand units, FPA and taxes on the bill, see [how to read your electricity bill](check-electricity-bill-online.html).
 
 ## PESCO complaints and helpline

@@ -127,7 +127,7 @@ Pay before the due date to avoid the late payment surcharge. Keep the receipt un
 ## Other Karachi bills
 
 - **Gas bill (SSGC):** see the [SSGC duplicate bill guide](ssgc-duplicate-bill.html).
-- **Paying from abroad:** see [how to pay Pakistan bills from abroad](pay-pakistan-bills-from-abroad.html).
+- **Paying from abroad:** K-Electric accepts foreign Visa and Mastercard for home bills. See [how to pay a K-Electric bill with a foreign card](pay-pakistan-bills-from-abroad.html).
 - **Bills outside Karachi:** see the [electricity bill check guide](check-electricity-bill-online.html) for LESCO, IESCO, MEPCO and the other companies.
 
 > Only use KE's own app, website, WhatsApp number and SMS code. Never share your CNIC, bank PIN or OTP with anyone who calls about your bill.
