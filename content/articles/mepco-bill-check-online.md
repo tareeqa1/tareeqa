@@ -24,7 +24,7 @@ sources:
   url: https://www.mepco.com.pk/
 - title: Ministry of Energy (Power Division), electricity billing
   url: https://power.gov.pk/Detail/YThmNWQ5OGQtZGY5NC00NDk0LTgzN2MtZThhZTEzMTY5NTg2
-updated: '2026-12-14'
+updated: '2026-12-24'
 ---
 
 ## Which areas does MEPCO serve?
@@ -62,7 +62,7 @@ Towns such as Kot Addu, Taunsa, Jalalpur Pirwala and Fort Munro are also MEPCO a
 Much of the MEPCO area is rural, so many customers are farms and small homes:
 
 - **Agricultural tube-well bills** use the same reference number search and can be paid at any bank or app.
-- **Lifeline (protected) homes** that use very few units get a lower rate. Your bill shows the tariff category, so check it if the bill looks too high.
+- **Protected homes** that stay at 200 units or less for six months get a lower rate. See [why your bill jumps after 200 units](electricity-bill-too-high-200-units.html), and [register for the subsidy](electricity-subsidy-qr-code-registration.html) with the QR code on your bill.
 - **Remote areas** (for example near Rajanpur or Fort Munro) may get the paper bill late. Checking online lets you pay before the due date and avoid the late surcharge.
 
 ## How to pay the MEPCO bill
