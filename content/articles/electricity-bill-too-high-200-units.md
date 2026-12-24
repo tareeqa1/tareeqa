@@ -6,7 +6,7 @@ category: bills
 order: 9.6
 published: 2026-12-24
 updated: 2026-12-24
-summary: If your home uses more than 200 units in any month, it loses the cheaper protected rate and pays the higher rate until it has stayed at or below 200 units for six months in a row. At 200 units, the electricity charge alone is about Rs 2,355 on the protected rate and Rs 5,782 on the non-protected rate, before fixed charges and taxes.
+summary: If your home uses more than 200 units in any month, it loses the cheaper protected rate and pays the higher rate until it has stayed at or below 200 units for six months in a row. At 200 units, the electricity charge alone is about 2,355 rupees on the protected rate and 5,782 rupees on the non-protected rate, before fixed charges and taxes.
 urdu: 'Agar kisi aik mahine 200 se zyada units chal jayein to ghar protected rate se nikal jata hai, aur sasta rate wapas lene ke liye lagatar 6 mahine 200 ya us se kam units rakhne parte hain. 200 units par sirf bijli ki qeemat protected ghar ke liye taqreeban Rs 2,355 aur non-protected ke liye Rs 5,782 hai. Taxes alag hain.'
 faqs:
 - q: What happens if I use 201 units?
@@ -44,8 +44,8 @@ sources:
 
 | Your use | What you pay per unit |
 | --- | --- |
-| 200 units or less, every month for six months | Protected rate: Rs 10.54, then Rs 13.01 |
-| More than 200 units in any of the last six months | Non-protected rate: Rs 22.44 to Rs 47.20 |
+| 200 units or less, every month for six months | Protected rate: 10.54 rupees, then 13.01 rupees |
+| More than 200 units in any of the last six months | Non-protected rate: 22.44 to 47.20 rupees |
 
 You are not alone if this happened to you. More than **8.8 million consumers** lost the protected rate within one year, ARY News reported on 15 December 2026. LESCO had the most (1.99 million), followed by MEPCO (1.78 million) and GEPCO (1.53 million).
 

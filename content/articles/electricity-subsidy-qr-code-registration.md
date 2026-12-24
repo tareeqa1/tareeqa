@@ -79,7 +79,7 @@ Not sure whether you are protected? See [the 200-unit rule explained](electricit
 - The **CNIC** of the person registering.
 - A **mobile number that is with you**, because the code comes by SMS.
 
-## How to register: LESCO, MEPCO and other companies
+## How to register: LESCO, MEPCO and others
 
 1. **Find the QR code** on your latest bill.
 2. **Scan it** with your phone camera or a QR scanner app.
