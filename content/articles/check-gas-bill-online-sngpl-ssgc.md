@@ -49,6 +49,7 @@ Your consumer number is printed near the top of every gas bill: **11 digits for 
 - Any bank's mobile app or internet banking (search "SNGPL" or "SSGC" under utility bills).
 - JazzCash or Easypaisa apps.
 - Bank branches and post offices with the printed bill.
+- From overseas: see [how to pay a Pakistan gas bill from abroad](pay-pakistan-bills-from-abroad.html).
 
 > Pay before the due date. A late payment surcharge is added after it.
 

@@ -60,3 +60,5 @@ It has **14 digits** and is labelled "Reference No" near the top of the bill. Th
 4. Save a screenshot, so you never have to look for the number again.
 
 If the bill does not open, you may have picked the wrong company. See [which company serves your area](check-electricity-bill-online.html), or go to the [LESCO](lesco-bill-check-online.html), [MEPCO](mepco-bill-check-online.html), [FESCO](fesco-bill-check-online.html) or [IESCO](iesco-bill-check-online.html) guide. In Karachi, see [K-Electric](k-electric-bill-online.html).
+
+Paying for family from another country? Once you have the number, see [how to pay the bill from abroad](pay-pakistan-bills-from-abroad.html).
