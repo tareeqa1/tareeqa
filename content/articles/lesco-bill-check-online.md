@@ -38,7 +38,7 @@ sources:
   url: https://www.lesco.gov.pk/
 - title: Ministry of Energy (Power Division), electricity billing
   url: https://power.gov.pk/Detail/YThmNWQ5OGQtZGY5NC00NDk0LTgzN2MtZThhZTEzMTY5NTg2
-updated: '2026-12-23'
+updated: '2026-12-24'
 ---
 
 ## LESCO bill check at a glance
@@ -79,7 +79,7 @@ Living near the edge of the LESCO area? **Gujranwala and Hafizabad are GEPCO**, 
 2. **Select LESCO** from the company list.
 3. **Type the 14-digit reference number** (digits only, no spaces or dashes).
 4. **Press search.** The bill shows units, amount, due date and the late-payment amount.
-5. **Save it as PDF or print it.** Banks and post offices accept this printed copy.
+5. **Save it as PDF or print it.** Bank branches accept this printed copy. Post offices no longer take LESCO payments.
 
 ## Tips for Lahore households
 
@@ -125,6 +125,8 @@ For a full guide to units, FPA and taxes, see [how to read your electricity bill
 3. **Detection or arrears:** look for any extra line such as arrears or detection charges.
 4. **Tariff:** a home should normally be on a domestic tariff. A wrong tariff makes the bill much higher.
 5. **Complain early:** call 118 or visit your SDO office before the due date with the bill and the meter photo. Ask for a correction or an installment if the bill is wrong or too large to pay at once.
+
+For the slab rates and the six-month rule, see [why your bill jumps after 200 units](electricity-bill-too-high-200-units.html). On the subsidised rate? [Register with the QR code on your bill](electricity-subsidy-qr-code-registration.html).
 
 ## Bill not received or lost
 

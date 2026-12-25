@@ -1,7 +1,7 @@
 ---
 seo_title: 'K-Electric Bill Online 2026: Duplicate Bill Check'
 title: 'K-Electric Bill Online 2026: Duplicate Bill Check, Download and Pay'
-updated: '2026-12-22'
+updated: '2026-12-24'
 description: 'Check your K-Electric (KE) duplicate bill online with the 13-digit account number on KE Live, WhatsApp 0348-0000118 or SMS 8119. Download, pay and complain.'
 category: bills
 order: 8
@@ -123,6 +123,8 @@ Pay before the due date to avoid the late payment surcharge. Keep the receipt un
 2. Take a photo of your meter and compare it with the present reading on the bill.
 3. Look for arrears or extra charges added to the bill.
 4. If something is wrong, lodge a billing complaint on KE Live, WhatsApp or 118 before the due date.
+
+K-Electric is also asking lifeline, protected and some non-protected homes to register for the government subsidy. See [how to register with the QR code on your bill](electricity-subsidy-qr-code-registration.html) and [why bills jump after 200 units](electricity-bill-too-high-200-units.html).
 
 ## Other Karachi bills
 

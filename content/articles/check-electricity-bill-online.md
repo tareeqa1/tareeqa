@@ -1,7 +1,7 @@
 ---
 seo_title: 'Electricity Bill Check Online Pakistan 2026 (All DISCOs)'
 title: How to Check Your Electricity Bill Online in Pakistan (All DISCOs)
-description: Check LESCO, MEPCO, IESCO, FESCO, GEPCO, PESCO, HESCO, SEPCO, QESCO, TESCO and K-Electric bills online with your 14-digit reference number.
+description: Check LESCO, MEPCO, IESCO, FESCO, GEPCO, PESCO, HAZECO, HESCO, SEPCO, QESCO, TESCO and K-Electric bills online with your 14-digit reference number.
 category: bills
 order: 3
 summary: Find the 14-digit reference number on any old bill, open the official PITC bill site, choose your company and enter the number to see, download or print a duplicate bill.
@@ -26,7 +26,7 @@ sources:
   url: https://bill.pitc.com.pk
 - title: K-Electric, KE WhatsApp
   url: https://ke.com.pk/?p=11198
-updated: '2026-12-23'
+updated: '2026-12-24'
 ---
 
 ## Quick answer
@@ -57,7 +57,8 @@ Only your **14-digit reference number**. It is printed near the top of every ele
 | FESCO | Faisalabad, Sargodha, Jhang |
 | IESCO | Islamabad, Rawalpindi, Attock, Jhelum |
 | GEPCO | Gujranwala, Sialkot, Gujrat |
-| PESCO | Peshawar, Mardan, Swat, Abbottabad and most of Khyber Pakhtunkhwa |
+| PESCO | Peshawar, Mardan, Swat, Bannu, D.I. Khan and most of Khyber Pakhtunkhwa |
+| HAZECO | Hazara division: Abbottabad, Mansehra, Haripur, Battagram |
 | TESCO | Former tribal districts of KP |
 | HESCO | Hyderabad and lower Sindh |
 | SEPCO | Sukkur, Larkana and upper Sindh |
@@ -68,7 +69,7 @@ Only your **14-digit reference number**. It is printed near the top of every ele
 
 - **Reference number:** 14 digits, near the top. You need it for every online check and payment.
 - **Units consumed:** present reading minus previous reading. This decides your slab and rate.
-- **Protected or non-protected:** household users who stay at or under 200 units a month for the last six months get cheaper "protected" rates. Crossing 200 units even once can remove this for the next months.
+- **Protected or non-protected:** household users who stay at or under 200 units a month for the last six months get cheaper "protected" rates. Crossing 200 units even once removes this until you have six months at or under 200 again. See [why bills jump after 200 units](electricity-bill-too-high-200-units.html).
 - **FPA (fuel price adjustment):** an extra charge or refund that the regulator announces each month.
 - **Taxes:** GST, electricity duty and, for non-filers with large bills, extra income tax.
 - **Arrears:** any unpaid amount from earlier months.
@@ -78,9 +79,13 @@ Only your **14-digit reference number**. It is printed near the top of every ele
 
 - Your bank's mobile app, using "Utility bills" and the reference number.
 - JazzCash or Easypaisa apps.
-- Any bank branch or post office before the due date.
+- Any bank branch before the due date. Some companies also accept payment at post offices, but **LESCO stopped this on 1 April 2026**.
 
 > Avoid paying through unknown websites. Pay only through your bank, a known wallet or an official channel.
+
+## Subsidy registration
+
+If you get the cheaper subsidised rate, register your connection with the QR code printed on the bill. See [electricity subsidy QR code registration](electricity-subsidy-qr-code-registration.html).
 
 ## Company-wise guides
 
