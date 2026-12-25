@@ -1,0 +1,133 @@
+# Written by tools/render/thumbnails.py --yml. Pictures are photos/<slug>.jpg.
+b-form-crc-fee-and-process:
+  alt: "Sample child registration certificate with wooden ABC blocks"
+bijli-ka-bill-check-karne-ka-tarika:
+  alt: "Electricity meter with a phone showing the monthly bill"
+birth-certificate-pakistan-online:
+  alt: "Sample birth certificate with coloured wooden baby blocks"
+bisp-8171-check-online-cnic:
+  alt: "Phone showing an eligibility SMS from 8171 with coins and an envelope"
+category-bills:
+  alt: "Electricity bill, calculator and glowing light bulb"
+category-nadra:
+  alt: "Sample identity cards on a wooden desk"
+category-overseas:
+  alt: "Globe, suitcase and green passport ready for travel"
+category-passport:
+  alt: "Green passports with a globe on a desk"
+category-services:
+  alt: "Model car, small house and a sample certificate on a desk"
+category-tax:
+  alt: "Calculator, coins and a sample tax form"
+check-electricity-bill-online:
+  alt: "Laptop and phone both showing an electricity bill check page"
+check-fbr-active-taxpayer-status:
+  alt: "Phone showing an active taxpayer SMS reply beside a calculator"
+check-gas-bill-online-sngpl-ssgc:
+  alt: "Blue flames burning on a gas stove"
+check-sims-on-cnic-668:
+  alt: "Phone showing an SMS reply from 668 with SIM cards beside it"
+child-passport-pakistan:
+  alt: "Green passport with wooden ABC blocks and a small globe"
+cnic-renewal-fee-and-process:
+  alt: "Two sample identity cards with a pen and coins"
+death-certificate-cnic-cancellation-pakistan:
+  alt: "A lit candle beside a sample death certificate"
+domicile-certificate-punjab-fee-process:
+  alt: "Sample domicile certificate with a small model house"
+driving-license-renewal-punjab:
+  alt: "Sample driving licence with car keys"
+e-passport-pakistan:
+  alt: "Close-up of a green e-passport with a gold chip symbol"
+electricity-bill-too-high-200-units:
+  alt: "Electricity bill with a red total beside a calculator and tall stacks of coins"
+electricity-subsidy-qr-code-registration:
+  alt: "Phone scanning the QR code on a sample electricity bill"
+fesco-bill-check-online:
+  alt: "Sample FESCO electricity bill with a glowing light bulb resting on it"
+find-electricity-bill-reference-number:
+  alt: "Magnifying glass over the reference number on a sample electricity bill"
+frc-family-registration-certificate-nadra:
+  alt: "Sample family registration certificate with four identity cards"
+gepco-bill-check-online:
+  alt: "Sample GEPCO electricity bill with stacks of coins"
+hesco-bill-check-online:
+  alt: "Electricity meter on a wall with a sample HESCO bill in front"
+how-to-become-filer-pakistan:
+  alt: "Sample tax return form with a calculator, pen and coins"
+iesco-bill-check-online:
+  alt: "Laptop open on an electricity bill check page with a sample IESCO bill beside it"
+k-electric-bill-online:
+  alt: "Laptop with an online electricity bill and a glowing bulb on a dark desk"
+learner-driving-licence-punjab-online:
+  alt: "Red model car with a learner permit on a clipboard"
+lesco-bill-check-online:
+  alt: "Sample LESCO electricity bill with a calculator, pen and coins on a desk"
+lost-cnic-reprint-fee-and-process:
+  alt: "Magnifying glass over a sample identity card on a desk"
+lost-pakistani-passport-abroad:
+  alt: "Suitcase with a green passport and a phone in front"
+lost-passport-pakistan:
+  alt: "Magnifying glass lying over a green passport beside a report form"
+married-women-passport-father-name:
+  alt: "Green passport with two gold rings on its cover and a marriage certificate"
+mepco-bill-check-online:
+  alt: "Phone showing an electricity bill amount next to a glowing light bulb"
+nadra-marriage-registration-certificate:
+  alt: "Two gold wedding rings on a sample marriage certificate"
+new-passport-pakistan-first-time:
+  alt: "Application form with a sample photo, a green passport and a pen"
+nicop-fee-2026:
+  alt: "Sample overseas identity card in front of a globe with coins"
+nicop-first-time-apply-online:
+  alt: "Laptop with an overseas ID card application page and a small globe"
+ntn-registration-fbr-iris:
+  alt: "Laptop with a tax registration form, a calculator and a sample ID card"
+pakistan-government-fees-2026:
+  alt: "Green passport, sample ID card, calculator and coins on a desk"
+pakistan-origin-card-poc-fee:
+  alt: "Sample origin card with a globe behind it"
+pakistan-passport-renewal-from-abroad:
+  alt: "Suitcase, globe and green passports ready for travel"
+pakistani-id-card-fee-in-saudi-arabia:
+  alt: "Sample overseas ID card with coins and a globe turned to Arabia"
+pakistani-passport-visa-free-countries:
+  alt: "Globe with a green passport and a boarding pass"
+passport-banane-ka-tarika:
+  alt: "Two green passports with a boarding pass on a wooden table"
+passport-fee-pakistan:
+  alt: "Green passport with stacks of coins and a calculator"
+passport-renewal-online-pakistan:
+  alt: "Laptop with an online passport renewal form and two green passports"
+passport-tracking-pakistan:
+  alt: "Phone showing passport tracking status next to a green passport"
+pay-pakistan-bills-from-abroad:
+  alt: "Bank card, phone and sample electricity bill beside a globe"
+pesco-bill-check-online:
+  alt: "Sample PESCO electricity bill with a phone and a cup of tea"
+police-character-certificate-punjab:
+  alt: "Sample character certificate with fingerprints and an ink pad"
+pta-mobile-register-karne-ka-tarika:
+  alt: "Phone with a device registration screen and SIM cards"
+pta-mobile-registration-overseas-pakistanis:
+  alt: "Two new phones with a green passport and a boarding pass"
+punjab-e-challan-check-online:
+  alt: "Red traffic light behind a model car and a phone showing an e-challan"
+roshan-digital-account-how-to-open:
+  alt: "Phone with a bank account screen, bank cards and coins"
+send-money-to-pakistan-free:
+  alt: "Phone with a money transfer screen, an envelope and coins"
+shanakhti-card-renew-karne-ka-tarika:
+  alt: "Phone with an identity card renewal screen beside a sample ID card"
+sim-check-karne-ka-tarika:
+  alt: "SIM cards in front of a sample identity card and a phone"
+sngpl-duplicate-bill:
+  alt: "Sample SNGPL gas bill next to a lit gas burner"
+ssgc-duplicate-bill:
+  alt: "Gas meter with a sample SSGC gas bill on a clipboard"
+vehicle-token-tax-punjab-online:
+  alt: "Blue model car with a number plate and stacks of coins"
+vehicle-transfer-punjab-online:
+  alt: "Car keys on a sample vehicle transfer deed with a model car"
+vehicle-verification-punjab-online:
+  alt: "Magnifying glass on a sample number plate with a model car behind"

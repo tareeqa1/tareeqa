@@ -8,8 +8,8 @@ Runs inside build.py. For each article it makes:
 All graphics are illustrations, never imitations of real government documents.
 Output is WebP (via cairosvg + Pillow) with an SVG fallback when those are missing.
 A custom image can be set per article with `image:` in the front matter.
-Otherwise a real photo is used when `content/photos.yml` lists one for the article
-(file: `photos/<slug>.jpg`); the drawn featured image is only the last fallback.
+Otherwise the realistic 3D picture `photos/<slug>.jpg` is used when `content/photos.yml` lists it
+(made with `tools/render/`); the drawn featured image is only the last fallback.
 """
 import hashlib, html, io, os, re, shutil
 import yaml
@@ -38,7 +38,7 @@ def _load_photos():
     if not os.path.exists(path): return {}
     with open(path, encoding="utf-8") as f: return yaml.safe_load(f) or {}
 
-PHOTOS = _load_photos()  # slug -> alt, author, license, license_url, source
+PHOTOS = _load_photos()  # slug -> alt
 
 def esc(s): return html.escape(str(s), quote=True)
 
@@ -291,7 +291,7 @@ def save(svg, out_dir, name, w, h, quality=82):
     return name + ".svg"
 
 def save_photo(slug, out_dir):
-    """Write the 1280 and 640 wide versions of a photo. Returns (large, small) names."""
+    """Write the 1280 and 640 wide versions of a picture. Returns (large, small) names."""
     src = os.path.join(_HERE, "photos", slug + ".jpg")
     os.makedirs(out_dir, exist_ok=True)
     if not RASTER:
@@ -317,11 +317,10 @@ def make_article_images(a, catname, out_root, cache):
     res = {"inline": {}}
     if a.get("image"):
         res["featured"] = (a["image"].lstrip("/"), 1600, 900, a.get("image_alt") or f"{a['title']}: featured image")
-    elif slug in PHOTOS:
+    elif slug in PHOTOS and os.path.exists(os.path.join(_HERE, "photos", slug + ".jpg")):
         fn, sm = save_photo(slug, d)
         res["featured"] = (rel + fn, 1280, 720, PHOTOS[slug]["alt"])
         if sm: res["featured_sm"] = rel + sm
-        res["credit"] = PHOTOS[slug]
     else:
         fn = save(svg_featured(a, catname), d, "featured", 1280, 720)
         save(svg_featured(a, catname), d, "featured-640", 640, 360, quality=78)

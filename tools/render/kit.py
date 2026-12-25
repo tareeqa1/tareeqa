@@ -182,7 +182,7 @@ def aim(o, target):
     from mathutils import Vector
     o.rotation_euler = (Vector(target) - o.location).to_track_quat("-Z", "Y").to_euler()
 
-def shoot(out, cam, target, lens=60, fstop=2.8, focus=None, w=1280, h=720, samples=80, exposure=0):
+def shoot(out, cam, target, lens=60, fstop=2.8, focus=None, w=1280, h=720, samples=48, exposure=.3):
     from mathutils import Vector
     s = bpy.context.scene; cd = bpy.data.cameras.new("c"); o = bpy.data.objects.new("c", cd); bpy.context.collection.objects.link(o)
     o.location = cam; aim(o, target); cd.lens = lens; cd.dof.use_dof = True

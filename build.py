@@ -255,13 +255,6 @@ def thumb(a, big=False, r="", eager=False):
     return (f'<div class="thumb t-{k}{" big" if big else ""}" aria-hidden="true"><span class="tpat"></span>'
             f'<span class="tico">{ICON[k]}</span>' + (f'<span class="tlabel">{esc(CAT_SHORT[k])}</span>' if big else '') + '</div>')
 
-def photo_credit(c, tag="p"):
-    """Attribution line for a photo from content/photos.yml (author, source and licence)."""
-    if not c: return ""
-    lic = f'<a href="{esc(c["license_url"])}" target="_blank" rel="noopener nofollow">{esc(c["license"])}</a>'
-    return (f'<{tag} class="pcredit">Photo: <a href="{esc(c["source"])}" target="_blank" rel="noopener nofollow">{esc(c["author"])}</a>, '
-            f'{lic}, cropped</{tag}>')
-
 def card(a, r):
     k = a["cat"]
     return (f'<article class="card reveal" data-cat="{k}"><a class="cardlink" href="{r}articles/{a["slug"]}.html">'
@@ -520,7 +513,7 @@ for a in ARTICLES:
 <p class="alead">{esc(a['desc'])}</p>
 <div class="ameta"><span>{I['cal']}Last updated <time datetime="{a['updated']}">{hdate(a['updated'])}</time></span><span>{I['clock']}{mins(a)} min read</span><span>{I['shield']}Sources checked</span></div>
 </div></header>
-<div class="wrap afeat">{thumb(a, True, "../", True)}{photo_credit(IMG[a["slug"]].get("credit"))}</div>
+<div class="wrap afeat">{thumb(a, True, "../", True)}</div>
 <div class="wrap alay">
 <article class="prose" id="article">
 <div class="answer"><span class="albl">{I['check']} Short answer</span><p>{esc(a['summary'])}</p></div>
@@ -560,15 +553,14 @@ for k, (cname_long, cdesc) in CATS.items():
     cname = CAT_SHORT[k]
     items = [a for a in NEWEST if a["cat"] == k]
     grid = "".join(card(a, "../") for a in items)
-    cb = imagegen.make_article_images({"slug": "category-" + k, "cat": k, "title": cname, "summary": "", "body": ""}, cname, OUT, None)
-    cb, cb_credit = cb["featured"], photo_credit(cb.get("credit"))
+    cb = imagegen.make_article_images({"slug": "category-" + k, "cat": k, "title": cname, "summary": "", "body": ""}, cname, OUT, None)["featured"]
     others = "".join(f'<a class="ochip" href="{o}.html"><span class="ico c-{o}">{ICON[o]}</span>{esc(CAT_SHORT[o])}</a>' for o in CATS if o != k)
     body = f"""
 <header class="phead"><div class="wrap">
 {crumbs([("Home", "../index.html"), ("Guides", "../blog.html"), (cname, None)])}
 <div class="cathead"><span class="ico xl c-{k}">{ICON[k]}</span><div><h1>{esc(cname)}</h1><p class="alead">{esc(cdesc)}</p>
 <p class="cnt">{guides(len(items))} · updated {sdate(max(a['updated'] for a in items))}</p></div></div>
-<div class="cbanner"><img src="../{cb[0].replace('articles/category-', 'articles/category-')}" width="1280" height="720" alt="{esc(cb[3])}" fetchpriority="high"></div>{cb_credit}
+<div class="cbanner"><img src="../{cb[0].replace('articles/category-', 'articles/category-')}" width="1280" height="720" alt="{esc(cb[3])}" fetchpriority="high"></div>
 <div class="bfilter"><label class="bsearch"><span class="sr">Filter guides</span>{I['search']}<input id="bq" type="search" placeholder="Filter {esc(cname)} guides…"></label></div></div></header>
 <section class="sec"><div class="wrap"><div class="grid" id="bgrid" data-per="9">{grid}</div><p class="empty" id="bempty" hidden>No guides match. Try another word or <a href="../search.html">search everything</a>.</p><nav class="pager" id="pager" aria-label="Pages"></nav></div></section>
 <section class="sec tight"><div class="wrap narrow prose"><h2>About {esc(cname)} guides</h2>{"".join(f"<p>{esc(x)}</p>" for x in CAT_INTRO.get(k, ()))}</div></section>
@@ -667,7 +659,7 @@ simple("disclaimer.html", "Disclaimer", f"Disclaimer for {NAME}.", "Disclaimer",
 <p>{NAME} is an independent information website. We are not affiliated with NADRA, the Directorate General of Immigration &amp; Passports, FBR, any electricity or gas company or any government body.</p>
 <p>We check fees and steps against official and news sources and show the date we checked them, but rules and fees can change without notice. Always confirm on the official website before paying or applying.</p>
 <h2>No official documents or services</h2>
-<p>We do not issue CNICs, passports, certificates, licences or bills, and we cannot check or change any government record. Photos on this website are for illustration only and are credited under each picture. Diagrams and charts are made by {NAME}. They are not official government images or screenshots.</p>
+<p>We do not issue CNICs, passports, certificates, licences or bills, and we cannot check or change any government record. The pictures on this website are 3D illustrations made by {NAME}. The bills, cards, passports, certificates and phone screens in them are samples, not real government documents or official screenshots.</p>
 <h2>Accuracy</h2>
 <p>We write each guide carefully from official notices, department websites and trusted newspapers, and show the date we last checked it. Even so, a fee, form or process may change before we update the page, or may differ in your province, district or office. {NAME} is not responsible for any loss caused by relying on information on this website.</p>
 <h2>Fees and payments</h2>
