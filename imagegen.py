@@ -8,12 +8,15 @@ Runs inside build.py. For each article it makes:
 All graphics are illustrations, never imitations of real government documents.
 Output is WebP (via cairosvg + Pillow) with an SVG fallback when those are missing.
 A custom image can be set per article with `image:` in the front matter.
+Otherwise the realistic 3D picture `photos/<slug>.jpg` is used when `content/photos.yml` lists it
+(made with `tools/render/`); the drawn featured image is only the last fallback.
 """
-import hashlib, html, io, os, re
+import hashlib, html, io, os, re, shutil
+import yaml
 
 try:
     import cairosvg
-    from PIL import Image
+    from PIL import Image, ImageOps
     RASTER = True
 except Exception:  # pragma: no cover
     RASTER = False
@@ -27,6 +30,15 @@ PAL = {  # bg1, bg2, accent, soft
     "overseas": ("#0b3a48", "#168fa8", "#8ae3f3", "#e3f6fa"),
     "services": ("#10243A", "#1f4f80", "#7fb6ff", "#e8f0fa"),
 }
+
+_HERE = os.path.dirname(os.path.abspath(__file__))
+
+def _load_photos():
+    path = os.path.join(_HERE, "content", "photos.yml")
+    if not os.path.exists(path): return {}
+    with open(path, encoding="utf-8") as f: return yaml.safe_load(f) or {}
+
+PHOTOS = _load_photos()  # slug -> alt
 
 def esc(s): return html.escape(str(s), quote=True)
 
@@ -278,6 +290,18 @@ def save(svg, out_dir, name, w, h, quality=82):
     with open(os.path.join(out_dir, name + ".svg"), "w") as f: f.write(svg)
     return name + ".svg"
 
+def save_photo(slug, out_dir):
+    """Write the 1280 and 640 wide versions of a picture. Returns (large, small) names."""
+    src = os.path.join(_HERE, "photos", slug + ".jpg")
+    os.makedirs(out_dir, exist_ok=True)
+    if not RASTER:
+        shutil.copy(src, os.path.join(out_dir, "photo.jpg"))
+        return "photo.jpg", None
+    with Image.open(src) as f: im = f.convert("RGB")
+    for name, size, q in (("photo", (1280, 720), 80), ("photo-640", (640, 360), 76)):
+        ImageOps.fit(im, size, Image.LANCZOS).save(os.path.join(out_dir, name + ".webp"), "WEBP", quality=q, method=6)
+    return "photo.webp", "photo-640.webp"
+
 def plain(s): return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
 
 def money(s):
@@ -293,6 +317,10 @@ def make_article_images(a, catname, out_root, cache):
     res = {"inline": {}}
     if a.get("image"):
         res["featured"] = (a["image"].lstrip("/"), 1600, 900, a.get("image_alt") or f"{a['title']}: featured image")
+    elif slug in PHOTOS and os.path.exists(os.path.join(_HERE, "photos", slug + ".jpg")):
+        fn, sm = save_photo(slug, d)
+        res["featured"] = (rel + fn, 1280, 720, PHOTOS[slug]["alt"])
+        if sm: res["featured_sm"] = rel + sm
     else:
         fn = save(svg_featured(a, catname), d, "featured", 1280, 720)
         save(svg_featured(a, catname), d, "featured-640", 640, 360, quality=78)

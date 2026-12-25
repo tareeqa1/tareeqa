@@ -9,7 +9,7 @@ SITE = "https://tareeqa.netlify.app"
 NAME = "Tareeqa"
 TAG = "Sarkari Kaam, Asaan Tareeqay Se"
 DEFAULT_UPDATED = "2026-12-09"
-CSS_VER = "6"
+CSS_VER = "7"
 JS_VER = "4"
 GA_ID = "G-SCG2G82X4Z"  # Google Analytics 4 measurement ID (public)
 GA_VER = "2"
@@ -560,7 +560,7 @@ for k, (cname_long, cdesc) in CATS.items():
 {crumbs([("Home", "../index.html"), ("Guides", "../blog.html"), (cname, None)])}
 <div class="cathead"><span class="ico xl c-{k}">{ICON[k]}</span><div><h1>{esc(cname)}</h1><p class="alead">{esc(cdesc)}</p>
 <p class="cnt">{guides(len(items))} · updated {sdate(max(a['updated'] for a in items))}</p></div></div>
-<div class="cbanner"><img src="../{cb[0].replace('articles/category-', 'articles/category-')}" width="1280" height="720" alt="{esc(cname)} guides on Tareeqa: illustration" fetchpriority="high"></div>
+<div class="cbanner"><img src="../{cb[0].replace('articles/category-', 'articles/category-')}" width="1280" height="720" alt="{esc(cb[3])}" fetchpriority="high"></div>
 <div class="bfilter"><label class="bsearch"><span class="sr">Filter guides</span>{I['search']}<input id="bq" type="search" placeholder="Filter {esc(cname)} guides…"></label></div></div></header>
 <section class="sec"><div class="wrap"><div class="grid" id="bgrid" data-per="9">{grid}</div><p class="empty" id="bempty" hidden>No guides match. Try another word or <a href="../search.html">search everything</a>.</p><nav class="pager" id="pager" aria-label="Pages"></nav></div></section>
 <section class="sec tight"><div class="wrap narrow prose"><h2>About {esc(cname)} guides</h2>{"".join(f"<p>{esc(x)}</p>" for x in CAT_INTRO.get(k, ()))}</div></section>
@@ -659,7 +659,7 @@ simple("disclaimer.html", "Disclaimer", f"Disclaimer for {NAME}.", "Disclaimer",
 <p>{NAME} is an independent information website. We are not affiliated with NADRA, the Directorate General of Immigration &amp; Passports, FBR, any electricity or gas company or any government body.</p>
 <p>We check fees and steps against official and news sources and show the date we checked them, but rules and fees can change without notice. Always confirm on the official website before paying or applying.</p>
 <h2>No official documents or services</h2>
-<p>We do not issue CNICs, passports, certificates, licences or bills, and we cannot check or change any government record. Images on this website are illustrations made by {NAME}. They are not real government documents or official screenshots.</p>
+<p>We do not issue CNICs, passports, certificates, licences or bills, and we cannot check or change any government record. The pictures on this website are 3D illustrations made by {NAME}. The bills, cards, passports, certificates and phone screens in them are samples, not real government documents or official screenshots.</p>
 <h2>Accuracy</h2>
 <p>We write each guide carefully from official notices, department websites and trusted newspapers, and show the date we last checked it. Even so, a fee, form or process may change before we update the page, or may differ in your province, district or office. {NAME} is not responsible for any loss caused by relying on information on this website.</p>
 <h2>Fees and payments</h2>
