@@ -70,7 +70,7 @@ def _(o):
 
 @scene("bijli-ka-bill-check-karne-ka-tarika", "Electricity meter with a phone showing the monthly bill")
 def _(o):
-    desk(TEAK, 60); slab(16, 9, .2, .05, mat("wall", (.60, .58, .52), .9, bump=.5, bump_scale=6), 0, (0, 1.6, 0), (90, 0, 0)); meter((.72, 1.38, 1.3), (90, 0, 0))
+    desk(TEAK, 230, .6, key=(420, (1, .97, .93))); slab(16, 9, .2, .05, mat("wall", (.30, .42, .40), .9, bump=.5, bump_scale=6), 0, (0, 1.6, 0), (90, 0, 0)); meter((.72, 1.38, 1.3), (90, 0, 0))
     upright(phone, (-.75, .1, 0), 12, 76, (0, .78, 0), (0, 0, 0), ui_svg("Bijli ka bill", (("Units", "186"), ("Aakhri tareekh", "28 Dec"), ("Raqam", "Rs 5,016")), "Bill dekhein", "#16845B", BOLT)); mid(o, (.05, .5, 1.12), (.1, -5.8, 1.8), 54, 9)
 
 @scene("check-electricity-bill-online", "Laptop and phone both showing an electricity bill check page")
