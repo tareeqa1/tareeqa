@@ -55,4 +55,6 @@ sources:
 - Pata ya shadi ka status badalna ho to Nikah Nama ya bijli ka bill saath rakhein.
 - Card gum ho gaya hai? [Lost CNIC ka tareeqa](lost-cnic-reprint-fee-and-process.html) dekhein.
 
+Roman Urdu mein aur guides: [bijli ka bill check karne ka tarika](bijli-ka-bill-check-karne-ka-tarika.html) aur [PTA mobile register karne ka tarika](pta-mobile-register-karne-ka-tarika.html).
+
 English mein parhna chahte hain? [CNIC renewal fee and process](cnic-renewal-fee-and-process.html).

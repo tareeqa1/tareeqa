@@ -104,7 +104,7 @@ If you want the phone to keep working after 120 days, or you are bringing a phon
 
 | Option | Who can use it | Tax |
 | --- | --- | --- |
-| Passport | Overseas Pakistanis arriving on their passport | Lower |
+| Passport | Travellers who register within 60 days of arriving | Lower |
 | CNIC | Anyone in Pakistan | Higher for the same phone |
 
 The exact tax depends on the **model** and the **exchange rate on the day you pay**. Expensive phones such as the latest iPhones cost hundreds of thousands of rupees in tax. Check the exact amount on the DIRBS portal before buying a phone abroad for someone in Pakistan.
@@ -122,3 +122,5 @@ The exact tax depends on the **model** and the **exchange rate on the day you pa
 - **Waiting too long.** The 120 days start when you land, and applying after 30 days cuts the period to 90 days.
 
 Need to check which SIMs are on your CNIC? See [how to check SIMs on your CNIC](check-sims-on-cnic-668.html). Also visiting to renew documents? See [passport renewal for overseas Pakistanis](pakistan-passport-renewal-from-abroad.html) and the [NICOP fee guide](nicop-fee-2026.html).
+
+Pakistan mein rehte hain ya Roman Urdu mein parhna chahte hain? [PTA mobile register karne ka tarika](pta-mobile-register-karne-ka-tarika.html).

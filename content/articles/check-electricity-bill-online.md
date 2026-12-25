@@ -110,3 +110,5 @@ Each company has its own page with the areas it serves, its official website and
 ## Gas bill too?
 
 Gas bills work the same way with a consumer number. See [check gas bill online: SNGPL and SSGC](check-gas-bill-online-sngpl-ssgc.html), or [pay Pakistan bills from abroad](pay-pakistan-bills-from-abroad.html) if you are overseas.
+
+Yeh guide Roman Urdu mein bhi maujood hai: [bijli ka bill check karne ka tarika](bijli-ka-bill-check-karne-ka-tarika.html).

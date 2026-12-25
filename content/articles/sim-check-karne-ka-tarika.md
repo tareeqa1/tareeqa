@@ -82,6 +82,6 @@ Jawab mein har company ke saath ginti hoti hai, maslan "Jazz 2, Telenor 1". In s
 
 Aap ke naam par kisi aur ki SIM se fraud, dhamki ya ghalat kaam ho to zimmedari aap par aa sakti hai. Har kuch mahine baad 668 se check zaroor karein, khaas kar shanakhti card gum hone ke baad ([gum shuda CNIC ka tareeqa](lost-cnic-reprint-fee-and-process.html)), ya jab aap ne kisi dukaan ya agent ko CNIC ki copy di ho.
 
-Bahar se phone la rahe hain? PTA registration ke liye SIM aap ke apne naam par honi chahiye: [PTA phone registration ka tareeqa](pta-mobile-registration-overseas-pakistanis.html). Shanakhti card renew karwana hai? [Shanakhti card renew karne ka tarika](shanakhti-card-renew-karne-ka-tarika.html).
+Bahar se phone la rahe hain? PTA registration ke liye SIM aap ke apne naam par honi chahiye: [PTA mobile register karne ka tarika](pta-mobile-register-karne-ka-tarika.html). Shanakhti card renew karwana hai? [Shanakhti card renew karne ka tarika](shanakhti-card-renew-karne-ka-tarika.html).
 
 English mein: [How to check SIMs on your CNIC](check-sims-on-cnic-668.html).
